@@ -11,6 +11,7 @@ const PUBLIC_ROUTES = [
   "/contact",
   "/resources/recruiting-partnership",
   "/resources/first-sales-hire",
+  "/resources/when-to-hire-a-fractional-recruiter",
   "/privacy",
 ];
 

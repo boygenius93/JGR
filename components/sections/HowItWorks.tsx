@@ -54,6 +54,11 @@ export function HowItWorks() {
               </Link>
             </li>
             <li>
+              <Link href="/resources/when-to-hire-a-fractional-recruiter" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                When to bring in a fractional recruiter even if you already have one
+              </Link>
+            </li>
+            <li>
               <Link href="/resources/first-sales-hire" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                 First sales hire worksheet for founders
               </Link>

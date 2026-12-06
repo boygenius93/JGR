@@ -1,3 +1,5 @@
+import Link from "next/link";
+import { Container } from "@/components/Container";
 import { FractionalRecruiting } from "@/components/sections/FractionalRecruiting";
 import { WhyFractional } from "@/components/sections/WhyFractional";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -16,6 +18,17 @@ export default function FractionalRecruitingPage() {
   return (
     <>
       <FractionalRecruiting />
+      <section aria-labelledby="fractional-decision-guide" className="border-y border-stone-200 bg-white py-8">
+        <Container>
+          <h2 id="fractional-decision-guide" className="font-semibold text-ink">Already have a recruiter?</h2>
+          <p className="mt-2 text-sm leading-relaxed text-stone-700">
+            <Link href="/resources/when-to-hire-a-fractional-recruiter" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Read the guide to deciding what to hand off
+            </Link>{" "}
+            and when to keep the work in-house.
+          </p>
+        </Container>
+      </section>
       <Reveal>
         <WhyFractional />
       </Reveal>
