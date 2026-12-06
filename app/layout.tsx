@@ -91,6 +91,9 @@ export const metadata: Metadata = {
     title: `${SITE_NAME} | Fractional Recruiting for Growing Companies`,
     description: DESCRIPTION,
   },
+  verification: {
+    other: { "msvalidate.01": "DCBD8DB3828BEE8C4B60970787EC8FAE" },
+  },
   robots: {
     index: true,
     follow: true,
