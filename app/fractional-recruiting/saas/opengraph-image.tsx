@@ -8,6 +8,6 @@ export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "Just Genius Recruiting",
     title: "Fractional recruiting for B2B SaaS teams",
-    description: "One critical search or extra recruiting capacity alongside your team.",
+    description: "Go-to-market, G&A, engineering, and product hiring.",
   });
 }

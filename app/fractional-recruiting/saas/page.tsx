@@ -7,25 +7,34 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Fractional Recruiting for B2B SaaS Teams",
   description:
-    "Just Genius Recruiting can run a critical GTM, technical, or corporate search, or take on a defined set of roles alongside your B2B SaaS recruiting team.",
+    "Fractional recruiting across go-to-market, G&A, engineering, and product for B2B SaaS teams. Hand off one priority search or a defined set of roles.",
   path: "/fractional-recruiting/saas",
 });
 
 const SCENARIOS = [
   {
-    title: "You’re making your first sales hire",
-    description:
-      "Get clear on which parts of selling the new hire should take from the founder: building pipeline, running discovery, or closing. We turn that decision into a search brief and an interview scorecard.",
-  },
-  {
+    lane: "Go-to-market",
     title: "Customers are signed, but implementation needs an owner",
     description:
-      "If hiring an implementation lead or customer success manager is holding up onboarding, we can run that search while your recruiter stays focused on engineering or product.",
+      "Scope and run a search for an implementation lead or customer success manager when onboarding is at risk. We also support sales, marketing, partnerships, and revenue operations hiring.",
   },
   {
-    title: "Several priority roles landed at once",
+    lane: "Engineering",
+    title: "An engineering hire is holding up a release",
     description:
-      "When sales, product, engineering, or operations all need hires, we agree on the searches we’ll take on and join your team’s existing hiring rhythm. You don’t need to hand over the entire function.",
+      "For a platform or backend search, agree with the engineering lead on what the hire must own, then build a targeted pipeline and align on what to test in interviews.",
+  },
+  {
+    lane: "Product",
+    title: "The roadmap needs a dedicated owner",
+    description:
+      "Define a product manager or product lead around the work that needs doing: customer discovery, roadmap decisions, or shipping a new capability. Build the search around that mandate.",
+  },
+  {
+    lane: "General & administrative",
+    title: "An operations or finance role can’t stay with the founder",
+    description:
+      "Turn an undefined handoff into a search for a People, Finance, or Operations hire. Agree on the decisions the new hire will own and screen for evidence they’ve handled them before.",
   },
 ];
 
@@ -60,9 +69,9 @@ export default function SaasRecruitingPage() {
             Fractional recruiting for B2B SaaS teams
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 sm:text-xl">
-            Take a critical hire off your calendar without handing over your whole recruiting
-            function. We can run one defined search or take on several, working directly with
-            your hiring managers or alongside the recruiter you already have.
+            We help SaaS teams hire across go-to-market, general and administrative (G&amp;A),
+            engineering, and product. Hand off one critical search or a defined set of roles.
+            We work with your hiring managers and can partner alongside the recruiter you already have.
           </p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-stone-600">
             For founders, COOs, and People leaders at lean SaaS companies, especially Seed
@@ -78,10 +87,11 @@ export default function SaasRecruitingPage() {
       <section id="saas-searches" aria-labelledby="saas-fit" className="scroll-mt-24 py-14 sm:py-20">
         <Container>
           <h2 id="saas-fit" className="text-3xl leading-tight text-ink sm:text-4xl">When we can help</h2>
-          <div className="mt-7 grid gap-5 md:grid-cols-3">
-            {SCENARIOS.map(({ title, description }) => (
-              <article key={title} className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
-                <h3 className="text-xl leading-snug text-ink">{title}</h3>
+          <div className="mt-7 grid gap-5 md:grid-cols-2">
+            {SCENARIOS.map(({ lane, title, description }) => (
+              <article key={lane} className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+                <p className="eyebrow">{lane}</p>
+                <h3 className="mt-2 text-xl leading-snug text-ink">{title}</h3>
                 <p className="mt-3 leading-relaxed text-stone-700">{description}</p>
               </article>
             ))}
