@@ -16,17 +16,12 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "Healthtech and B2B SaaS teams with an important hire or a set of searches they need help covering. We work with founders, COOs, People leaders and hiring managers. You don’t have to be founder-led or lack an internal recruiter.",
+      "We work with healthcare, healthtech, and B2B SaaS companies that need help covering a critical hire or a defined set of searches. We partner with founders, COOs, People leaders, and hiring managers, including teams that already have an in-house recruiter.",
   },
   {
     question: "What company stages do you work with?",
     answer:
       "Seed through Series B is our primary focus. We also work with teams outside that range when there is a well-defined hiring need we can own.",
-  },
-  {
-    question: "Do you work with healthcare and SaaS?",
-    answer:
-      "Yes. Healthcare and healthtech, and SaaS, are our two main focus areas, with recruiting approaches built for each.",
   },
   {
     question: "What roles can you recruit for?",

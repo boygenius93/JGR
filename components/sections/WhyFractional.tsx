@@ -1,7 +1,5 @@
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
-import { BeliefGrid } from "@/components/BeliefGrid";
-import { UN_AGENCY_BELIEFS } from "@/lib/positioning-data";
 
 const ROWS = [
   {
@@ -45,8 +43,6 @@ export function WhyFractional() {
           title="Hands-on recruiting, with or alongside your team."
           description="We work inside your team and agree on which searches we’ll own. That can mean taking on work directly for a founder or picking up defined searches alongside an in-house recruiter. Here’s how it compares to a pay-per-placement agency or a full-time hire."
         />
-
-        <BeliefGrid beliefs={UN_AGENCY_BELIEFS} className="mt-10" />
 
         <p className="mt-10 text-sm font-medium text-accent sm:hidden">
           Swipe to see how Just Genius compares &rarr;

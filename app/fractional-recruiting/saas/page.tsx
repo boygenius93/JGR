@@ -38,18 +38,6 @@ const SCENARIOS = [
   },
 ];
 
-const SUPPORT = [
-  "Clarify what the hire needs to accomplish and turn it into a search brief.",
-  "Map the market, reach out to candidates, and run initial screens.",
-  "Coordinate interviews and support the offer when that’s part of the scope.",
-];
-
-const CLIENT_KEEPS = [
-  "Visibility into candidates, progress, and what we’re learning about the market.",
-  "The final say on who to hire and what to offer.",
-  "The scorecards, interview materials, and process we build together.",
-];
-
 export default function SaasRecruitingPage() {
   return (
     <>
@@ -111,53 +99,24 @@ export default function SaasRecruitingPage() {
             pipeline with you. If you already have a recruiter, we decide together which
             roles stay with them and which we&rsquo;ll own.
           </p>
-          <div className="mt-7 grid gap-6 md:grid-cols-2">
-            <div className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
-              <h3 className="text-xl text-ink">What JGR can own</h3>
-              <ul className="mt-4 list-disc space-y-2 pl-5 text-stone-700">
-                {SUPPORT.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </div>
-            <div className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
-              <h3 className="text-xl text-ink">What stays with your team</h3>
-              <ul className="mt-4 list-disc space-y-2 pl-5 text-stone-700">
-                {CLIENT_KEEPS.map((item) => <li key={item}>{item}</li>)}
-              </ul>
-            </div>
+          <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+            <Link href="/resources/recruiting-partnership" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See how we work
+            </Link>
+            <Link href="/talent-projects" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Explore Talent Projects
+            </Link>
+            <Link href="/fractional-recruiting#pricing" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Compare engagement options
+            </Link>
           </div>
         </Container>
       </section>
 
-      <section aria-labelledby="saas-options" className="py-14 sm:py-20">
+      <section aria-labelledby="saas-resources" className="py-14 sm:py-20">
         <Container>
-          <h2 id="saas-options" className="text-3xl leading-tight text-ink sm:text-4xl">One critical search or help across several</h2>
-          <div className="mt-7 grid gap-6 md:grid-cols-2">
-            <div>
-              <h3 className="text-xl text-ink">A defined project</h3>
-              <p className="mt-3 max-w-prose leading-relaxed text-stone-700">
-                For one role, we can scope a search through offer support. If you only need
-                candidates to get the process moving, a sourcing sprint ends at candidate
-                presentation. Your team handles interviews and offers.
-              </p>
-              <Link href="/talent-projects" className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-                Explore Talent Projects
-              </Link>
-            </div>
-            <div>
-              <h3 className="text-xl text-ink">A fractional partnership</h3>
-              <p className="mt-3 max-w-prose leading-relaxed text-stone-700">
-                For sustained hiring or a defined surge, we agree on the roles and capacity
-                up front. Foundation and Growth start with a 90-day commitment. We price the
-                agreed work, not each placement.
-              </p>
-              <Link href="/fractional-recruiting#pricing" className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-                Compare engagement options
-              </Link>
-            </div>
-          </div>
-
-          <aside aria-labelledby="saas-resources" className="mt-10 rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
-            <h3 id="saas-resources" className="text-xl text-ink">Still working out what you need?</h3>
+          <div className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+            <h2 id="saas-resources" className="text-xl text-ink">Still working out what you need?</h2>
             <ul className="mt-4 space-y-3 text-sm text-stone-700">
               <li>
                 <Link href="/resources/when-to-hire-a-fractional-recruiter" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
@@ -172,7 +131,7 @@ export default function SaasRecruitingPage() {
                 to decide what your first account executive should own.
               </li>
             </ul>
-          </aside>
+          </div>
         </Container>
       </section>
 
