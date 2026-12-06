@@ -3,6 +3,7 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
+import { BRIEF_PATH } from "@/lib/hiring-brief";
 
 const PAGE_PATH = "/resources/when-to-hire-a-fractional-recruiter";
 const TITLE = "When to bring in a fractional recruiter even if you already have one";
@@ -73,6 +74,7 @@ export default function FractionalRecruiterGuide() {
             <p className="mt-3 text-sm text-stone-600">
               Open the downloaded worksheet in a PDF reader to type and save your answers, or print a blank copy.
             </p>
+            <Link href={BRIEF_PATH + "#subscribe"} className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">Get The Hiring Brief by email</Link>
           </div>
         </Container>
       </header>

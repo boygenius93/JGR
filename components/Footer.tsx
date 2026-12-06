@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
 import { Container } from "@/components/Container";
+import { BRIEF_PATH } from "@/lib/hiring-brief";
 import { NAV_LINKS, CONTACT_EMAIL, SITE_NAME, SITE_INITIALS, LINKEDIN_URL } from "@/lib/constants";
 
 export function Footer() {
@@ -34,6 +35,7 @@ export function Footer() {
             <a href={`mailto:${CONTACT_EMAIL}`} className="hover:text-ink">
               {CONTACT_EMAIL}
             </a>
+            <Link href={BRIEF_PATH} className="hover:text-ink">The Hiring Brief</Link>
             {LINKEDIN_URL ? (
               <a
                 href={LINKEDIN_URL}

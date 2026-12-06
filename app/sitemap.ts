@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/constants";
+import { BRIEF_PATH } from "@/lib/hiring-brief";
 
 const PUBLIC_ROUTES = [
   "/",
@@ -14,6 +15,7 @@ const PUBLIC_ROUTES = [
   "/resources/recruiting-partnership",
   "/resources/first-sales-hire",
   "/resources/when-to-hire-a-fractional-recruiter",
+  BRIEF_PATH,
   "/privacy",
 ];
 

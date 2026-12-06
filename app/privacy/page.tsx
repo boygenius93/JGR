@@ -59,6 +59,10 @@ export default function PrivacyPage() {
               </p>
             </Section>
 
+            <Section title="Newsletter">
+              <p>If you opt in to The Hiring Brief, we use your email address to confirm your signup and send the welcome email and newsletter issues. Beehiiv processes subscriptions and delivery for JGR. You can unsubscribe using the link in each newsletter email. Contacting or booking a call with JGR does not subscribe you.</p>
+            </Section>
+
             <Section title="How We Use Information">
               <p>We may use information we collect to:</p>
               <ul className="mt-3 list-disc space-y-1.5 pl-5">
