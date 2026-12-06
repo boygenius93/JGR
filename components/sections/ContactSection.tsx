@@ -14,8 +14,8 @@ export function ContactSection() {
               <>
                 <SectionHeader
                   eyebrow="Get Started"
-                  title="Let’s find time to talk."
-                  description="Pick a time that works for you and we’ll dig into what you’re hiring for and whether Just Genius is a fit."
+                  title="Bring one hiring priority."
+                  description="Bring one priority role or a hiring bottleneck. We’ll talk through what your team can keep, what JGR could take on, and whether outside help makes sense."
                 />
                 <Button href={BOOKING_URL} size="lg" className="mt-8" trackId="contact_book_call">
                   Book a Call

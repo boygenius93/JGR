@@ -40,12 +40,17 @@ export function PricingCard({
           {badge}
         </span>
       ) : null}
-      <h3 className={cn("text-sm font-semibold uppercase tracking-[0.14em]", featured ? "text-ivory" : "text-ink")}>
-        {name}
+      <h3 className={cn("text-xl leading-snug", featured ? "text-ivory" : "text-ink")}>
+        {positioning ?? name}
       </h3>
       {positioning ? (
-        <p className={cn("mt-2 text-sm", featured ? "text-stone-300" : "text-stone-600")}>
-          {positioning}
+        <p className={cn("mt-2 text-xs font-semibold uppercase tracking-[0.14em]", featured ? "text-stone-300" : "text-stone-600")}>
+          {name}
+        </p>
+      ) : null}
+      {engagement ? (
+        <p className={cn("mt-3 text-sm font-semibold", featured ? "text-stone-200" : "text-ink")}>
+          {engagement}
         </p>
       ) : null}
 
@@ -78,12 +83,6 @@ export function PricingCard({
           </li>
         ))}
       </ul>
-
-      {engagement ? (
-        <p className={cn("mt-6 text-xs", featured ? "text-stone-400" : "text-stone-500")}>
-          {engagement}
-        </p>
-      ) : null}
 
       <Button
         href={ctaHref}

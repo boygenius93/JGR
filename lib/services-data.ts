@@ -16,7 +16,7 @@ export interface FractionalPlan {
   name: string;
   positioning: string;
   bestFor: string;
-  capacity: string;
+  capacity?: string;
   features: string[];
   engagement: string;
   badge?: string;
@@ -29,10 +29,9 @@ export interface FractionalPlan {
 export const FRACTIONAL_PLANS: FractionalPlan[] = [
   {
     name: "Foundation",
-    positioning: "Recruiting capacity when you need it.",
+    positioning: "Cover one or two priority searches",
     bestFor:
-      "Teams that need dedicated coverage for one or two priority searches, with or without an in-house recruiter.",
-    capacity: "1–2 priority searches",
+      "Give critical roles a dedicated recruiter, whether we work directly with your hiring managers or alongside your in-house team.",
     features: [
       "Recruiting strategy",
       "Role intake and calibration",
@@ -45,14 +44,14 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
       "Weekly pipeline reporting",
       "Hiring-manager partnership",
     ],
-    engagement: "90-day minimum",
+    engagement: "Starts with a 90-day commitment",
     ctaLabel: "Let’s Talk",
     ctaHref: PRIMARY_CTA_HREF,
     trackId: "pricing_foundation",
   },
   {
     name: "Growth",
-    positioning: "Your fractional recruiting partner.",
+    positioning: "Run several searches across teams",
     badge: "Multi-search support",
     featured: true,
     bestFor: "Companies actively scaling and hiring across multiple functions.",
@@ -68,14 +67,14 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
       "Offer support",
       "Hiring planning",
     ],
-    engagement: "90-day minimum",
+    engagement: "Starts with a 90-day commitment",
     ctaLabel: "Let’s Talk",
     ctaHref: PRIMARY_CTA_HREF,
     trackId: "pricing_growth",
   },
   {
     name: "Embedded",
-    positioning: "A recruiting function without the buildout.",
+    positioning: "Bring in an embedded recruiting function",
     badge: "Limited Availability",
     bestFor:
       "Companies that need a full embedded recruiting function. We take on one Embedded partnership at a time, so it gets the attention a real internal hire would.",

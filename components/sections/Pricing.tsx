@@ -9,8 +9,8 @@ export function Pricing() {
       <Container>
         <SectionHeader
           eyebrow="Engagement Models"
-          title="Recruiting support that scales with you."
-          description="Every engagement is scoped around your hiring goals, complexity, hiring volume, and level of support required."
+          title="Choose the recruiting support you need."
+          description="Compare support for a few priority searches, several roles across teams, or an entire recruiting function."
         />
 
         <div className="mt-12 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-3">
@@ -24,7 +24,6 @@ export function Pricing() {
             Final scope is based on hiring volume, role complexity, seniority, and the level
             of recruiting support required. Let&rsquo;s talk about what you&rsquo;re building.
           </p>
-          <p>Foundation and Growth start with a 90-day commitment. Embedded terms are scoped separately.</p>
         </div>
       </Container>
     </section>
