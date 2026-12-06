@@ -41,11 +41,10 @@ const ORGANIZATION_JSON_LD = {
   description: DESCRIPTION,
   email: CONTACT_EMAIL,
   areaServed: "US",
-  founder: {
-    "@type": "Person",
-    name: "Derek",
-    ...(LINKEDIN_URL ? { sameAs: [LINKEDIN_URL] } : {}),
-  },
+  founder: [
+    { "@type": "Person", name: "Derek Johnson", jobTitle: "Co-Founder & Chief Executive Officer" },
+    { "@type": "Person", name: "Simone King", jobTitle: "Co-Founder & Chief Operating Officer" },
+  ],
   ...(LINKEDIN_URL ? { sameAs: [LINKEDIN_URL] } : {}),
 };
 

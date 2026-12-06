@@ -7,7 +7,7 @@ export const contentType = OG_IMAGE_CONTENT_TYPE;
 export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "About",
-    title: "Hi, I’m Derek.",
-    description: "6+ years recruiting inside growing healthcare and technology companies.",
+    title: "Meet the co-founders",
+    description: "Derek Johnson and Simone King, co-founders of Just Genius Recruiting.",
   });
 }

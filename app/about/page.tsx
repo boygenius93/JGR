@@ -1,13 +1,13 @@
-import { AboutDerek } from "@/components/sections/AboutDerek";
+import { AboutFounders } from "@/components/sections/AboutFounders";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
   title: "About",
   description:
-    "Meet Derek, a co-founder of Just Genius Recruiting. 6+ years recruiting inside growing healthcare and technology companies.",
+    "Meet Derek Johnson and Simone King, co-founders of Just Genius Recruiting, and learn how they support growing healthcare and technology teams.",
   path: "/about",
 });
 
 export default function AboutPage() {
-  return <AboutDerek />;
+  return <AboutFounders />;
 }
