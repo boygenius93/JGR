@@ -1,6 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
-import { CONTACT_EMAIL, PRIMARY_CTA_HREF } from "@/lib/constants";
+import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 export function CTASection() {
   return (
@@ -20,7 +20,7 @@ export function CTASection() {
             size="lg"
             trackId="final_cta_assessment"
           >
-            Get a Recruiting Assessment
+            {PRIMARY_CTA_LABEL}
           </Button>
           <Button
             href={`mailto:${CONTACT_EMAIL}`}

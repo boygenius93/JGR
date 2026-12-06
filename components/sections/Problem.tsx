@@ -8,7 +8,7 @@ const PAIN_POINTS = [
   "Difficult-to-find talent",
   "Hiring managers overwhelmed",
   "Inconsistent candidate pipelines",
-  "No need for a full-time recruiting team yet",
+  "Internal recruiters stretched across priorities",
 ];
 
 export function Problem() {
@@ -35,10 +35,10 @@ export function Problem() {
 
         <div className="mt-14 max-w-2xl border-l-2 border-accent pl-6">
           <p className="text-xl leading-relaxed text-ink">
-            The problem isn&rsquo;t always that you need a recruiting team.
+            You might not need a new recruiting team.
           </p>
           <p className="mt-2 text-xl leading-relaxed text-ink">
-            Sometimes you just need experienced recruiting capacity.
+            You might just need someone to own the work your team can&rsquo;t take on right now.
           </p>
           <Button href="#services" variant="secondary" className="mt-8" trackId="problem_see_how_we_help">
             See How We Help

@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Fractional Recruiting",
   description:
-    "Fractional recruiting capacity for growing healthcare and SaaS companies. Experienced recruiting support that plugs into your team, without the cost of a full-time hire.",
+    "Fractional recruiting capacity for growing healthcare and SaaS companies. We own agreed searches and can work alongside your existing recruiter or People team.",
   path: "/fractional-recruiting",
 });
 

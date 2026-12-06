@@ -3,7 +3,7 @@ import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TalentProjectCard } from "@/components/TalentProjectCard";
 import { TALENT_PROJECTS } from "@/lib/services-data";
-import { PRIMARY_CTA_HREF } from "@/lib/constants";
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 const CONVERSION_PATH = [
   "Specific Problem",
@@ -27,6 +27,8 @@ export function TalentProjects() {
           <p>Sometimes you need an ATS configured properly.</p>
           <p>Sometimes you need your hiring process rebuilt.</p>
           <p>Sometimes you need help finding candidates for one particularly difficult role.</p>
+          <p>Our Talent Sourcing Sprint ends at candidate presentation. If you want
+            us to run one critical search through offer support, we scope that separately.</p>
           <p className="pt-1 font-medium text-ink">That’s where Talent Projects come in.</p>
           <p>You keep everything we build. That’s not something a placement agency offers.</p>
         </div>
@@ -70,7 +72,7 @@ export function TalentProjects() {
               data-track="talent_projects_assessment"
               className="font-semibold text-accent hover:text-accent-dim"
             >
-              Get a Recruiting Assessment &rarr;
+              {PRIMARY_CTA_LABEL} &rarr;
             </Link>
           </p>
         </div>

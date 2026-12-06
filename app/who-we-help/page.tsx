@@ -7,7 +7,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Who We Help",
   description:
-    "Just Genius works with growing healthcare and SaaS companies that have outgrown founder-led hiring, recruiting across clinical, technical, GTM, and G&A roles.",
+    "Recruiting support for healthtech and B2B SaaS founders, COOs and People leaders making a critical hire or adding capacity alongside their team.",
   path: "/who-we-help",
 });
 

@@ -20,12 +20,13 @@ export function FractionalRecruiting() {
 
         <div className="mt-7 max-w-2xl space-y-4 text-lg leading-relaxed text-stone-600">
           <p>
-            A fractional recruiter steps in and gets to work. They understand your hiring
-            goals, build the pipeline, and partner directly with your hiring managers.
+            We take ownership of an agreed set of searches, working with your hiring
+            managers and in your existing tools. If you already have a recruiter or
+            People team, we define the handoff together so work isn&rsquo;t duplicated.
           </p>
           <p>
-            That’s what fractional recruiting means at Just Genius: we own the search end
-            to end, from strategy through offer, not just the introductions.
+            We can run the agreed searches from role calibration through offer support.
+            You can see the pipeline as it develops, and your team makes the hiring decisions.
           </p>
         </div>
 

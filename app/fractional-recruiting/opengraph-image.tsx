@@ -9,6 +9,6 @@ export default function OpengraphImage() {
     eyebrow: "Fractional Recruiting",
     title: "Experienced recruiting capacity, when you need it.",
     description:
-      "Dedicated recruiting support that plugs into your team, without the cost of a full-time hire.",
+      "Dedicated recruiting support that works alongside your team on agreed searches.",
   });
 }

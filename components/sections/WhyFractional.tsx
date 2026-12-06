@@ -42,8 +42,8 @@ export function WhyFractional() {
       <Container>
         <SectionHeader
           eyebrow="The Un-Agency Model"
-          title="A model built between an agency and a full-time hire."
-          description="This is the Un-Agency approach next to the alternatives: a contingency, pay-per-placement agency and a full-time recruiting hire. Just Genius sits between them, working inside your team like an in-house recruiter, flexible enough to scale with your hiring demand."
+          title="Hands-on recruiting, with or alongside your team."
+          description="We work inside your team and agree on which searches we’ll own. That can mean taking on work directly for a founder or picking up defined searches alongside an in-house recruiter. Here’s how it compares to a pay-per-placement agency or a full-time hire."
         />
 
         <BeliefGrid beliefs={UN_AGENCY_BELIEFS} className="mt-10" />

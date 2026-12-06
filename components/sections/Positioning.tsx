@@ -8,27 +8,25 @@ export function Positioning() {
       <Container>
         <p className="eyebrow text-accent-soft">The Un-Agency Approach</p>
         <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl lg:text-[2.75rem]">
-          Built for the messy middle.
+          Recruiting, without the agency part.
         </h2>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-300">
-          Growing companies live somewhere between founder-led hiring and a
-          fully built internal recruiting team. That&rsquo;s where Just
-          Genius operates: experienced recruiting capacity for exactly that
-          stage.
+          We can take a critical search off a founder&rsquo;s calendar or give an
+          existing People or Talent team extra capacity. We agree up front on what
+          we&rsquo;ll own, what your team will decide, and how we&rsquo;ll work together.
         </p>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-300">
-          We call it the Un-Agency approach. Traditional agencies get paid
-          when a placement happens, so volume is the incentive. We get paid
-          for the partnership, so a hiring process that actually works is
-          the incentive.
+          We charge for the work we agree to do, not a fee each time you hire.
+          You see the pipeline as it develops and keep the hiring materials
+          we build together.
         </p>
 
         <div className="mt-16 flex flex-col items-stretch gap-0 sm:flex-row sm:items-center">
-          <ContinuumStage label="Founder-Led Hiring" subtle />
+          <ContinuumStage label="Your hiring priorities" subtle />
           <ContinuumArrow />
-          <ContinuumStage label="Just Genius" featured />
+          <ContinuumStage label="Search work we own" featured />
           <ContinuumArrow />
-          <ContinuumStage label="Internal TA Team" subtle />
+          <ContinuumStage label="Your hiring decisions" subtle />
         </div>
 
         <BeliefGrid beliefs={UN_AGENCY_BELIEFS} dark className="mt-16" />

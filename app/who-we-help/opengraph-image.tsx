@@ -7,7 +7,7 @@ export const contentType = OG_IMAGE_CONTENT_TYPE;
 export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "Who We Help",
-    title: "Growing companies. Ambitious teams.",
-    description: "Fractional recruiting for growing healthcare and SaaS companies, at every stage.",
+    title: "When a priority hire needs more attention.",
+    description: "Recruiting support for one critical hire or extra capacity alongside your team.",
   });
 }

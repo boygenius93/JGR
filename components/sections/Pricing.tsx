@@ -24,7 +24,7 @@ export function Pricing() {
             Final scope is based on hiring volume, role complexity, seniority, and the level
             of recruiting support required. Let&rsquo;s talk about what you&rsquo;re building.
           </p>
-          <p>Most fractional engagements begin with a 90-day commitment.</p>
+          <p>Foundation and Growth start with a 90-day commitment. Embedded terms are scoped separately.</p>
         </div>
       </Container>
     </section>

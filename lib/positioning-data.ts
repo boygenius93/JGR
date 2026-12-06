@@ -29,6 +29,6 @@ export const UN_AGENCY_BELIEFS: UnAgencyBelief[] = [
   {
     title: "Capacity that flexes",
     description:
-      "Add recruiting support when hiring accelerates, without adding headcount you’re not ready for.",
+      "Cover an agreed set of searches when hiring accelerates, whether you already have a recruiter or not.",
   },
 ];

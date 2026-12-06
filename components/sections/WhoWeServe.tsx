@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 const STAGES = [
   { label: "Seed", sweetSpot: true },
   { label: "Series A", sweetSpot: true },
-  { label: "Series B", sweetSpot: false },
+  { label: "Series B", sweetSpot: true },
   { label: "Series C+", sweetSpot: false },
 ];
 
@@ -16,9 +16,29 @@ export function WhoWeServe() {
       <Container>
         <SectionHeader
           eyebrow="Who We Serve"
-          title="Growing companies. Ambitious teams."
-          description="We work with growing healthcare and SaaS companies at every stage, from early startup teams to established organizations going through a hiring surge."
+          title="When a priority hire needs more attention."
+          description="We work with founders, COOs, People leaders, and hiring managers at healthtech and B2B SaaS companies when an important search needs more capacity than they have."
         />
+
+        <div aria-label="When to bring in Just Genius" className="mt-10 grid gap-6 lg:grid-cols-2">
+          <article className="rounded-lg border border-stone-200 bg-white p-6 sm:p-7">
+            <h3 className="text-xl text-ink">I’m making a pivotal hire</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">
+              Maybe you’re hiring your first sales leader or a technical lead.
+              We can help define the role, agree on what good looks like, and
+              run the parts of the search you want to hand off.
+            </p>
+          </article>
+          <article className="rounded-lg border border-stone-200 bg-white p-6 sm:p-7">
+            <h3 className="text-xl text-ink">My team is at capacity</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">
+              Maybe your recruiter is focused on clinical roles while a critical
+              go-to-market search needs attention. We can own that search
+              alongside your team, while you keep pipeline visibility and make
+              the hiring decision.
+            </p>
+          </article>
+        </div>
 
         <div className="mt-10 rounded-lg border border-stone-200 bg-white px-6 py-5 sm:px-7">
           <div className="flex flex-wrap items-center justify-between gap-4">
@@ -42,9 +62,8 @@ export function WhoWeServe() {
             </ul>
           </div>
           <p className="mt-4 text-sm text-stone-500">
-            Seed through Series A is our sweet spot. But we work with growing
-            teams at every stage, including established companies that need
-            extra recruiting support for a stretch.
+            Seed through Series B is our primary focus. We also work with teams
+            outside that range when there&rsquo;s a well-defined hiring need we can own.
           </p>
         </div>
 

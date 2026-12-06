@@ -15,15 +15,16 @@ export const SITE_URL =
   VERCEL_PRODUCTION_URL ??
   "https://www.jgrtalent.com";
 
-export const TAGLINE = "We build your team while you build your company.";
+export const TAGLINE = "Make the hires that can’t wait.";
 export const DESCRIPTION =
-  "Fractional recruiting and talent acquisition support for growing healthcare and SaaS companies.";
+  "Recruiting support for lean healthtech and B2B SaaS teams, from a critical search to fractional recruiting alongside your team.";
 
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "team@jgrtalent.com";
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL ?? "";
 
 /** Primary conversion target: the booking link when configured, otherwise the contact page. */
 export const PRIMARY_CTA_HREF = BOOKING_URL ? BOOKING_URL : "/contact";
+export const PRIMARY_CTA_LABEL = BOOKING_URL ? "Book a Hiring Call" : "Talk About Your Hiring Needs";
 
 // Optional social links. Unset by default; each renders only where a real
 // value is configured, so nothing shows a dead or placeholder link.

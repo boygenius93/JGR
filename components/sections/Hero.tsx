@@ -1,6 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
-import { PRIMARY_CTA_HREF } from "@/lib/constants";
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 export function Hero() {
   return (
@@ -9,18 +9,17 @@ export function Hero() {
       <Container className="relative">
         <p className="eyebrow">Fractional Recruiting</p>
         <h1 className="mt-6 max-w-4xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.5rem]">
-          Recruiting, without the agency part.
+          Make the hires that can’t wait.
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-          Just Genius gives growing healthcare and SaaS companies fractional
-          recruiting capacity and hiring infrastructure, minus the
-          agency-style fees and the headcount you&rsquo;re not ready to add
-          yet.
+          Recruiting support for lean healthtech and B2B SaaS teams. We can own one
+          critical search or take a defined set of roles off your team&rsquo;s plate,
+          working alongside the people you already have.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="hero_assessment">
-            Get a Recruiting Assessment
+            {PRIMARY_CTA_LABEL}
           </Button>
           <Button href="#how-it-works" variant="secondary" size="lg" trackId="hero_how_it_works">
             See How It Works
@@ -28,8 +27,7 @@ export function Hero() {
         </div>
 
         <p className="mt-6 text-sm text-stone-500">
-          No long-term contracts. No 20% placement fees. Just recruiting help,
-          when you need it.
+          Fixed-scope projects or fractional partnerships. No per-placement fees.
         </p>
       </Container>
     </section>

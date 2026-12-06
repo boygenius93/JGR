@@ -16,9 +16,9 @@ export function ServicePaths() {
           <ServicePathCard
             category="Fractional Recruiting"
             headline="Your recruiter without the full-time headcount."
-            description="Dedicated recruiting capacity that plugs into your team, tools, and hiring process, without requiring you to build a full internal recruiting function."
-            supporting="Best for companies with ongoing hiring demand that need an experienced recruiting partner."
-            indicators={["Ongoing", "Monthly", "Flexible"]}
+            description="We own an agreed set of searches and work in your tools. We can be your recruiting partner or work alongside your existing recruiter."
+            supporting="Best for sustained hiring needs or a defined surge your team cannot cover."
+            indicators={["Agreed Searches", "Monthly", "Initial Term"]}
             ctaLabel="Explore Fractional Recruiting"
             ctaHref="/fractional-recruiting"
             trackId="service_path_fractional"
@@ -27,8 +27,8 @@ export function ServicePaths() {
           <ServicePathCard
             category="Talent Projects"
             headline="Need something specific? Let’s fix it."
-            description="Focused recruiting and talent projects designed to solve a specific problem without committing to an ongoing engagement."
-            supporting="Best for companies that need a defined recruiting, hiring, or talent-acquisition project completed."
+            description="Start with a defined project: a scoped search, sourcing only, or a hiring process fix. No ongoing partnership required."
+            supporting="Best when you know which hire or part of the process needs help."
             indicators={["Fixed Scope", "Project Based", "Defined Outcome"]}
             ctaLabel="Explore Talent Projects"
             ctaHref="/talent-projects"

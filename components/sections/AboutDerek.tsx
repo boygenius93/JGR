@@ -11,7 +11,7 @@ export function AboutDerek() {
           <div className="relative mx-auto aspect-square w-56 overflow-hidden rounded-full border border-stone-200 bg-ivory-alt lg:mx-0 lg:w-full">
             <Image
               src="/images/derek.jpg"
-              alt="Derek, founder of Just Genius"
+              alt="Derek, a co-founder of Just Genius"
               fill
               sizes="(min-width: 1024px) 320px, 224px"
               className="object-cover"
@@ -31,8 +31,10 @@ export function AboutDerek() {
                 G&amp;A functions.
               </p>
               <p>
-                I started Just Genius so growing companies could get experienced
-                recruiting help without rushing into a full internal team.
+                I&rsquo;m one of the co-founders of Just Genius. We started it to give
+                growing teams experienced recruiting help for the work they
+                can&rsquo;t cover right now, whether that means running one search
+                or working alongside their recruiter.
               </p>
               <p>
                 I believe great recruiting is less about sending the most resumes

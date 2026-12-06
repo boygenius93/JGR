@@ -6,7 +6,7 @@ const FAQS: FAQItem[] = [
   {
     question: "What is fractional recruiting?",
     answer:
-      "Dedicated, part-time recruiting support instead of a full-time hire or a per-placement agency. You get consistent recruiting capacity without adding permanent headcount.",
+      "Dedicated, part-time recruiting support for agreed searches. We can work directly with your hiring managers or alongside your existing recruiter without adding permanent headcount.",
   },
   {
     question: "What’s the difference between Fractional Recruiting and a Talent Project?",
@@ -16,12 +16,12 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "Growing healthcare and SaaS companies that have outgrown founder-led hiring. Maybe they’re not ready for a full internal recruiting team yet, maybe they just don’t need one.",
+      "Healthtech and B2B SaaS teams with an important hire or a set of searches they need help covering. We work with founders, COOs, People leaders and hiring managers. You don’t have to be founder-led or lack an internal recruiter.",
   },
   {
     question: "What company stages do you work with?",
     answer:
-      "Seed through Series A is our sweet spot, since that’s usually when hiring outpaces internal recruiting capacity. We also work with Series B, Series C, and established companies that need extra recruiting support for a stretch.",
+      "Seed through Series B is our primary focus. We also work with teams outside that range when there is a well-defined hiring need we can own.",
   },
   {
     question: "Do you work with healthcare and SaaS?",
@@ -36,7 +36,7 @@ const FAQS: FAQItem[] = [
   {
     question: "How long are engagements?",
     answer:
-      "Fractional partnerships begin with a 90-day commitment. Talent Projects are fixed-scope and typically run days to a few weeks, depending on the project.",
+      "Foundation and Growth fractional partnerships start with a 90-day commitment. Embedded terms and fixed-scope Talent Project timelines are agreed separately.",
   },
   {
     question: "How many Embedded partnerships do you take on at once?",
@@ -46,7 +46,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Can you help with one difficult search?",
     answer:
-      "Yes. A Talent Sourcing Sprint is built for exactly that: focused sourcing support for a single role that’s proving hard to fill, without an ongoing engagement.",
+      "Yes. A Talent Sourcing Sprint ends with candidate presentation; your team runs interviews and offers. If you need us to run one search through offer support, we can scope that separately as a defined project.",
   },
   {
     question: "How does pricing work?",
@@ -56,7 +56,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Do you offer contingency recruiting?",
     answer:
-      "No. Just Genius runs on fractional and embedded engagements, not a pay-per-placement model.",
+      "No. We price the agreed fractional partnership or Talent Project, not each placement.",
   },
   {
     question: "What happens after I reach out?",

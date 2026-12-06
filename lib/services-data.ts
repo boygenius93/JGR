@@ -31,7 +31,7 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
     name: "Foundation",
     positioning: "Recruiting capacity when you need it.",
     bestFor:
-      "Companies with ongoing hiring needs that need dedicated recruiting support without a full-time recruiter.",
+      "Teams that need dedicated coverage for one or two priority searches, with or without an in-house recruiter.",
     capacity: "1–2 priority searches",
     features: [
       "Recruiting strategy",
@@ -53,7 +53,7 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
   {
     name: "Growth",
     positioning: "Your fractional recruiting partner.",
-    badge: "Most Popular",
+    badge: "Multi-search support",
     featured: true,
     bestFor: "Companies actively scaling and hiring across multiple functions.",
     capacity: "3–5 concurrent searches",
@@ -157,7 +157,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
     id: "sourcing-sprint",
     category: "Sourcing",
     name: "Talent Sourcing Sprint",
-    description: "Focused sourcing support for roles that are proving difficult to fill.",
+    description: "We map the market, reach out to candidates, and present a shortlist. Your team takes it from interviews through offer.",
     deliverables: [
       "Candidate profile calibration",
       "Talent-market mapping",
