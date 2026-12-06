@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { ProcessStep } from "@/components/ProcessStep";
@@ -44,6 +45,21 @@ export function HowItWorks() {
             <ProcessStep key={step.index} {...step} isLast={i === STEPS.length - 1} />
           ))}
         </div>
+        <aside aria-labelledby="hiring-resources" className="mt-10 max-w-xl rounded-lg border border-stone-200 bg-white p-6">
+          <h3 id="hiring-resources" className="text-lg font-semibold text-ink">Resources for your next hire</h3>
+          <ul className="mt-3 space-y-2 text-sm">
+            <li>
+              <Link href="/resources/recruiting-partnership" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                How we run a critical search or support your recruiting team
+              </Link>
+            </li>
+            <li>
+              <Link href="/resources/first-sales-hire" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                First sales hire worksheet for founders
+              </Link>
+            </li>
+          </ul>
+        </aside>
       </Container>
     </section>
   );
