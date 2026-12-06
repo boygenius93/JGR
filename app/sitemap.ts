@@ -5,6 +5,7 @@ const PUBLIC_ROUTES = [
   "/",
   "/fractional-recruiting",
   "/fractional-recruiting/saas",
+  "/fractional-recruiting/healthcare",
   "/talent-projects",
   "/who-we-help",
   "/about",

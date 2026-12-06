@@ -26,11 +26,18 @@ export default function FractionalRecruitingPage() {
             </Link>{" "}
             and when to keep the work in-house.
           </p>
-          <p className="mt-3 text-sm">
-            <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See fractional recruiting for B2B SaaS teams
-            </Link>
-          </p>
+          <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <li>
+              <Link href="/fractional-recruiting/healthcare" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                See fractional recruiting for healthcare and healthtech teams
+              </Link>
+            </li>
+            <li>
+              <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                See fractional recruiting for B2B SaaS teams
+              </Link>
+            </li>
+          </ul>
         </Container>
       </section>
       <Reveal>

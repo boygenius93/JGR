@@ -69,18 +69,23 @@ export function WhoWeServe() {
         </div>
 
         <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          <IndustryCard
-            title="Healthcare & Healthtech"
-            description="Companies building the technology and services behind clinical care and health operations."
-            examples={[
-              "Digital health",
-              "Care delivery",
-              "Healthcare SaaS",
-              "Healthcare AI",
-              "Clinical technology",
-              "Healthtech platforms",
-            ]}
-          />
+          <div className="flex flex-col gap-3">
+            <IndustryCard
+              title="Healthcare & Healthtech"
+              description="Companies building the technology and services behind clinical care and health operations."
+              examples={[
+                "Digital health",
+                "Care delivery",
+                "Healthcare SaaS",
+                "Healthcare AI",
+                "Clinical technology",
+                "Healthtech platforms",
+              ]}
+            />
+            <Link href="/fractional-recruiting/healthcare" className="self-start text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See fractional recruiting for healthcare and healthtech teams
+            </Link>
+          </div>
           <div className="flex flex-col gap-3">
             <IndustryCard
               title="SaaS"
