@@ -100,8 +100,8 @@ export default function SaasRecruitingPage() {
             roles stay with them and which we&rsquo;ll own.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm">
-            <Link href="/resources/recruiting-partnership" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See how we work
+            <Link href="/resources/recruiting-partnership#saas-first-two-weeks" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See a two-week platform engineering example
             </Link>
             <Link href="/talent-projects" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               Explore Talent Projects
