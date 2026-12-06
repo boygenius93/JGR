@@ -36,9 +36,9 @@ export function AboutFounders() {
             Meet the co-founders
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
-            We built Just Genius Recruiting to give growing healthcare and technology companies
-            experienced recruiting support when they need extra capacity. We can own a critical
-            search, work alongside an in-house recruiter, or help a team get its hiring process in order.
+            We built Just Genius Recruiting to give growing healthcare and SaaS technology companies
+            experienced recruiting support when they need extra capacity. We can own a search,
+            work alongside an in-house recruiter, or help a team get its hiring process in order.
             We’ve both recruited from inside growing companies, and we bring that same
             ownership to the teams we partner with.
           </p>
