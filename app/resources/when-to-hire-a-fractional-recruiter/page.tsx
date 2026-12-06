@@ -62,6 +62,17 @@ export default function FractionalRecruiterGuide() {
               to decide which work moves off their plate.
             </p>
             <p className="mt-5 text-sm font-semibold text-stone-600">By Just Genius Recruiting</p>
+            <div className="mt-7 flex flex-wrap items-center gap-3">
+              <a href="/resources/jgr-assets/Hiring-Handoff-Worksheet.pdf" download data-track="handoff_worksheet_download" className="inline-flex items-center justify-center rounded-md bg-ink px-5 py-2.5 text-sm font-semibold text-ivory transition-colors hover:bg-ink-soft focus-visible:outline-2">
+                Download the fillable worksheet
+              </a>
+              <a href="/resources/jgr-assets/Fractional-Recruiting-Decision-Guide.pdf" download data-track="fractional_decision_guide_download" className="inline-flex items-center justify-center rounded-md border border-stone-300 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-white focus-visible:outline-2">
+                Download the guide (PDF)
+              </a>
+            </div>
+            <p className="mt-3 text-sm text-stone-600">
+              Open the downloaded worksheet in a PDF reader to type and save your answers, or print a blank copy.
+            </p>
           </div>
         </Container>
       </header>
