@@ -2,7 +2,6 @@ import Link from "next/link";
 import { Container } from "@/components/Container";
 import { FractionalRecruiting } from "@/components/sections/FractionalRecruiting";
 import { WhyFractional } from "@/components/sections/WhyFractional";
-import { Testimonials } from "@/components/sections/Testimonials";
 import { Pricing } from "@/components/sections/Pricing";
 import { Reveal } from "@/components/Reveal";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -36,9 +35,6 @@ export default function FractionalRecruitingPage() {
       </section>
       <Reveal>
         <WhyFractional />
-      </Reveal>
-      <Reveal>
-        <Testimonials />
       </Reveal>
       <Reveal>
         <Pricing />
