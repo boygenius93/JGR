@@ -4,6 +4,7 @@ import { SITE_URL } from "@/lib/constants";
 const PUBLIC_ROUTES = [
   "/",
   "/fractional-recruiting",
+  "/fractional-recruiting/saas",
   "/talent-projects",
   "/who-we-help",
   "/about",

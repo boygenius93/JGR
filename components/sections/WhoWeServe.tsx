@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { IndustryCard } from "@/components/IndustryCard";
@@ -80,18 +81,23 @@ export function WhoWeServe() {
               "Healthtech platforms",
             ]}
           />
-          <IndustryCard
-            title="SaaS"
-            description="Software companies scaling product, go-to-market, and engineering teams at once."
-            examples={[
-              "B2B SaaS",
-              "Vertical SaaS",
-              "AI SaaS",
-              "Enterprise software",
-              "Workflow platforms",
-              "Developer tools",
-            ]}
-          />
+          <div className="flex flex-col gap-3">
+            <IndustryCard
+              title="SaaS"
+              description="Software companies scaling product, go-to-market, and engineering teams at once."
+              examples={[
+                "B2B SaaS",
+                "Vertical SaaS",
+                "AI SaaS",
+                "Enterprise software",
+                "Workflow platforms",
+                "Developer tools",
+              ]}
+            />
+            <Link href="/fractional-recruiting/saas" className="self-start text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See fractional recruiting for B2B SaaS teams
+            </Link>
+          </div>
         </div>
       </Container>
     </section>

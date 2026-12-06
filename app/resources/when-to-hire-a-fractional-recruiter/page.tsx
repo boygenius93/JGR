@@ -157,6 +157,10 @@ export default function FractionalRecruiterGuide() {
             Comparing engagement options?{" "}
             <Link href="/fractional-recruiting" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See JGR&rsquo;s fractional recruiting services.
+            </Link>{" "}
+            If you&rsquo;re hiring in software, see how we support{" "}
+            <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              B2B SaaS teams specifically.
             </Link>
           </p>
         </div>

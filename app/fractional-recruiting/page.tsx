@@ -27,6 +27,11 @@ export default function FractionalRecruitingPage() {
             </Link>{" "}
             and when to keep the work in-house.
           </p>
+          <p className="mt-3 text-sm">
+            <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See fractional recruiting for B2B SaaS teams
+            </Link>
+          </p>
         </Container>
       </section>
       <Reveal>
