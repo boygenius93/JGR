@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Logo } from "@/components/Logo";
 import { Container } from "@/components/Container";
 import { BRIEF_PATH } from "@/lib/hiring-brief";
-import { CONTACT_EMAIL, SITE_NAME, SITE_INITIALS, LINKEDIN_URL } from "@/lib/constants";
+import { SITE_NAME, SITE_INITIALS, LINKEDIN_URL } from "@/lib/constants";
 
 const footerLink =
   "inline-block py-1 text-sm leading-relaxed text-stone-600 underline-offset-4 hover:text-ink hover:underline focus-visible:underline";
@@ -31,7 +31,6 @@ export function Footer() {
       links: [
         { label: "About JGR", href: "/about" },
         { label: "Contact", href: "/contact" },
-        { label: CONTACT_EMAIL, href: `mailto:${CONTACT_EMAIL}` },
         ...(LINKEDIN_URL ? [{ label: "LinkedIn", href: LINKEDIN_URL, newTab: true }] : []),
       ],
     },
@@ -58,10 +57,6 @@ export function Footer() {
                     <li key={link.href}>
                       {"newTab" in link ? (
                         <a href={link.href} target="_blank" rel="noopener noreferrer" className={footerLink}>
-                          {link.label}
-                        </a>
-                      ) : link.href.startsWith("mailto:") ? (
-                        <a href={link.href} className={`${footerLink} break-words`}>
                           {link.label}
                         </a>
                       ) : (
