@@ -9,6 +9,11 @@ const FAQS: FAQItem[] = [
       "Dedicated, part-time recruiting support for agreed searches. We can work directly with your hiring managers or alongside your existing recruiter without adding permanent headcount.",
   },
   {
+    question: "How is JGR different from a traditional recruiting agency?",
+    answer:
+      "A traditional placement agency typically introduces candidates and earns a fee if you hire one. With JGR, you pay for a defined scope of recruiting work. If your team can run interviews and close hires but needs a stronger pipeline, we can focus just on finding, engaging, and screening candidates against criteria we agree on together. If you need more support, we can run the full search or improve how your team interviews and makes decisions. Either way, you know what we’ll own and what it’ll cost upfront, and your team makes the final hiring decision.",
+  },
+  {
     question: "What’s the difference between Fractional Recruiting and a Talent Project?",
     answer:
       "Fractional Recruiting is an ongoing monthly partnership for companies with continuous hiring demand. Talent Projects are fixed-scope engagements for a specific problem, like an ATS setup or one hard-to-fill role, with no ongoing commitment required.",
@@ -47,11 +52,6 @@ const FAQS: FAQItem[] = [
     question: "How does pricing work?",
     answer:
       "Every engagement is scoped around your hiring goals, complexity, seniority, and volume, so there isn’t a one-size number that fits every company. Let’s talk about what you’re building and we’ll recommend the right level of support and a price to match.",
-  },
-  {
-    question: "Do you offer contingency recruiting?",
-    answer:
-      "No. We price the agreed fractional partnership or Talent Project, not each placement.",
   },
   {
     question: "What happens after I reach out?",
