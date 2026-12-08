@@ -11,7 +11,7 @@ const sharedDomains = new Set(["gmail.com", "outlook.com", "hotmail.com", "yahoo
 
 export async function logWebsiteLead(
   data: Contact,
-  options: { key?: string; stage?: string; request?: typeof fetch } = {},
+  options: { key?: string; stage?: string; source?: string; request?: typeof fetch } = {},
 ): Promise<"disabled" | "created" | "contact_added" | "already_exists" | "review_in_gmail"> {
   const key = options.key?.trim();
   if (!key) return "disabled";
@@ -64,7 +64,7 @@ export async function logWebsiteLead(
   // The full inquiry remains in Gmail, not duplicated into the CRM.
   const stage = options.stage?.trim();
   await call("/clients/with-contact", {
-    client: { name: company, contact_email: email, description: "Source: JGR website contact form", ...(stage ? { stage } : {}) },
+    client: { name: company, contact_email: email, description: ["Source: JGR website contact form", options.source].filter(Boolean).join("\n"), ...(stage ? { stage } : {}) },
     contact,
   });
   return "created";

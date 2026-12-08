@@ -17,7 +17,7 @@ function row(label: string, value: string): string {
 }
 
 /** Internal notification sent to Just Genius when a new lead comes in. */
-export function buildNotificationEmail(data: ContactFormData) {
+export function buildNotificationEmail(data: ContactFormData, source = "") {
   const subject = `New inquiry: ${data.company} (${data.name})`;
   const html = `
     <div style="font-family:sans-serif;max-width:560px;margin:0 auto;">
@@ -26,6 +26,7 @@ export function buildNotificationEmail(data: ContactFormData) {
         ${row("Name", data.name)}
         ${row("Work email", data.email)}
         ${row("Company", data.company)}
+        ${row("Website source", source)}
       </table>
       ${
         data.message
