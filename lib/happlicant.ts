@@ -50,6 +50,7 @@ export async function logWebsiteLead(
   const matches = companyResults.data!.filter(row => [norm(row.name), norm(row.trading_name)].includes(norm(company)));
   if (matches.length) {
     const existing = matches[0];
+    if (!existing) return "review_in_gmail";
     const incomingDomain = domain(email);
     let host = "";
     try { host = new URL(existing.website || "").hostname.toLowerCase().replace(/^www\./, ""); } catch { /* No usable company URL. */ }
