@@ -1,0 +1,65 @@
+import Image from "next/image";
+import Link from "next/link";
+import { Container } from "@/components/Container";
+import { BOOKING_URL, SITE_URL } from "@/lib/constants";
+import { buildPageMetadata } from "@/lib/metadata";
+
+export const metadata = buildPageMetadata({
+  title: "Book a Hiring Call",
+  description: "Book a 30-minute call with Derek Johnson to talk through a hiring priority and where JGR could help.",
+  path: "/book",
+});
+
+export default function BookPage() {
+  const calendar = new URL(BOOKING_URL);
+  calendar.searchParams.set("embed_domain", new URL(SITE_URL).hostname);
+  calendar.searchParams.set("embed_type", "Inline");
+  calendar.searchParams.set("primary_color", "4536d9");
+
+  return (
+    <section className="py-10 sm:py-16 lg:py-20" aria-labelledby="booking-title">
+      <Container className="grid gap-y-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-x-12 lg:gap-y-7">
+        <header className="lg:col-start-1 lg:row-start-1">
+          <p className="eyebrow">Book a hiring call</p>
+          <h1 id="booking-title" className="mt-4 max-w-md text-4xl leading-[1.08] sm:text-5xl xl:text-6xl">
+            Bring one hiring priority.
+          </h1>
+          <p className="mt-5 max-w-md text-base leading-relaxed text-stone-600 sm:text-lg">
+            In 30 minutes, we’ll talk through the role or bottleneck, what your team can own, and where JGR could help.
+          </p>
+        </header>
+
+        <section aria-labelledby="availability-title" className="-mx-4 min-w-0 rounded-2xl border border-stone-200 bg-white shadow-sm sm:mx-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+          <div className="border-b border-stone-200 px-4 py-5 sm:flex sm:items-center sm:justify-between sm:gap-4 sm:px-6">
+            <div>
+              <h2 id="availability-title" className="text-xl">Choose a time</h2>
+              <p className="mt-1 text-sm text-stone-600">30-minute introductory call</p>
+            </div>
+            <a href={BOOKING_URL} className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 sm:mt-0" data-track="booking_open_calendly">
+              Open in Calendly
+            </a>
+          </div>
+          <iframe
+            src={calendar.href}
+            title="Choose a time with Derek Johnson on Calendly"
+            className="block h-[775px] w-full rounded-b-2xl border-0"
+          />
+        </section>
+
+        <div className="self-start lg:col-start-1 lg:row-start-2">
+          <div className="flex max-w-md items-center gap-4 rounded-2xl border border-stone-200 bg-white/60 p-4">
+            <Image src="/images/derek.jpg" alt="" width={56} height={56} className="h-14 w-14 shrink-0 rounded-full object-cover" />
+            <div>
+              <p className="font-semibold text-ink">Derek Johnson</p>
+              <p className="mt-1 text-sm text-stone-600">Co-Founder &amp; CEO, Just Genius Recruiting</p>
+            </div>
+          </div>
+          <p className="mt-6 text-sm leading-relaxed text-stone-600">
+            Prefer to start in writing?{" "}
+            <Link href="/contact" className="font-semibold text-accent underline underline-offset-4" data-track="booking_send_note">Send us a note</Link>.
+          </p>
+        </div>
+      </Container>
+    </section>
+  );
+}
