@@ -20,11 +20,11 @@ export const DESCRIPTION =
   "Recruiting support for lean healthtech and B2B SaaS teams, from a critical search to fractional recruiting alongside your team.";
 
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "team@jgrtalent.com";
-export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL ?? "";
+export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendly.com/derek-jgrtalent/30min";
 
-/** Primary conversion target: the booking link when configured, otherwise the contact page. */
-export const PRIMARY_CTA_HREF = BOOKING_URL ? BOOKING_URL : "/contact";
-export const PRIMARY_CTA_LABEL = BOOKING_URL ? "Book a Hiring Call" : "Talk About Your Hiring Needs";
+/** Route visitors through the branded booking page. */
+export const PRIMARY_CTA_HREF = "/book";
+export const PRIMARY_CTA_LABEL = "Book a Hiring Call";
 
 // Optional social links. Unset by default; each renders only where a real
 // value is configured, so nothing shows a dead or placeholder link.
