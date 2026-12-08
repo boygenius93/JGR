@@ -2,6 +2,7 @@
 
 import { useEffect } from "react";
 import { track } from "@vercel/analytics";
+import { captureInquirySource } from "@/lib/inquiry-source";
 
 /**
  * Lightweight conversion tracking via event delegation.
@@ -11,6 +12,7 @@ import { track } from "@vercel/analytics";
  */
 export function AnalyticsListener() {
   useEffect(() => {
+    captureInquirySource();
     function handleClick(event: MouseEvent) {
       const target = (event.target as HTMLElement)?.closest<HTMLElement>("[data-track]");
       const eventName = target?.dataset.track;

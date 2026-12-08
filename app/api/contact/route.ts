@@ -4,6 +4,7 @@ import { validateContactForm, looksLikeSpam, type ContactFormData } from "@/lib/
 import { buildNotificationEmail, buildConfirmationEmail } from "@/lib/email";
 import { CONTACT_EMAIL } from "@/lib/constants";
 import { logWebsiteLead } from "@/lib/happlicant";
+import { formatInquirySource } from "@/lib/inquiry-source";
 
 export const runtime = "nodejs";
 
@@ -55,7 +56,8 @@ export async function POST(request: Request) {
     // The internal notification is the actual lead delivery — if this fails, the
     // submission did not reach Just Genius, so the request must fail loudly.
     // (The Resend SDK returns { data, error } rather than throwing on API errors.)
-    const notification = buildNotificationEmail(data);
+    const source = formatInquirySource(body.attribution);
+    const notification = buildNotificationEmail(data, source);
     const { error: notificationError } = await resend.emails.send({
       from: fromAddress,
       to: CONTACT_EMAIL,
@@ -76,6 +78,7 @@ export async function POST(request: Request) {
     const crm = logWebsiteLead(data, {
       key: process.env.HAPPLICANT_API_KEY,
       stage: process.env.HAPPLICANT_LEAD_STAGE,
+      source,
     }).then(status => {
       if (status === "review_in_gmail") console.warn("Happlicant match requires manual review in Gmail.");
     }).catch(() => {

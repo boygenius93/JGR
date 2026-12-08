@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState, type FormEvent } from "react";
 import { track } from "@vercel/analytics";
 import { Button } from "@/components/Button";
+import { captureInquirySource } from "@/lib/inquiry-source";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -40,6 +41,7 @@ export function ContactForm() {
       message: formData.get("message"),
       website: formData.get("website"),
       renderedAt: renderedAt.current,
+      attribution: captureInquirySource(),
     };
 
     try {
