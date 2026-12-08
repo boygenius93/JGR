@@ -3,6 +3,7 @@ import { Resend } from "resend";
 import { validateContactForm, looksLikeSpam, type ContactFormData } from "@/lib/validation";
 import { buildNotificationEmail, buildConfirmationEmail } from "@/lib/email";
 import { CONTACT_EMAIL } from "@/lib/constants";
+import { logWebsiteLead } from "@/lib/happlicant";
 
 export const runtime = "nodejs";
 
@@ -71,6 +72,16 @@ export async function POST(request: Request) {
       );
     }
 
+    // CRM logging is additional; it must not interrupt the existing email flow.
+    const crm = logWebsiteLead(data, {
+      key: process.env.HAPPLICANT_API_KEY,
+      stage: process.env.HAPPLICANT_LEAD_STAGE,
+    }).then(status => {
+      if (status === "review_in_gmail") console.warn("Happlicant match requires manual review in Gmail.");
+    }).catch(() => {
+      console.error("Happlicant website lead logging failed; the inquiry remains in Gmail.");
+    });
+
     // The confirmation email is a courtesy — the lead is already captured above,
     // so a failure here is logged but doesn't fail the whole submission.
     const confirmation = buildConfirmationEmail(data);
@@ -84,6 +95,7 @@ export async function POST(request: Request) {
       console.error("Failed to send prospect confirmation email:", confirmationError);
     }
 
+    await crm;
     return NextResponse.json({ success: true });
   } catch (error) {
     console.error("Failed to send contact form email:", error);
