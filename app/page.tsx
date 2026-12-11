@@ -19,7 +19,7 @@ export async function generateMetadata(
       ...verification,
       other: {
         ...verification?.other,
-        "business-profile-verification": "HGJn6SAAOLC8o1xk-aHK8tE7dqoA317I324l2ZPHJpM",
+        "business-profile-verification": "WHUE7cAK88z6KaKx8ZO6pfp8NhpILRcAQewCJ3u3i9g",
       },
     },
   };
