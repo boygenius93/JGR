@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { BOOKING_URL, SITE_URL } from "@/lib/constants";
+import { campaignTags } from "@/lib/campaign-tags";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
@@ -10,8 +11,20 @@ export const metadata = buildPageMetadata({
   path: "/book",
 });
 
-export default function BookPage() {
-  const calendar = new URL(BOOKING_URL);
+type SearchParams = Record<string, string | string[] | undefined>;
+
+export default async function BookPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
+  const query = await searchParams;
+  const tags = campaignTags({
+    get: (key) => {
+      const value = query[key];
+      return Array.isArray(value) ? value[0] ?? null : value ?? null;
+    },
+  });
+  const direct = new URL(BOOKING_URL);
+  for (const [key, value] of tags) direct.searchParams.set(key, value);
+  const calendar = new URL(direct);
+  const contact = tags.size ? `/contact?${tags}` : "/contact";
   calendar.searchParams.set("embed_domain", new URL(SITE_URL).hostname);
   calendar.searchParams.set("embed_type", "Inline");
   calendar.searchParams.set("primary_color", "4536d9");
@@ -35,7 +48,7 @@ export default function BookPage() {
               <h2 id="availability-title" className="text-xl">Choose a time</h2>
               <p className="mt-1 text-sm text-stone-600">30-minute introductory call</p>
             </div>
-            <a href={BOOKING_URL} className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 sm:mt-0" data-track="booking_open_calendly">
+            <a href={direct.href} className="mt-3 inline-block text-sm font-semibold text-accent underline underline-offset-4 sm:mt-0" data-track="booking_open_calendly">
               Open in Calendly
             </a>
           </div>
@@ -56,7 +69,7 @@ export default function BookPage() {
           </div>
           <p className="mt-6 text-sm leading-relaxed text-stone-600">
             Prefer to start in writing?{" "}
-            <Link href="/contact" className="font-semibold text-accent underline underline-offset-4" data-track="booking_send_note">Send us a note</Link>.
+            <Link href={contact} className="font-semibold text-accent underline underline-offset-4" data-track="booking_send_note">Send us a note</Link>.
           </p>
         </div>
       </Container>
