@@ -9,10 +9,10 @@ export function ServicePaths() {
         <SectionHeader
           eyebrow="How We Can Help"
           title="Recruiting support that fits where you are."
-          description="Whether you need an experienced recruiter in your corner or help solving one specific hiring challenge, Just Genius can meet you where you are."
+          description="Get help with a set of searches, bring in an embedded recruiting partner, or solve one specific hiring challenge."
         />
 
-        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
           <ServicePathCard
             category="Fractional Recruiting"
             headline="Your recruiter without the full-time headcount."
@@ -23,6 +23,16 @@ export function ServicePaths() {
             ctaHref="/fractional-recruiting"
             trackId="service_path_fractional"
             featured
+          />
+          <ServicePathCard
+            category="Embedded Recruiting"
+            headline="A partner to run recruiting with you."
+            description="We work inside your team to run searches, plan hiring with leadership, manage your recruiting tools, and coach hiring managers."
+            supporting="We take on one embedded partnership at a time."
+            indicators={["Hiring Strategy", "Recruiting Operations"]}
+            ctaLabel="Check Availability"
+            ctaHref="/fractional-recruiting#embedded-recruiting"
+            trackId="service_path_embedded"
           />
           <ServicePathCard
             category="Talent Projects"

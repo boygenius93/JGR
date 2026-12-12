@@ -15,7 +15,13 @@ export function Pricing() {
 
         <div className="mt-12 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-3">
           {FRACTIONAL_PLANS.map((plan) => (
-            <PricingCard key={plan.name} {...plan} />
+            plan.name === "Embedded" ? (
+              <div key={plan.name} id="embedded-recruiting" className="h-full scroll-mt-28">
+                <PricingCard {...plan} />
+              </div>
+            ) : (
+              <PricingCard key={plan.name} {...plan} />
+            )
           ))}
         </div>
 
