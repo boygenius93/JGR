@@ -1,23 +1,87 @@
+import Image from "next/image";
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { HiringBriefSignup } from "@/components/HiringBriefSignup";
+import { SectionJumpLink } from "@/components/SectionJumpLink";
 import { buildPageMetadata } from "@/lib/metadata";
 import { BRIEF_PATH, BRIEF_PITCH } from "@/lib/hiring-brief";
 
 export const metadata = buildPageMetadata({ title: "The Hiring Brief", description: BRIEF_PITCH, path: BRIEF_PATH });
 
+const columns = [
+  { label: "The decision", title: "Know what to do next.", detail: "Should you open the role, fix the interview process, or bring in help? We take one decision at a time." },
+  { label: "The tradeoff", title: "See what you’re giving up.", detail: "Hear how we’d weigh the options when budget, timing, and the rest of the hiring plan are all in play." },
+  { label: "The tool", title: "Bring something to your next meeting.", detail: "Take a worksheet, a checklist, or a set of questions you can use with your team right away." },
+];
+
 export default function HiringBriefPage() {
   return (
-    <div className="bg-ivory-alt">
-      <Container className="py-14 sm:py-24">
-        <div className="grid gap-10 lg:grid-cols-[1.08fr_1fr] lg:items-start">
-          <div className="max-w-xl pt-4">
-            <p className="eyebrow">A newsletter by JGR</p>
-            <h1 className="mt-4 text-5xl leading-[1.05] text-ink sm:text-6xl">The Hiring Brief</h1>
-            <p className="mt-5 text-lg leading-relaxed text-stone-700">{BRIEF_PITCH}</p>
-            <p className="mt-5 text-sm font-semibold text-stone-600">By Derek Johnson &amp; Simone King</p>
+    <div className="bg-ivory">
+      <section aria-labelledby="hiring-brief-title" className="overflow-hidden bg-ink text-ivory">
+        <Container className="grid items-center gap-9 py-11 sm:gap-12 sm:py-16 lg:grid-cols-[minmax(0,1.14fr)_minmax(0,0.86fr)] lg:gap-14 lg:py-20">
+          <div className="min-w-0">
+            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.15em] text-accent-soft">
+              <span aria-hidden="true" className="h-0.5 w-7 shrink-0 bg-[#a99fff]" />
+              An editorial newsletter from JGR
+            </p>
+            <h1 id="hiring-brief-title" className="mt-5 text-5xl leading-none tracking-[-0.072em] text-ivory sm:text-7xl lg:text-[5.25rem] xl:text-[6.25rem]">The Hiring <span className="lg:block">Brief</span></h1>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-100 sm:text-xl">
+              One hiring decision and one practical tool every other week, for leaders building teams in SaaS and healthcare.
+            </p>
+            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <SectionJumpLink href="#subscribe" trackId="brief_hero_subscribe" className="inline-flex min-h-12 items-center justify-center rounded-md bg-ivory px-5 py-3 text-sm font-bold text-ink transition-colors hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
+                Get the first issue <span aria-hidden="true" className="ml-2">↓</span>
+              </SectionJumpLink>
+              <span className="text-sm text-stone-300">Launching January 2027</span>
+            </div>
           </div>
-          <HiringBriefSignup />
-        </div>
+          <div className="relative isolate min-w-0 overflow-hidden rounded-xl border border-white/20 bg-[#3b2bc2] bg-gradient-to-br from-[#4939df] to-[#271d66] p-5 shadow-raised sm:p-8 lg:p-9">
+            <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 -right-24 -z-10 h-80 w-80 rounded-full border-[30px] border-[#7466fc]/40 before:absolute before:inset-4 before:rounded-full before:border before:border-white/20 after:absolute after:-inset-12 after:rounded-full after:border after:border-white/15" />
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/25 pb-3 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-accent-soft">
+              <span>Inside the Brief</span><span>Sample topic</span>
+            </div>
+            <p className="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-[#ded8ff] sm:mt-7">The hiring decision</p>
+            <p className="mt-2 max-w-sm text-2xl font-bold leading-tight tracking-[-0.045em] text-ivory sm:text-3xl lg:text-4xl">
+              Your first sales hire: build the sales motion or run it?
+            </p>
+            <p className="mt-4 max-w-[30ch] text-sm leading-relaxed text-[#f0edff]">Those are two different jobs. The right brief starts with knowing which one you need.</p>
+            <Link href="/resources/first-sales-hire" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+              See the First Sales Hire Worksheet <span aria-hidden="true" className="ml-1">→</span>
+            </Link>
+          </div>
+        </Container>
+      </section>
+
+      <section aria-labelledby="brief-inside-title" className="border-b border-stone-200 bg-ivory">
+        <Container className="py-11 sm:py-16">
+          <p className="eyebrow">The format</p>
+          <h2 id="brief-inside-title" className="mt-2 text-3xl leading-tight tracking-tight text-ink sm:text-4xl">What lands in your inbox</h2>
+          <dl className="mt-7 grid gap-4 sm:grid-cols-3 sm:gap-5">
+            {columns.map((card, index) => (
+              <div key={card.label} className="min-w-0 rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+                <dt className="text-xs font-bold uppercase tracking-[0.13em] text-accent"><span aria-hidden="true">0{index + 1} / </span>{card.label}</dt>
+                <dd className="mt-2">
+                  <p className="text-lg font-bold leading-snug tracking-tight text-ink">{card.title}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-stone-700">{card.detail}</p>
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </Container>
+      </section>
+
+      <Container className="py-10 sm:py-14">
+        <HiringBriefSignup />
+        <aside aria-labelledby="brief-editors-title" className="mt-8 flex flex-col gap-4 border-t border-stone-200 pt-6 sm:flex-row sm:items-center">
+          <div className="flex shrink-0 -space-x-2" aria-hidden="true">
+            <Image src="/images/derek.jpg" alt="" width={48} height={48} className="h-12 w-12 rounded-full border-2 border-ivory object-cover" />
+            <Image src="/images/simone-king.jpg" alt="" width={48} height={48} className="h-12 w-12 rounded-full border-2 border-ivory object-cover" />
+          </div>
+          <div>
+            <h2 id="brief-editors-title" className="font-bold text-ink">Written by Derek Johnson &amp; Simone King</h2>
+            <p className="mt-1 text-sm leading-relaxed text-stone-700">From the co-founders of Just Genius Recruiting, drawing on what we’ve learned building hiring teams from the inside.</p>
+          </div>
+        </aside>
       </Container>
     </div>
   );
