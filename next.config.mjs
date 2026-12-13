@@ -8,6 +8,13 @@ const nextConfig = {
   },
   async headers() {
     return [
+      ...[
+        "/resources/first-sales-hire",
+        "/resources/jgr-assets/First-Sales-Hire-Worksheet.pdf",
+      ].map((source) => ({
+        source,
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      })),
       {
         source: "/:path*",
         headers: [
