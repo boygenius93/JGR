@@ -46,7 +46,7 @@ export function HowItWorks() {
           ))}
         </div>
         <aside aria-labelledby="hiring-resources" className="mt-10 max-w-xl rounded-lg border border-stone-200 bg-ivory p-6">
-          <h3 id="hiring-resources" className="text-lg font-semibold text-ink">Resources for your next hire</h3>
+          <h3 id="hiring-resources" className="text-lg font-semibold text-ink">Resources for your hiring team</h3>
           <ul className="mt-3 space-y-2 text-sm">
             <li>
               <Link href="/resources/recruiting-partnership" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
@@ -59,8 +59,8 @@ export function HowItWorks() {
               </Link>
             </li>
             <li>
-              <Link href="/resources/first-sales-hire" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-                First sales hire worksheet for founders
+              <Link href="/talent-projects#recruiting-ops-example" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                See how we fix an inconsistent interview process
               </Link>
             </li>
           </ul>

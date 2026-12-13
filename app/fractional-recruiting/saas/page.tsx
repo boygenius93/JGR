@@ -150,10 +150,10 @@ export default function SaasRecruitingPage() {
                 if you already have one.
               </li>
               <li>
-                <Link href="/resources/first-sales-hire" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-                  First Sales Hire Worksheet
-                </Link>{" "}
-                to decide what your first account executive should own.
+                <a href="/resources/jgr-assets/Hiring-Handoff-Worksheet.pdf" download data-track="saas_hiring_handoff_worksheet_download" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                  Hiring Handoff Worksheet (PDF)
+                </a>{" "}
+                to decide what to hand off on a priority GTM, engineering, product, or G&amp;A search.
               </li>
             </ul>
           </div>
