@@ -99,6 +99,31 @@ export default function SaasRecruitingPage() {
             pipeline with you. If you already have a recruiter, we decide together which
             roles stay with them and which we&rsquo;ll own.
           </p>
+          <article id="saas-hiring-handoff-example" aria-labelledby="saas-handoff-example-title" className="mt-7 max-w-3xl scroll-mt-24 rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+            <h3 id="saas-handoff-example-title" className="text-xl leading-snug text-ink">
+              What it looks like to hand off one search
+            </h3>
+            <p className="mt-2 text-sm font-semibold text-accent">Example: hiring an Implementation Lead</p>
+            <p className="mt-4 leading-relaxed text-stone-700">
+              Two new customers are waiting to go live. Your Customer Success lead is covering onboarding, and your recruiter is already running two other searches. You need someone to move this hire without taking over the rest of recruiting.
+            </p>
+            <p className="mt-4 leading-relaxed text-stone-700">
+              <strong className="text-ink">JGR owns the search.</strong>{" "}
+              We agree on what the hire needs to do, find and screen candidates, and share the pipeline in your ATS so you can see who&rsquo;s moving forward and why.
+            </p>
+            <p className="mt-4 leading-relaxed text-stone-700">
+              <strong className="text-ink">Your team stays in control.</strong>{" "}
+              Your recruiter keeps their other searches. Your hiring team runs the interviews and decides who gets the offer.
+            </p>
+            <p className="mt-4 leading-relaxed text-stone-700">
+              We agree on the scope and fee before we start. There&rsquo;s no separate placement fee when you hire.
+            </p>
+            <div className="mt-5">
+              <Button href="/book?help=search" variant="secondary" trackId="saas_handoff_example_book">
+                Talk through a priority hire
+              </Button>
+            </div>
+          </article>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm">
             <Link href="/resources/recruiting-partnership#saas-first-two-weeks" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See a two-week platform engineering example
