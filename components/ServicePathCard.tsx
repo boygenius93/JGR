@@ -25,7 +25,7 @@ export function ServicePathCard({
   return (
     <div
       className={cn(
-        "flex h-full flex-col rounded-lg border bg-white p-8 sm:p-10",
+        "flex h-full flex-col rounded-lg border bg-ivory p-8 sm:p-10",
         featured ? "border-2 border-accent" : "border-stone-200"
       )}
     >

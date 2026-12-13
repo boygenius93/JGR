@@ -2,7 +2,7 @@ import type { Testimonial } from "@/lib/testimonials-data";
 
 export function TestimonialCard({ testimonial }: { testimonial: Testimonial }) {
   return (
-    <div className="flex h-full flex-col rounded-lg border border-stone-200 bg-white p-7">
+    <div className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-7">
       <span className="text-4xl leading-none text-accent/40" aria-hidden="true">
         &ldquo;
       </span>

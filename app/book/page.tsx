@@ -68,7 +68,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
           </p>
         </header>
 
-        <section aria-labelledby="availability-title" className="-mx-4 min-w-0 rounded-2xl border border-stone-200 bg-white shadow-sm sm:mx-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+        <section aria-labelledby="availability-title" className="-mx-4 min-w-0 rounded-2xl border border-stone-200 bg-ivory shadow-sm sm:mx-0 lg:col-start-2 lg:row-start-1 lg:row-span-2">
           <div className="border-b border-stone-200 px-4 py-5 sm:flex sm:items-center sm:justify-between sm:gap-4 sm:px-6">
             <div>
               <h2 id="availability-title" className="text-xl">Choose a time</h2>
@@ -86,7 +86,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
         </section>
 
         <div className="self-start lg:col-start-1 lg:row-start-2">
-          <div className="flex max-w-md items-center gap-4 rounded-2xl border border-stone-200 bg-white/60 p-4">
+          <div className="flex max-w-md items-center gap-4 rounded-2xl border border-stone-200 bg-ivory p-4">
             <Image src="/images/derek.jpg" alt="" width={56} height={56} className="h-14 w-14 shrink-0 rounded-full object-cover" />
             <div>
               <p className="font-semibold text-ink">Derek Johnson</p>

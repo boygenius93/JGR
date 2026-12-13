@@ -22,7 +22,7 @@ export function WhoWeServe() {
         />
 
         <div aria-label="When to bring in Just Genius" className="mt-10 grid gap-6 lg:grid-cols-2">
-          <article className="rounded-lg border border-stone-200 bg-white p-6 sm:p-7">
+          <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">I’m making a pivotal hire</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
               Maybe you’re hiring your first sales leader or a technical lead.
@@ -30,7 +30,7 @@ export function WhoWeServe() {
               run the parts of the search you want to hand off.
             </p>
           </article>
-          <article className="rounded-lg border border-stone-200 bg-white p-6 sm:p-7">
+          <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">My team is at capacity</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
               Maybe your recruiter is focused on clinical roles while a critical
@@ -41,7 +41,7 @@ export function WhoWeServe() {
           </article>
         </div>
 
-        <div className="mt-10 rounded-lg border border-stone-200 bg-white px-6 py-5 sm:px-7">
+        <div className="mt-10 rounded-lg border border-stone-200 bg-ivory px-6 py-5 sm:px-7">
           <div className="flex flex-wrap items-center justify-between gap-4">
             <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
               Early <span className="text-stone-300">→</span> Growth

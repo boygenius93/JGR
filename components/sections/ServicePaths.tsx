@@ -54,7 +54,7 @@ export function ServicePaths() {
             <details
               key={path.id}
               name="jgr-homepage-service-path"
-              className="group rounded-lg border border-stone-200 bg-white open:border-accent"
+              className="group rounded-lg border border-stone-200 bg-ivory open:border-accent"
             >
               <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 rounded-lg px-4 py-4 font-semibold text-ink hover:bg-stone-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent sm:px-6 [&::-webkit-details-marker]:hidden">
                 {path.choice}

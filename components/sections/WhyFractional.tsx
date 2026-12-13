@@ -49,7 +49,7 @@ export function WhyFractional() {
         </p>
 
         <div className="relative mt-4 sm:mt-12">
-          <div className="overflow-x-auto rounded-lg border border-stone-200 bg-white">
+          <div className="overflow-x-auto rounded-lg border border-stone-200 bg-ivory">
             <table className="w-full min-w-[640px] border-collapse text-sm">
               <thead>
                 <tr className="border-b border-stone-200">

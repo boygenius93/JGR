@@ -58,7 +58,7 @@ export default function HiringBriefPage() {
           <h2 id="brief-inside-title" className="mt-2 text-3xl leading-tight tracking-tight text-ink sm:text-4xl">What lands in your inbox</h2>
           <dl className="mt-7 grid gap-4 sm:grid-cols-3 sm:gap-5">
             {columns.map((card, index) => (
-              <div key={card.label} className="min-w-0 rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+              <div key={card.label} className="min-w-0 rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
                 <dt className="text-xs font-bold uppercase tracking-[0.13em] text-accent"><span aria-hidden="true">0{index + 1} / </span>{card.label}</dt>
                 <dd className="mt-2">
                   <p className="text-lg font-bold leading-snug tracking-tight text-ink">{card.title}</p>

@@ -30,7 +30,7 @@ export function TalentExpertise() {
           description="Clinical and healthcare, technical, go-to-market, and G&A: recruiting support across every function a growing team needs."
         />
 
-        <div className="mt-10 rounded-lg border border-stone-200 bg-white p-7 sm:p-8">
+        <div className="mt-10 rounded-lg border border-stone-200 bg-ivory p-7 sm:p-8">
           <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4">
             {CATEGORIES.map((category) => (
               <div key={category.title}>

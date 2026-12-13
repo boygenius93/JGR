@@ -46,7 +46,7 @@ export function AboutFounders() {
 
         <div className="mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-2 lg:gap-8">
           {founders.map((founder) => (
-            <article key={founder.name} className="rounded-2xl border border-stone-200 bg-white/60 px-6 py-8 sm:px-8">
+            <article key={founder.name} className="rounded-2xl border border-stone-200 bg-ivory px-6 py-8 sm:px-8">
               <div className="relative mx-auto aspect-square w-44 overflow-hidden rounded-full border border-stone-200 bg-ivory-alt sm:w-52">
                 <Image
                   src={founder.image}

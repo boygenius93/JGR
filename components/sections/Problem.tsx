@@ -25,7 +25,7 @@ export function Problem() {
           {PAIN_POINTS.map((point) => (
             <li
               key={point}
-              className="flex items-start gap-3 rounded-md border border-stone-200 bg-white px-5 py-4"
+              className="flex items-start gap-3 rounded-md border border-stone-200 bg-ivory px-5 py-4"
             >
               <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
               <span className="text-stone-700">{point}</span>

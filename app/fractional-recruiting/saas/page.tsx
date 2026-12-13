@@ -77,7 +77,7 @@ export default function SaasRecruitingPage() {
           <h2 id="saas-fit" className="text-3xl leading-tight text-ink sm:text-4xl">When we can help</h2>
           <div className="mt-7 grid gap-5 md:grid-cols-2">
             {SCENARIOS.map(({ lane, title, description }) => (
-              <article key={lane} className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+              <article key={lane} className="rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
                 <p className="eyebrow">{lane}</p>
                 <h3 className="mt-2 text-xl leading-snug text-ink">{title}</h3>
                 <p className="mt-3 leading-relaxed text-stone-700">{description}</p>
@@ -99,7 +99,7 @@ export default function SaasRecruitingPage() {
             pipeline with you. If you already have a recruiter, we decide together which
             roles stay with them and which we&rsquo;ll own.
           </p>
-          <article id="saas-hiring-handoff-example" aria-labelledby="saas-handoff-example-title" className="mt-7 max-w-3xl scroll-mt-24 rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+          <article id="saas-hiring-handoff-example" aria-labelledby="saas-handoff-example-title" className="mt-7 max-w-3xl scroll-mt-24 rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
             <h3 id="saas-handoff-example-title" className="text-xl leading-snug text-ink">
               What it looks like to hand off one search
             </h3>
@@ -140,7 +140,7 @@ export default function SaasRecruitingPage() {
 
       <section aria-labelledby="saas-resources" className="py-14 sm:py-20">
         <Container>
-          <div className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+          <div className="rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
             <h2 id="saas-resources" className="text-xl text-ink">Still working out what you need?</h2>
             <ul className="mt-4 space-y-3 text-sm text-stone-700">
               <li>

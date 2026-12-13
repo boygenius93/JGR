@@ -77,7 +77,7 @@ export default function HealthcareRecruitingPage() {
           <h2 id="healthcare-fit" className="text-3xl leading-tight text-ink sm:text-4xl">When we can help</h2>
           <div className="mt-7 grid gap-5 md:grid-cols-2">
             {SCENARIOS.map(({ lane, title, description }) => (
-              <article key={lane} className="rounded-lg border border-stone-200 bg-white p-5 sm:p-6">
+              <article key={lane} className="rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
                 <p className="eyebrow">{lane}</p>
                 <h3 className="mt-2 text-xl leading-snug text-ink">{title}</h3>
                 <p className="mt-3 leading-relaxed text-stone-700">{description}</p>

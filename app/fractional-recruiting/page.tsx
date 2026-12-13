@@ -17,7 +17,7 @@ export default function FractionalRecruitingPage() {
   return (
     <>
       <FractionalRecruiting />
-      <section aria-labelledby="fractional-decision-guide" className="border-y border-stone-200 bg-white py-8">
+      <section aria-labelledby="fractional-decision-guide" className="border-y border-stone-200 bg-ivory py-8">
         <Container>
           <h2 id="fractional-decision-guide" className="font-semibold text-ink">Already have a recruiter?</h2>
           <p className="mt-2 text-sm leading-relaxed text-stone-700">

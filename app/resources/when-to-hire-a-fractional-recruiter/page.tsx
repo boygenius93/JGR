@@ -128,7 +128,7 @@ export default function FractionalRecruiterGuide() {
             </h2>
             <dl className="mt-5 grid gap-4 sm:grid-cols-3">
               {OPTIONS.map(({ title, body }) => (
-                <div key={title} className="rounded-lg border border-stone-200 bg-white p-5">
+                <div key={title} className="rounded-lg border border-stone-200 bg-ivory p-5">
                   <dt className="font-semibold text-ink">{title}</dt>
                   <dd className="mt-2 text-sm leading-relaxed">{body}</dd>
                 </div>
