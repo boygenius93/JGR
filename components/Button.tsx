@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SectionJumpLink } from "@/components/SectionJumpLink";
 import { cn } from "@/lib/utils";
 
 type ButtonVariant = "primary" | "secondary" | "ghost" | "inverse" | "inverse-outline";
@@ -33,6 +34,7 @@ interface CommonProps {
 
 type ButtonAsLink = CommonProps & {
   href: string;
+  sectionJump?: boolean;
   onClick?: () => void;
   type?: never;
 };
@@ -47,6 +49,13 @@ export function Button(props: ButtonAsLink | ButtonAsButton) {
   const classes = cn(base, variants[variant], sizes[size], className);
 
   if ("href" in props && props.href) {
+    if (props.sectionJump && props.href.startsWith("#")) {
+      return (
+        <SectionJumpLink href={props.href} className={classes} trackId={trackId}>
+          {children}
+        </SectionJumpLink>
+      );
+    }
     const isExternal = /^https?:\/\//.test(props.href);
     return (
       <Link

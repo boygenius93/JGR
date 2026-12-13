@@ -41,7 +41,7 @@ const buyerPaths = [
 
 export function ServicePaths() {
   return (
-    <section id="services" className="scroll-mt-24 pb-20 pt-6 sm:pb-28 sm:pt-8">
+    <section id="services" tabIndex={-1} className="scroll-mt-24 pb-20 pt-6 sm:pb-28 sm:pt-8">
       <Container>
         <SectionHeader
           eyebrow="How We Can Help"

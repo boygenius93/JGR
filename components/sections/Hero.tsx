@@ -21,7 +21,7 @@ export function Hero() {
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="hero_assessment">
             {PRIMARY_CTA_LABEL}
           </Button>
-          <Button href="#services" variant="secondary" size="lg" trackId="hero_find_recruiting_support">
+          <Button href="#services" sectionJump variant="secondary" size="lg" trackId="hero_find_recruiting_support">
             Find the Right Recruiting Support
           </Button>
         </div>

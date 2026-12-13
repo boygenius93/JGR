@@ -40,7 +40,7 @@ export function Problem() {
           <p className="mt-2 text-xl leading-relaxed text-ink">
             You might just need someone to own the work your team can&rsquo;t take on right now.
           </p>
-          <Button href="#services" variant="secondary" className="mt-8" trackId="problem_see_how_we_help">
+          <Button href="#services" sectionJump variant="secondary" className="mt-8" trackId="problem_see_how_we_help">
             See How We Help
           </Button>
         </div>
