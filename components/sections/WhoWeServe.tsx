@@ -17,11 +17,12 @@ export function WhoWeServe() {
       <Container>
         <SectionHeader
           eyebrow="Who We Serve"
-          title="When a priority hire needs more attention."
-          description="We work with founders, COOs, People leaders, and hiring managers at healthcare and SaaS companies when an important search needs more capacity than they have."
+          heading="h1"
+          title="When hiring needs more time or a better process."
+          description="We work with founders, COOs, People leaders, and hiring managers at healthcare and SaaS companies when an important search needs more attention or their hiring process needs work."
         />
 
-        <div aria-label="When to bring in Just Genius" className="mt-10 grid gap-6 lg:grid-cols-2">
+        <div aria-label="When to bring in Just Genius" className="mt-10 grid gap-6 lg:grid-cols-3">
           <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">I’m making a pivotal hire</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
@@ -38,6 +39,11 @@ export function WhoWeServe() {
               alongside your team, while you keep pipeline visibility and make
               the hiring decision.
             </p>
+          </article>
+          <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
+            <h3 className="text-xl text-ink">We need to fix how we hire</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">Maybe interview feedback is scattered and every manager uses a different scorecard. We can set up consistent interview stages and scorecards in your ATS while your team keeps running the searches.</p>
+            <Link href="/talent-projects#recruiting-ops-example" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">See a recruiting ops example</Link>
           </article>
         </div>
 

@@ -64,7 +64,7 @@ export function FAQ() {
   return (
     <section className="py-20 sm:py-28">
       <Container>
-        <SectionHeader eyebrow="FAQ" title="Common questions." />
+        <SectionHeader eyebrow="FAQ" heading="h1" title="Common questions." />
         <div className="mt-12 max-w-3xl">
           <FAQAccordion items={FAQS} />
         </div>

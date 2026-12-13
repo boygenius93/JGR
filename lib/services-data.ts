@@ -89,8 +89,8 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
       "Employer branding support",
     ],
     engagement: "Custom 3–6 month engagement",
-    ctaLabel: "Check Availability",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaLabel: "Ask About Embedded Availability",
+    ctaHref: "/contact?help=embedded",
     trackId: "pricing_embedded",
   },
 ];
@@ -120,7 +120,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
       "Reporting and automations",
     ],
     ctaLabel: "Discuss Project",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaHref: "/book?help=operations",
   },
   {
     id: "process-audit",
@@ -135,7 +135,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
       "30/60/90-day action plan",
     ],
     ctaLabel: "Discuss Project",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaHref: "/book?help=operations",
   },
   {
     id: "process-design",
@@ -150,7 +150,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
       "Hiring SOP",
     ],
     ctaLabel: "Discuss Project",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaHref: "/book?help=operations",
   },
   {
     id: "sourcing-sprint",
@@ -165,7 +165,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
     ],
     duration: "2–4 weeks",
     ctaLabel: "Discuss Project",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaHref: "/book?help=sourcing",
   },
   {
     id: "job-architecture",
@@ -179,7 +179,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
       "Scorecards and interview criteria",
     ],
     ctaLabel: "Discuss Project",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaHref: "/book?help=operations",
   },
   {
     id: "hiring-strategy-intensive",
@@ -194,6 +194,6 @@ export const TALENT_PROJECTS: TalentProject[] = [
     ],
     duration: "Half-day or full-day",
     ctaLabel: "Discuss Project",
-    ctaHref: PRIMARY_CTA_HREF,
+    ctaHref: "/book?help=operations",
   },
 ];

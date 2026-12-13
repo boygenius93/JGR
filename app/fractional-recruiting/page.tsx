@@ -46,6 +46,23 @@ export default function FractionalRecruitingPage() {
           </p>
         </Container>
       </section>
+      <section id="one-search-or-ongoing" aria-labelledby="one-search-or-ongoing-title" className="scroll-mt-24 border-b border-stone-200 py-10 sm:py-12">
+        <Container>
+          <h2 id="one-search-or-ongoing-title" className="text-2xl leading-tight text-ink sm:text-3xl">One search or ongoing recruiting support?</h2>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2">
+            <article className="rounded-lg border border-stone-200 bg-ivory p-5">
+              <h3 className="text-lg">One search, defined up front</h3>
+              <p className="mt-2 text-sm leading-relaxed text-stone-700">If you need one role handled from intake through offer support, we can scope it as a standalone project. If you only need a shortlist, choose a sourcing sprint and keep interviews and offers with your team.</p>
+              <Link href="/book?help=search" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">Talk through one search</Link>
+            </article>
+            <article className="rounded-lg border border-stone-200 bg-ivory p-5">
+              <h3 className="text-lg">Ongoing fractional support</h3>
+              <p className="mt-2 text-sm leading-relaxed text-stone-700">If your team needs recurring recruiting capacity, we agree on which searches we’ll own. Foundation and Growth start with a 90-day commitment. Embedded terms are scoped separately and depend on availability.</p>
+              <Link href="#pricing" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">Compare engagement models</Link>
+            </article>
+          </div>
+        </Container>
+      </section>
       <Reveal>
         <WhyFractional />
       </Reveal>

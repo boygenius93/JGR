@@ -7,7 +7,7 @@ import { captureInquirySource } from "@/lib/inquiry-source";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
-export function ContactForm() {
+export function ContactForm({ embeddedInquiry = false }: { embeddedInquiry?: boolean }) {
   const [status, setStatus] = useState<Status>("idle");
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [errorMessage, setErrorMessage] = useState<string | null>(null);
@@ -38,7 +38,9 @@ export function ContactForm() {
       name: formData.get("name"),
       email: formData.get("email"),
       company: formData.get("company"),
-      message: formData.get("message"),
+      message: embeddedInquiry
+        ? `Embedded availability inquiry\n\n${String(formData.get("message") ?? "").trim()}`
+        : formData.get("message"),
       website: formData.get("website"),
       renderedAt: renderedAt.current,
       attribution: captureInquirySource(),
@@ -103,12 +105,12 @@ export function ContactForm() {
         <input id="company" name="company" type="text" autoComplete="organization" required aria-invalid={!!errors.company} className={inputClass(!!errors.company)} />
       </Field>
 
-      <Field id="message" label="What’s on your mind?" error={errors.message}>
+      <Field id="message" label={embeddedInquiry ? "Timing and recruiting coverage" : "What’s on your mind?"} error={errors.message}>
         <textarea
           id="message"
           name="message"
           rows={4}
-          placeholder="What you’re hiring for, where you’re stuck, or anything else worth knowing."
+          placeholder={embeddedInquiry ? "When would you need support, and what would you like JGR to own?" : "What you’re hiring for, where you’re stuck, or anything else worth knowing."}
           className={inputClass(!!errors.message)}
         />
       </Field>
@@ -120,7 +122,7 @@ export function ContactForm() {
       ) : null}
 
       <Button type="submit" size="lg" className="w-full sm:w-auto" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending…" : "Send Message"}
+        {status === "submitting" ? "Sending…" : embeddedInquiry ? "Ask About Availability" : "Send Message"}
       </Button>
     </form>
   );

@@ -3,7 +3,7 @@ import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TalentProjectCard } from "@/components/TalentProjectCard";
 import { TALENT_PROJECTS } from "@/lib/services-data";
-import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 const CONVERSION_PATH = [
   "Specific Problem",
@@ -35,6 +35,14 @@ export function TalentProjects() {
           ))}
         </div>
 
+        <section id="recruiting-ops-example" aria-labelledby="recruiting-ops-example-title" className="mt-12 scroll-mt-24 rounded-xl border border-stone-200 bg-ivory-alt p-6 sm:p-8">
+          <p className="eyebrow">Recruiting ops example</p>
+          <h2 id="recruiting-ops-example-title" className="mt-3 text-2xl leading-tight">Same role. Three different interviews.</h2>
+          <p className="mt-3 max-w-2xl leading-relaxed text-stone-700">Imagine a SaaS team hiring customer success managers. Each interviewer asks different questions, feedback lives in Slack, and the hiring manager has to chase it down before every debrief.</p>
+          <p className="mt-3 max-w-2xl leading-relaxed text-stone-700"><strong>What JGR would build:</strong> one interview plan that spells out what each person assesses, a shared scorecard in the ATS, and a short walkthrough with hiring managers. <strong>What your team keeps:</strong> the setup, templates, and every hiring decision. JGR doesn’t need to take over the search.</p>
+          <Link href="/book?help=operations" className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">Talk through your recruiting process</Link>
+        </section>
+
         <div className="mt-16 rounded-xl border border-stone-200 bg-ivory-alt p-6 sm:p-8">
           <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-3">
             {CONVERSION_PATH.map((step, i) => (
@@ -64,7 +72,7 @@ export function TalentProjects() {
           <p className="mt-5 text-center text-sm text-stone-500">
             Not sure which model fits?{" "}
             <Link
-              href={PRIMARY_CTA_HREF}
+              href="/book?help=operations"
               data-track="talent_projects_assessment"
               className="font-semibold text-accent hover:text-accent-dim"
             >

@@ -8,6 +8,11 @@ export const metadata = buildPageMetadata({
   path: "/contact",
 });
 
-export default function ContactPage() {
-  return <ContactSection />;
+export default async function ContactPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ help?: string | string[] }>;
+}) {
+  const { help } = await searchParams;
+  return <ContactSection embeddedInquiry={help === "embedded"} />;
 }
