@@ -3,12 +3,14 @@ import { cn } from "@/lib/utils";
 export function SectionHeader({
   eyebrow,
   title,
+  heading: Heading = "h2",
   description,
   align = "left",
   className,
 }: {
   eyebrow?: string;
   title: string;
+  heading?: "h1" | "h2";
   description?: string;
   align?: "left" | "center";
   className?: string;
@@ -22,7 +24,7 @@ export function SectionHeader({
       )}
     >
       {eyebrow ? <p className="eyebrow mb-4">{eyebrow}</p> : null}
-      <h2 className="text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1]">{title}</h2>
+      <Heading className="text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1]">{title}</Heading>
       {description ? (
         <p className="mt-5 text-lg leading-relaxed text-stone-600">{description}</p>
       ) : null}

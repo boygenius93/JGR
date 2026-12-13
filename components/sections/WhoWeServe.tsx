@@ -18,7 +18,7 @@ export function WhoWeServe() {
         <SectionHeader
           eyebrow="Who We Serve"
           title="When a priority hire needs more attention."
-          description="We work with founders, COOs, People leaders, and hiring managers at healthtech and B2B SaaS companies when an important search needs more capacity than they have."
+          description="We work with founders, COOs, People leaders, and hiring managers at healthcare and SaaS companies when an important search needs more capacity than they have."
         />
 
         <div aria-label="When to bring in Just Genius" className="mt-10 grid gap-6 lg:grid-cols-2">
@@ -92,6 +92,7 @@ export function WhoWeServe() {
               description="Software companies scaling product, go-to-market, and engineering teams at once."
               examples={[
                 "B2B SaaS",
+                "Consumer SaaS",
                 "Vertical SaaS",
                 "AI SaaS",
                 "Enterprise software",
@@ -100,7 +101,7 @@ export function WhoWeServe() {
               ]}
             />
             <Link href="/fractional-recruiting/saas" className="self-start text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See fractional recruiting for B2B SaaS teams
+              See fractional recruiting for SaaS teams
             </Link>
           </div>
         </div>

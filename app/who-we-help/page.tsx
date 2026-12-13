@@ -7,7 +7,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Who We Help",
   description:
-    "Recruiting support for healthtech and B2B SaaS founders, COOs and People leaders making a critical hire or adding capacity alongside their team.",
+    "Recruiting for healthcare and SaaS founders, COOs, and People leaders making a critical hire or adding capacity alongside their team.",
   path: "/who-we-help",
 });
 

@@ -17,7 +17,7 @@ export const SITE_URL =
 
 export const TAGLINE = "Make the hires that can’t wait.";
 export const DESCRIPTION =
-  "Recruiting support for lean healthtech and B2B SaaS teams, from a critical search to fractional recruiting alongside your team.";
+  "Fractional recruiting and fixed-scope recruiting operations for healthcare and SaaS teams. Hand off a priority hire or fix what slows hiring down.";
 
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "team@jgrtalent.com";
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendly.com/derek-jgrtalent/30min";

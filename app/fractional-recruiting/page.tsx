@@ -9,7 +9,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Fractional Recruiting",
   description:
-    "Fractional recruiting capacity for growing healthcare and SaaS companies. We own agreed searches and can work alongside your existing recruiter or People team.",
+    "Fractional recruiting for healthcare and SaaS teams. Hand off one priority search or get dedicated sourcing alongside your team. No per-hire placement fee.",
   path: "/fractional-recruiting",
 });
 
@@ -34,10 +34,16 @@ export default function FractionalRecruitingPage() {
             </li>
             <li>
               <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-                See fractional recruiting for B2B SaaS teams
+                See fractional recruiting for SaaS teams
               </Link>
             </li>
           </ul>
+          <p className="mt-4 text-sm leading-relaxed text-stone-700">
+            Need to fix the ATS or interview process without handing off a search?{" "}
+            <Link href="/talent-projects" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Explore Talent Projects
+            </Link>.
+          </p>
         </Container>
       </section>
       <Reveal>

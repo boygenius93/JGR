@@ -16,12 +16,12 @@ const FAQS: FAQItem[] = [
   {
     question: "What’s the difference between Fractional Recruiting and a Talent Project?",
     answer:
-      "Fractional Recruiting is an ongoing monthly partnership for companies with continuous hiring demand. Talent Projects are fixed-scope engagements for a specific problem, like an ATS setup or one hard-to-fill role, with no ongoing commitment required.",
+      "Fractional Recruiting is an ongoing monthly partnership for companies with continuous hiring demand. Talent Projects are fixed-scope engagements for a specific problem, like setting up an ATS, building interview scorecards, or sourcing for one role. No ongoing commitment is required.",
   },
   {
     question: "Who do you work with?",
     answer:
-      "We work with healthcare, healthtech, and B2B SaaS companies that need help covering a critical hire or a defined set of searches. We partner with founders, COOs, People leaders, and hiring managers, including teams that already have an in-house recruiter.",
+      "We work with healthcare, healthtech, and SaaS companies (B2B and consumer) that need help covering a critical hire or a defined set of searches. We partner with founders, COOs, People leaders, and hiring managers, including teams that already have an in-house recruiter.",
   },
   {
     question: "What company stages do you work with?",

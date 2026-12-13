@@ -9,7 +9,7 @@ export function ServicePaths() {
         <SectionHeader
           eyebrow="How We Can Help"
           title="Recruiting support that fits where you are."
-          description="Get help with a set of searches, bring in an embedded recruiting partner, or solve one specific hiring challenge."
+          description="Get help with a set of searches, bring in an embedded recruiting partner, or fix one part of your hiring process."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
@@ -35,10 +35,10 @@ export function ServicePaths() {
             trackId="service_path_embedded"
           />
           <ServicePathCard
-            category="Talent Projects"
-            headline="Need something specific? Let’s fix it."
-            description="Start with a defined project: a scoped search, sourcing only, or a hiring process fix. No ongoing partnership required."
-            supporting="Best when you know which hire or part of the process needs help."
+            category="Talent Projects · Recruiting Operations"
+            headline="Fix what’s slowing hiring down."
+            description="Clean up your ATS, build a better interview process, or get dedicated sourcing for one role. No ongoing partnership required."
+            supporting="Best when there’s a specific problem to solve and a clear finish line."
             indicators={["Fixed Scope", "Project Based", "Defined Outcome"]}
             ctaLabel="Explore Talent Projects"
             ctaHref="/talent-projects"

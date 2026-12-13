@@ -173,7 +173,7 @@ export default function FractionalRecruiterGuide() {
             </Link>{" "}
             If you&rsquo;re hiring in software, see how we support{" "}
             <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              B2B SaaS teams specifically.
+              B2B and consumer SaaS teams.
             </Link>
           </p>
         </div>

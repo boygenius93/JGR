@@ -18,19 +18,15 @@ export function TalentProjects() {
       <Container>
         <SectionHeader
           eyebrow="Talent Projects"
-          title="Need something specific? Let’s fix it."
-          description="Focused recruiting and talent projects designed to solve a specific problem, without committing to an ongoing engagement."
+          heading="h1"
+          title="Recruiting Operations Projects"
+          description="Fix one part of how your team hires. We agree on the work and what you’ll get before we start, with no ongoing commitment."
         />
 
         <div className="mt-8 max-w-2xl space-y-1.5 text-stone-600">
-          <p>Not every hiring challenge requires a monthly recruiting partner.</p>
-          <p>Sometimes you need an ATS configured properly.</p>
-          <p>Sometimes you need your hiring process rebuilt.</p>
-          <p>Sometimes you need help finding candidates for one particularly difficult role.</p>
-          <p>Our Talent Sourcing Sprint ends at candidate presentation. If you want
-            us to run one critical search through offer support, we scope that separately.</p>
-          <p className="pt-1 font-medium text-ink">That’s where Talent Projects come in.</p>
-          <p>You keep everything we build. That’s not something a placement agency offers.</p>
+          <p className="font-medium text-ink">You don&rsquo;t have to hand us a search to get help fixing how hiring runs.</p>
+          <p>We can set up or clean up your ATS, build interview stages and scorecards, or help hiring managers use them consistently. Your team keeps the tools and templates we build.</p>
+          <p>If the problem is finding candidates for one role, our Talent Sourcing Sprint ends with a shortlist. We scope full search ownership separately.</p>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">

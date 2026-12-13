@@ -5,9 +5,9 @@ import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Fractional Recruiting for B2B SaaS Teams",
+  title: "Fractional Recruiting for SaaS Teams",
   description:
-    "Fractional recruiting across go-to-market, G&A, engineering, and product for B2B SaaS teams. Hand off one priority search or a defined set of roles.",
+    "Fractional recruiting for B2B and consumer SaaS teams. Hand off a priority search in go-to-market, G&A, engineering, or product.",
   path: "/fractional-recruiting/saas",
 });
 
@@ -28,7 +28,7 @@ const SCENARIOS = [
     lane: "Product",
     title: "The roadmap needs a dedicated owner",
     description:
-      "Define a product manager or product lead around the work that needs doing: customer discovery, roadmap decisions, or shipping a new capability. Build the search around that mandate.",
+      "Define a product manager or product lead around the work that needs doing: customer discovery, improving onboarding and activation, or shipping a new capability. Build the search around that mandate.",
   },
   {
     lane: "General & administrative",
@@ -49,15 +49,15 @@ export default function SaasRecruitingPage() {
               <li aria-hidden="true">/</li>
               <li><Link href="/fractional-recruiting" className="underline underline-offset-4 hover:text-ink">Fractional Recruiting</Link></li>
               <li aria-hidden="true">/</li>
-              <li aria-current="page" className="font-semibold text-ink">B2B SaaS</li>
+              <li aria-current="page" className="font-semibold text-ink">SaaS</li>
             </ol>
           </nav>
           <p className="eyebrow">Just Genius Recruiting</p>
           <h1 className="mt-5 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
-            Fractional recruiting for B2B SaaS teams
+            Fractional recruiting for SaaS teams
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 sm:text-xl">
-            We help SaaS teams hire across go-to-market, general and administrative (G&amp;A),
+            We help B2B and consumer SaaS teams hire across go-to-market, general and administrative (G&amp;A),
             engineering, and product. Hand off one critical search or a defined set of roles.
             We work with your hiring managers and can partner alongside the recruiter you already have.
           </p>

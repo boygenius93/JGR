@@ -12,7 +12,7 @@ export function Hero() {
           Make the hires that can’t wait.
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-          Recruiting support for lean healthtech and B2B SaaS teams. We can own one
+          Recruiting support for lean healthcare and SaaS teams. We can own one
           critical search or take a defined set of roles off your team&rsquo;s plate,
           working alongside the people you already have.
         </p>
