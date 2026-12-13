@@ -16,9 +16,9 @@ export function Positioning() {
           we&rsquo;ll own, what your team will decide, and how we&rsquo;ll work together.
         </p>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-300">
-          We charge for the work we agree to do, not a fee each time you hire.
-          You see the pipeline as it develops and keep the hiring materials
-          we build together.
+          At check-ins, you see who we recommend, why they meet the bar we set
+          together, and what needs your decision. If the search isn&rsquo;t moving,
+          we&rsquo;ll show you what we&rsquo;re learning and agree on what to change.
         </p>
 
         <div className="mt-16 flex flex-col items-stretch gap-0 sm:flex-row sm:items-center">

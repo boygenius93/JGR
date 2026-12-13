@@ -27,7 +27,7 @@ export function Hero() {
         </div>
 
         <p className="mt-6 text-sm text-stone-500">
-          Fixed-scope projects or fractional partnerships. No per-placement fees.
+          You pay for the recruiting work we agree to own. You keep the hiring decision.
         </p>
       </Container>
     </section>

@@ -52,7 +52,7 @@ export default function FractionalRecruitingPage() {
           <div className="mt-5 grid gap-4 sm:grid-cols-2">
             <article className="rounded-lg border border-stone-200 bg-ivory p-5">
               <h3 className="text-lg">One search, defined up front</h3>
-              <p className="mt-2 text-sm leading-relaxed text-stone-700">If you need one role handled from intake through offer support, we can scope it as a standalone project. If you only need a shortlist, choose a sourcing sprint and keep interviews and offers with your team.</p>
+              <p className="mt-2 text-sm leading-relaxed text-stone-700">If we run one search through offer support, you see who meets the agreed bar, why, and what needs your decision. If you only need a shortlist, choose a sourcing sprint. We show why each candidate is worth interviewing, and your team keeps interviews and offers.</p>
               <Link href="/book?help=search" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">Talk through one search</Link>
             </article>
             <article className="rounded-lg border border-stone-200 bg-ivory p-5">
