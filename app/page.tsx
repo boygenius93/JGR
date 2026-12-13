@@ -29,14 +29,12 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <ServicePaths />
       <Reveal>
         <Problem />
       </Reveal>
       <Reveal>
         <Positioning />
-      </Reveal>
-      <Reveal>
-        <ServicePaths />
       </Reveal>
       <Reveal>
         <HowItWorks />

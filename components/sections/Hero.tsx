@@ -4,7 +4,7 @@ import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden pb-20 pt-16 sm:pb-28 sm:pt-24">
+    <section className="relative overflow-hidden pb-10 pt-16 sm:pb-16 sm:pt-24">
       <HeroBackdrop />
       <Container className="relative">
         <p className="eyebrow">Fractional Recruiting</p>
@@ -21,8 +21,8 @@ export function Hero() {
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="hero_assessment">
             {PRIMARY_CTA_LABEL}
           </Button>
-          <Button href="#how-it-works" variant="secondary" size="lg" trackId="hero_how_it_works">
-            See How It Works
+          <Button href="#services" variant="secondary" size="lg" trackId="hero_find_recruiting_support">
+            Find the Right Recruiting Support
           </Button>
         </div>
 
