@@ -9,15 +9,15 @@ export function ServicePaths() {
         <SectionHeader
           eyebrow="How We Can Help"
           title="Recruiting support that fits where you are."
-          description="Get help with a set of searches, bring in an embedded recruiting partner, or fix one part of your hiring process."
+          description="Hand off a priority search, bring in a recruiting partner to work inside your team, or get help with one specific hiring problem."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-6 lg:grid-cols-3">
           <ServicePathCard
             category="Fractional Recruiting"
-            headline="Your recruiter without the full-time headcount."
-            description="We own an agreed set of searches and work in your tools. We can be your recruiting partner or work alongside your existing recruiter."
-            supporting="Best for sustained hiring needs or a defined surge your team cannot cover."
+            headline="Run my search."
+            description="Hand us one priority hire or a defined set of roles. We run the search from defining the role through offer support, and your team makes the hiring decision."
+            supporting="Best when your team needs someone to own the search, not just find candidates."
             indicators={["Agreed Searches", "Monthly", "Initial Term"]}
             ctaLabel="Explore Fractional Recruiting"
             ctaHref="/fractional-recruiting"
@@ -36,9 +36,9 @@ export function ServicePaths() {
           />
           <ServicePathCard
             category="Talent Projects · Recruiting Operations"
-            headline="Fix what’s slowing hiring down."
-            description="Clean up your ATS, build a better interview process, or get dedicated sourcing for one role. No ongoing partnership required."
-            supporting="Best when there’s a specific problem to solve and a clear finish line."
+            headline="Build my shortlist or fix my hiring process."
+            description="Need candidates for one role? We build the shortlist while you run interviews and make the hire. We can also clean up your ATS or improve your interview process."
+            supporting="Best for one defined project. No ongoing partnership required."
             indicators={["Fixed Scope", "Project Based", "Defined Outcome"]}
             ctaLabel="Explore Talent Projects"
             ctaHref="/talent-projects"
