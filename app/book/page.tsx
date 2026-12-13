@@ -13,8 +13,34 @@ export const metadata = buildPageMetadata({
 
 type SearchParams = Record<string, string | string[] | undefined>;
 
+function bookingCopy(help: SearchParams[string]) {
+  switch (help) {
+    case "search":
+      return {
+        heading: "Talk through your priority search.",
+        detail: "In 30 minutes, we’ll talk through the role, where it’s getting stuck, and what JGR could take off your team’s plate.",
+      };
+    case "sourcing":
+      return {
+        heading: "Tell us who you need to find.",
+        detail: "In 30 minutes, we’ll talk through the role, what makes someone worth interviewing, and how JGR could build your shortlist.",
+      };
+    case "operations":
+      return {
+        heading: "Tell us what’s slowing down hiring.",
+        detail: "Bring one thing you’d like to fix, whether it’s your ATS, interviews, or role scorecards. In 30 minutes, we’ll talk through what JGR could take on as a project.",
+      };
+    default:
+      return {
+        heading: "Bring one hiring priority.",
+        detail: "In 30 minutes, we’ll talk through the role or bottleneck, what your team can own, and where JGR could help.",
+      };
+  }
+}
+
 export default async function BookPage({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const query = await searchParams;
+  const copy = bookingCopy(query.help);
   const tags = campaignTags({
     get: (key) => {
       const value = query[key];
@@ -35,10 +61,10 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
         <header className="lg:col-start-1 lg:row-start-1">
           <p className="eyebrow">Book a hiring call</p>
           <h1 id="booking-title" className="mt-4 max-w-md text-4xl leading-[1.08] sm:text-5xl xl:text-6xl">
-            Bring one hiring priority.
+            {copy.heading}
           </h1>
           <p className="mt-5 max-w-md text-base leading-relaxed text-stone-600 sm:text-lg">
-            In 30 minutes, we’ll talk through the role or bottleneck, what your team can own, and where JGR could help.
+            {copy.detail}
           </p>
         </header>
 
