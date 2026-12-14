@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Logo } from "@/components/Logo";
 import { Container } from "@/components/Container";
 import { BRIEF_PATH } from "@/lib/hiring-brief";
+import { isJobsBoardEnabled } from "@/lib/jobs-board";
+import { getTalentIntakeConfig } from "@/lib/talent-network";
 import { SITE_NAME, SITE_INITIALS, LINKEDIN_URL } from "@/lib/constants";
 
 const footerLink =
@@ -34,7 +36,14 @@ export function Footer() {
         ...(LINKEDIN_URL ? [{ label: "LinkedIn", href: LINKEDIN_URL, newTab: true }] : []),
       ],
     },
-  ];
+    {
+      title: "For Candidates",
+      links: [
+        ...(getTalentIntakeConfig() ? [{ label: "Join the Talent Network", href: "/candidates" }] : []),
+        ...(isJobsBoardEnabled() ? [{ label: "Open Roles", href: "/jobs" }] : []),
+      ],
+    },
+  ].filter(({ links }) => links.length > 0);
 
   return (
     <footer className="border-t border-stone-200 bg-ivory-alt">

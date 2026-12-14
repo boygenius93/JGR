@@ -1,6 +1,7 @@
 import { Container } from "@/components/Container";
 import { buildPageMetadata } from "@/lib/metadata";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/constants";
+import { getTalentIntakeConfig } from "@/lib/talent-network";
 
 export const metadata = buildPageMetadata({
   title: "Privacy Policy",
@@ -58,6 +59,22 @@ export default function PrivacyPage() {
                 information through our general website contact forms.
               </p>
             </Section>
+
+            {getTalentIntakeConfig() && (
+              <Section title="JGR Talent Network">
+                <p>
+                  Joining is voluntary and is not an application for an open job. If you submit your name, email,
+                  résumé, or role preferences, JGR uses that information to consider you for relevant future
+                  recruiting opportunities and to contact you about them. Happlicant hosts the intake and processes
+                  submissions for JGR. Joining does not subscribe you to our newsletter.
+                </p>
+                <p className="mt-4">
+                  We limit access to people handling recruiting for JGR, and we ask before forwarding your résumé to
+                  a client. You can ask us to stop contacting you or to update or delete your information at{" "}
+                  <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-dim">{CONTACT_EMAIL}</a>.
+                </p>
+              </Section>
+            )}
 
             <Section title="Newsletter">
               <p>If you opt in to The Hiring Brief, we use your email address to confirm your signup and send the welcome email and newsletter issues. Beehiiv processes subscriptions and delivery for JGR. You can unsubscribe using the link in each newsletter email. Contacting or booking a call with JGR does not subscribe you.</p>
