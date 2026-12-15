@@ -54,7 +54,7 @@ export async function POST(request: Request) {
 
   try {
     // The internal notification is the actual lead delivery — if this fails, the
-    // submission did not reach Just Genius, so the request must fail loudly.
+    // submission did not reach JGR Talent, so the request must fail loudly.
     // (The Resend SDK returns { data, error } rather than throwing on API errors.)
     const source = formatInquirySource(body.attribution);
     const notification = buildNotificationEmail(data, source);

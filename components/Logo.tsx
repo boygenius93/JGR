@@ -4,7 +4,7 @@ import { SITE_NAME } from "@/lib/constants";
 
 /**
  * The "Ascent" mark: three nodes climbing left to right, tracing the same
- * founder-led → Just Genius → internal-team shape used in the Positioning
+ * founder-led to JGR Talent to internal-team shape used in the Positioning
  * section. Reused as-is for the nav/footer lockup, the browser favicon, the
  * OG image badge, and the apple touch icon so one mark shows up everywhere.
  */

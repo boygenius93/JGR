@@ -1,14 +1,10 @@
-import { renderOgImage, OG_IMAGE_SIZE, OG_IMAGE_CONTENT_TYPE } from "@/lib/og-image";
+import { renderOgImage, OG_IMAGE_SIZE, OG_IMAGE_CONTENT_TYPE, OG_ALT } from "@/lib/og-image";
 
 export const runtime = "nodejs";
 export const size = OG_IMAGE_SIZE;
 export const contentType = OG_IMAGE_CONTENT_TYPE;
-export const alt = "JGR Talent (Just Genius Recruiting)";
+export const alt = OG_ALT;
 
 export default function OpengraphImage() {
-  return renderOgImage({
-    eyebrow: "Privacy Policy",
-    title: "How we handle your information.",
-    description: "How JGR Talent (Just Genius Recruiting) collects, uses, and protects your information.",
-  });
+  return renderOgImage();
 }

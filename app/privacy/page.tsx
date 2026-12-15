@@ -1,6 +1,6 @@
 import { Container } from "@/components/Container";
 import { buildPageMetadata } from "@/lib/metadata";
-import { CONTACT_EMAIL, SITE_LEGAL_NAME } from "@/lib/constants";
+import { CONTACT_EMAIL, SITE_NAME } from "@/lib/constants";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
 
 export const metadata = buildPageMetadata({
@@ -19,10 +19,10 @@ export default function PrivacyPage() {
 
           <div className="mt-10 space-y-10 text-stone-600">
             <p>
-              {SITE_LEGAL_NAME} (&ldquo;JGR,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
+              {SITE_NAME} (Just Genius Recruiting) (&ldquo;JGR Talent,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
               &ldquo;our&rdquo;) respects your privacy. This Privacy Policy explains how we
               collect, use, and protect information when you visit our website, contact us,
-              or otherwise interact with JGR.
+              or otherwise interact with JGR Talent.
             </p>
 
             <Section title="Information We Collect">
@@ -48,7 +48,7 @@ export default function PrivacyPage() {
                 Calendly&rsquo;s own privacy policy, not this one.
               </p>
               <p className="mt-4">
-                If you engage JGR for recruiting or talent services, additional information
+                If you engage JGR Talent for recruiting or talent services, additional information
                 may be collected and processed as necessary to provide those services. This
                 may include professional and employment-related information concerning
                 candidates, prospects, client representatives, or other individuals involved
@@ -64,12 +64,12 @@ export default function PrivacyPage() {
               <Section title="JGR Talent Network">
                 <p>
                   Joining is voluntary and is not an application for an open job. If you submit your name, email,
-                  résumé, or role preferences, JGR uses that information to consider you for relevant future
+                  résumé, or role preferences, JGR Talent uses that information to consider you for relevant future
                   recruiting opportunities and to contact you about them. Happlicant hosts the intake and processes
-                  submissions for JGR. Joining does not subscribe you to our newsletter.
+                  submissions for JGR Talent. Joining does not subscribe you to our newsletter.
                 </p>
                 <p className="mt-4">
-                  We limit access to people handling recruiting for JGR, and we ask before forwarding your résumé to
+                  We limit access to people handling recruiting for JGR Talent, and we ask before forwarding your résumé to
                   a client. You can ask us to stop contacting you or to update or delete your information at{" "}
                   <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-dim">{CONTACT_EMAIL}</a>.
                 </p>
@@ -77,7 +77,7 @@ export default function PrivacyPage() {
             )}
 
             <Section title="Newsletter">
-              <p>If you opt in to The Hiring Brief, we use your email address to confirm your signup and send the welcome email and newsletter issues. Beehiiv processes subscriptions and delivery for JGR. You can unsubscribe using the link in each newsletter email. Contacting or booking a call with JGR does not subscribe you.</p>
+              <p>If you opt in to The Hiring Brief, we use your email address to confirm your signup and send the welcome email and newsletter issues. Beehiiv processes subscriptions and delivery for JGR Talent. You can unsubscribe using the link in each newsletter email. Contacting or booking a call with JGR Talent does not subscribe you.</p>
             </Section>
 
             <Section title="How We Use Information">
@@ -100,7 +100,7 @@ export default function PrivacyPage() {
 
             <Section title="Service Providers">
               <p>
-                JGR may use third-party service providers to help operate our business,
+                JGR Talent may use third-party service providers to help operate our business,
                 website, communications, scheduling, recruiting workflows, and other business
                 systems.
               </p>
@@ -111,7 +111,7 @@ export default function PrivacyPage() {
               <p className="mt-4">
                 We may also disclose information when required by law, to protect our rights
                 or the rights of others, or in connection with a business transaction
-                involving JGR.
+                involving JGR Talent.
               </p>
             </Section>
 
@@ -150,7 +150,7 @@ export default function PrivacyPage() {
 
             <Section title="Your Choices">
               <p>
-                You may contact JGR to ask questions about personal information you have
+                You may contact JGR Talent to ask questions about personal information you have
                 provided to us or to request that we update or delete that information.
               </p>
               <p className="mt-4">
@@ -165,7 +165,7 @@ export default function PrivacyPage() {
 
             <Section title="Children’s Privacy">
               <p>
-                JGR&rsquo;s website and services are intended for businesses and working
+                JGR Talent&rsquo;s website and services are intended for businesses and working
                 professionals and are not directed toward children under 13.
               </p>
               <p className="mt-4">
@@ -183,7 +183,7 @@ export default function PrivacyPage() {
                 subject to their privacy policy, not this one.
               </p>
               <p className="mt-4">
-                JGR is not responsible for the privacy practices of third parties. We encourage
+                JGR Talent is not responsible for the privacy practices of third parties. We encourage
                 you to review their privacy policies before providing information to them.
               </p>
             </Section>
@@ -205,7 +205,7 @@ export default function PrivacyPage() {
                 privacy-related request, please contact:
               </p>
               <p className="mt-4 text-ink">
-                {SITE_LEGAL_NAME}
+                {SITE_NAME}
                 <br />
                 <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-dim">
                   {CONTACT_EMAIL}

@@ -8,9 +8,9 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { CTASection } from "@/components/CTASection";
 import { Reveal } from "@/components/Reveal";
 
-const TITLE = "Stuck on a Critical Hire?";
+const TITLE = "Stuck on a critical hire? We run the search alongside your team.";
 const DESCRIPTION =
-  "Hands-on recruiting for the roles that matter most. We work with your hiring managers, or next to your recruiter if you have one. Series A B2B SaaS is where we do our best work.";
+  "Stuck on a critical hire? We run the search alongside your team. We work with your hiring managers, or next to your recruiter if you have one.";
 
 export async function generateMetadata(
   _props: unknown,

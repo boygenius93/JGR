@@ -1,7 +1,7 @@
 /**
- * INTERNAL ONLY — JGR pricing guardrails.
+ * INTERNAL ONLY. JGR Talent pricing guardrails.
  *
- * This file exists to preserve JGR's internal pricing architecture for
+ * This file exists to preserve JGR Talent's internal pricing architecture for
  * future authorized use (sales tooling, proposal generation, CRM
  * workflows, or an internal AI system), NOT for anything rendered on
  * the public website.
