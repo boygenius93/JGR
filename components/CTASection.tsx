@@ -2,32 +2,22 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
-export function CTASection() {
+export function CTASection({ bookHref = PRIMARY_CTA_HREF }: { bookHref?: string }) {
   return (
-    <section id="contact-cta" className="bg-ink py-24 sm:py-28">
+    <section id="contact-cta" className="bg-ink py-20 sm:py-28">
       <Container className="text-center">
-        <h2 className="mx-auto max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl lg:text-[2.75rem]">
-          Growing your team?
+        <p className="eyebrow text-accent-soft">Hand off what&rsquo;s stuck.</p>
+        <h2 className="mx-auto mt-6 max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl lg:text-[2.75rem]">
+          Bring us the role that&rsquo;s stuck.
         </h2>
         <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-stone-300">
-          Tell us what you&rsquo;re building, what you&rsquo;re hiring for, and where
-          recruiting is getting stuck.
+          Tell us what the hire needs to own and where the search is getting stuck. In 30 minutes, we&rsquo;ll talk through what your team can own and where JGR Talent could help.
         </p>
         <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Button
-            href={PRIMARY_CTA_HREF}
-            variant="inverse"
-            size="lg"
-            trackId="final_cta_assessment"
-          >
+          <Button href={bookHref} variant="inverse" size="lg" trackId="final_cta_book_hiring_call">
             {PRIMARY_CTA_LABEL}
           </Button>
-          <Button
-            href={`mailto:${CONTACT_EMAIL}`}
-            variant="inverse-outline"
-            size="lg"
-            trackId="final_cta_email"
-          >
+          <Button href={`mailto:${CONTACT_EMAIL}`} variant="inverse-outline" size="lg" trackId="final_cta_email">
             Email the Team
           </Button>
         </div>

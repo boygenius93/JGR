@@ -6,10 +6,18 @@ const nextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    return [
+      {
+        source: "/fractional-recruiting/saas",
+        destination: "/series-a-saas",
+        statusCode: 301,
+      },
+    ];
+  },
   async headers() {
     return [
       ...[
-        "/resources/first-sales-hire",
         "/resources/jgr-assets/First-Sales-Hire-Worksheet.pdf",
       ].map((source) => ({
         source,

@@ -9,7 +9,7 @@ const base =
   "inline-flex items-center justify-center gap-2 rounded-md font-semibold transition-colors duration-150 focus-visible:outline-2 disabled:cursor-not-allowed disabled:opacity-60";
 
 const variants: Record<ButtonVariant, string> = {
-  primary: "bg-ink text-ivory hover:bg-ink-soft",
+  primary: "bg-accent text-ivory hover:bg-accent-dim",
   secondary:
     "bg-transparent text-ink border border-stone-300 hover:border-ink hover:bg-stone-50",
   ghost: "bg-transparent text-ink hover:bg-stone-100",

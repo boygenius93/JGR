@@ -6,7 +6,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "FAQ",
   description:
-    "Answers to common questions about fractional recruiting, talent projects, pricing, and how Just Genius Recruiting works.",
+    "Answers about fractional recruiting, Sourcing Sprints, talent projects, pricing and how JGR Talent works alongside your team.",
   path: "/faq",
 });
 

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Container } from "@/components/Container";
 import { Button } from "@/components/Button";
-import { PRIMARY_CTA_HREF } from "@/lib/constants";
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 const founders = [
   {
@@ -10,8 +10,8 @@ const founders = [
     image: "/images/derek.jpg",
     imagePosition: "object-center",
     bio: [
-      "Derek has spent more than six years recruiting inside growing healthcare and technology companies, hiring across go-to-market, G&A, engineering, product, and clinical teams. His background in industrial and organizational psychology and organizational development shapes how he thinks about roles: what the team needs today, how the work fits together, and what success should look like once someone is in the seat.",
-      "As an advisor and recruiting partner, Derek helps leaders decide what to hire for, what to assess, and where to be flexible. He asks hard questions early, shares what he’s hearing from candidates, and helps hiring managers agree on what matters before interviews begin. He stays close throughout the search so the team can adjust together as they learn.",
+      "Derek has spent more than six years recruiting inside growing healthcare and technology companies, hiring across go-to-market, G&A, engineering, product and clinical teams. His background in industrial and organizational psychology and organizational development shapes how he thinks about roles: what the team needs today, how the work fits together, and what success should look like once someone is in the seat.",
+      "As an advisor and recruiting partner, Derek helps leaders decide what to hire for, what to assess, and where to be flexible. He asks hard questions early, shares what he's hearing from candidates, and helps hiring managers agree on what matters before interviews begin. He stays close throughout the search so the team can adjust together as they learn.",
     ],
   },
   {
@@ -20,8 +20,8 @@ const founders = [
     image: "/images/simone-king.jpg",
     imagePosition: "object-[50%_20%]",
     bio: [
-      "Simone King is a recruiter, talent operations leader, and U.S. Air Force veteran with more than six years of recruiting experience. She’s worked with growing healthcare and technology companies across clinical, engineering, product, go-to-market, and business roles. Her experience spans sourcing, full-cycle recruiting, and talent operations, giving her a firsthand view of where hiring gets stuck and what it takes to move it forward.",
-      "At JGR, Simone leads operations and works directly with clients on searches and hiring projects. She helps teams define what success looks like in a role, build interviews that assess what matters, and keep candidates informed along the way. She brings structure to fast-moving teams so hiring managers can make clear, timely decisions and candidates know where they stand.",
+      "Simone King is a recruiter, talent operations leader and U.S. Air Force veteran with more than six years of recruiting experience. She's worked with growing healthcare and technology companies across clinical, engineering, product, go-to-market and business roles. Her experience spans sourcing, full-cycle recruiting and talent operations, giving her a firsthand view of where hiring gets stuck and what it takes to move it forward.",
+      "At JGR Talent, Simone leads operations and works directly with clients on searches and hiring projects. She helps teams define what success looks like in a role, build interviews that assess what matters, and keep candidates informed along the way. She brings structure to fast-moving teams so hiring managers can make clear, timely decisions and candidates know where they stand.",
     ],
   },
 ] as const;
@@ -31,16 +31,15 @@ export function AboutFounders() {
     <section id="about" className="py-16 sm:py-24" aria-labelledby="about-title">
       <Container>
         <header className="mx-auto max-w-3xl text-center">
-          <p className="eyebrow">About Just Genius Recruiting</p>
+          <p className="eyebrow">About JGR Talent</p>
           <h1 id="about-title" className="mt-4 text-4xl leading-[1.1] sm:text-5xl">
             Meet the co-founders
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
-            We built Just Genius Recruiting to give growing healthcare and SaaS technology companies
-            experienced recruiting support when they need extra capacity. We can own a critical
-            search, work alongside an in-house recruiter, or help a team get its hiring process in order.
-            We’ve both recruited from inside growing companies, and we bring that same
-            ownership to the teams we partner with.
+            We built JGR Talent (Just Genius Recruiting) to work alongside growing teams when a key search gets stuck. We partner with founders, hiring managers and any recruiter you already have. We can own a critical search, build a shortlist for one role, or help a team get its hiring process in order. Series A B2B SaaS teams of 15–60 people are where we do our best work, and we also partner with growing teams at other stages. We&rsquo;ve both recruited from inside growing companies, and we bring that same ownership to the teams we partner with.
+          </p>
+          <p className="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+            JGR Talent also supports healthcare teams.
           </p>
         </header>
 
@@ -68,7 +67,7 @@ export function AboutFounders() {
         </div>
 
         <div className="mt-10 text-center">
-          <Button href={PRIMARY_CTA_HREF} size="lg" trackId="about_talk_to_jgr">Talk to JGR</Button>
+          <Button href={PRIMARY_CTA_HREF} size="lg" trackId="about_book_hiring_call">{PRIMARY_CTA_LABEL}</Button>
         </div>
       </Container>
     </section>

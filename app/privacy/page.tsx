@@ -1,11 +1,11 @@
 import { Container } from "@/components/Container";
 import { buildPageMetadata } from "@/lib/metadata";
-import { CONTACT_EMAIL, SITE_NAME } from "@/lib/constants";
+import { CONTACT_EMAIL, SITE_LEGAL_NAME } from "@/lib/constants";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
 
 export const metadata = buildPageMetadata({
   title: "Privacy Policy",
-  description: "How Just Genius Recruiting collects, uses, and protects your information.",
+  description: "How JGR Talent (Just Genius Recruiting) collects, uses and protects your information.",
   path: "/privacy",
 });
 
@@ -19,7 +19,7 @@ export default function PrivacyPage() {
 
           <div className="mt-10 space-y-10 text-stone-600">
             <p>
-              {SITE_NAME} (&ldquo;JGR,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
+              {SITE_LEGAL_NAME} (&ldquo;JGR,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
               &ldquo;our&rdquo;) respects your privacy. This Privacy Policy explains how we
               collect, use, and protect information when you visit our website, contact us,
               or otherwise interact with JGR.
@@ -205,7 +205,7 @@ export default function PrivacyPage() {
                 privacy-related request, please contact:
               </p>
               <p className="mt-4 text-ink">
-                {SITE_NAME}
+                {SITE_LEGAL_NAME}
                 <br />
                 <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-dim">
                   {CONTACT_EMAIL}

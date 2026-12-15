@@ -42,16 +42,16 @@ export function buildNotificationEmail(data: ContactFormData, source = "") {
 
 /** Confirmation sent back to the prospect. */
 export function buildConfirmationEmail(data: ContactFormData) {
-  const subject = "Thanks for reaching out to Just Genius";
+  const subject = "Thanks for reaching out to JGR Talent";
   const html = `
     <div style="font-family:sans-serif;max-width:560px;margin:0 auto;">
       <p style="color:#15161A;font-size:15px;">Hi ${escapeHtml(data.name.split(" ")[0] || data.name)},</p>
       <p style="color:#15161A;font-size:15px;line-height:1.6;">
         Thanks for reaching out about ${escapeHtml(data.company)}. We&rsquo;ll take a look and
-        follow up shortly to see if Just Genius is a fit.
+        follow up shortly to see if JGR Talent is a fit.
       </p>
       <p style="color:#15161A;font-size:15px;line-height:1.6;">
-        The Just Genius Recruiting Team
+        The JGR Talent Team
       </p>
     </div>
   `;

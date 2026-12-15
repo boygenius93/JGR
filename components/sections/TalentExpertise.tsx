@@ -3,16 +3,16 @@ import { SectionHeader } from "@/components/SectionHeader";
 
 const CATEGORIES = [
   {
-    title: "Clinical & Healthcare",
-    roles: ["Clinical", "Clinical Operations", "Healthcare Operations", "Behavioral Health", "Nursing", "Allied Health"],
+    title: "GTM",
+    roles: ["Sales", "Customer Success", "Partnerships", "Marketing", "Revenue Operations"],
   },
   {
     title: "Technical",
-    roles: ["Software Engineering", "AI / ML", "Data", "Product", "Technical Leadership"],
+    roles: ["Software Engineering", "AI / ML", "Data", "Technical Leadership"],
   },
   {
-    title: "GTM",
-    roles: ["Sales", "Customer Success", "Partnerships", "Marketing", "Revenue Operations"],
+    title: "Product",
+    roles: ["Product"],
   },
   {
     title: "G&A",
@@ -22,12 +22,12 @@ const CATEGORIES = [
 
 export function TalentExpertise() {
   return (
-    <section className="bg-ivory-alt py-20 sm:py-28">
+    <section className="bg-ivory-alt py-16 sm:py-24">
       <Container>
         <SectionHeader
-          eyebrow="Talent Expertise"
+          eyebrow="Talent expertise"
           title="Recruiting across the teams that build and scale companies."
-          description="Clinical and healthcare, technical, go-to-market, and G&A: recruiting support across every function a growing team needs."
+          description="Go-to-market, engineering, product, operations and finance: recruiting support across every function a growing SaaS team needs."
         />
 
         <div className="mt-10 rounded-lg border border-stone-200 bg-ivory p-7 sm:p-8">
@@ -39,10 +39,7 @@ export function TalentExpertise() {
                 </h3>
                 <div className="mt-3 flex flex-wrap gap-1.5">
                   {category.roles.map((role) => (
-                    <span
-                      key={role}
-                      className="rounded-full bg-stone-50 px-2.5 py-1 text-xs text-stone-600"
-                    >
+                    <span key={role} className="rounded-full bg-stone-50 px-2.5 py-1 text-xs text-stone-600">
                       {role}
                     </span>
                   ))}

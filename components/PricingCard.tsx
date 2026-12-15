@@ -41,11 +41,11 @@ export function PricingCard({
         </span>
       ) : null}
       <h3 className={cn("text-xl leading-snug", featured ? "text-ivory" : "text-ink")}>
-        {positioning ?? name}
+        {name}
       </h3>
       {positioning ? (
-        <p className={cn("mt-2 text-xs font-semibold uppercase tracking-[0.14em]", featured ? "text-stone-300" : "text-stone-600")}>
-          {name}
+        <p className={cn("mt-2 text-sm italic leading-relaxed", featured ? "text-stone-300" : "text-stone-600")}>
+          {positioning}
         </p>
       ) : null}
       {engagement ? (
@@ -86,7 +86,7 @@ export function PricingCard({
 
       <Button
         href={ctaHref}
-        variant={featured ? "inverse" : "secondary"}
+        variant={featured ? "inverse" : "primary"}
         className="mt-6 w-full"
         trackId={trackId}
       >
