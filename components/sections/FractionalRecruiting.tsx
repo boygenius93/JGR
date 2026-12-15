@@ -21,7 +21,7 @@ export function FractionalRecruiting() {
           Fractional recruiting for priority hires
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
-          Hand us one priority search or a defined set of roles. We work with your founders and hiring managers in the tools you already use, or help you set them up. We can run the agreed searches from role calibration through offer support. If sourcing is the bottleneck, we can focus on building the pipeline while your team handles interviews and decisions. You pay for the recruiting work itself, scoped up front.
+          Hand us one priority search or a defined set of roles. We work alongside your founders and hiring managers, and next to your recruiter if you have one, in the tools you already use, or help you set them up. We can run the agreed searches from role calibration through offer support. If sourcing is the bottleneck, we can focus on building the pipeline while your team handles interviews and decisions. You pay for the recruiting work itself, scoped up front.
         </p>
         <div className="mt-8">
           <Button href="/book?help=search" size="lg" trackId="fractional_hero_book_hiring_call">

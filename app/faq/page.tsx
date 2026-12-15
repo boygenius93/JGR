@@ -6,7 +6,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "FAQ",
   description:
-    "Answers about fractional recruiting, Sourcing Sprints, talent projects, pricing and how JGR Talent works with teams that have no recruiter yet.",
+    "Answers about fractional recruiting, Sourcing Sprints, talent projects, pricing and how JGR Talent works alongside your team.",
   path: "/faq",
 });
 

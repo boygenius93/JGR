@@ -11,8 +11,8 @@ export function WhoWeServe() {
         <SectionHeader
           eyebrow="Who we help"
           heading="h1"
-          title="Built for Series A SaaS teams with a stuck search."
-          description="We work best with U.S. Series A B2B SaaS teams of 15–60 people that don't have a recruiter yet and have a search stuck in any function. We partner with founders, COOs, People leaders and hiring managers."
+          title="Recruiting that works alongside your team."
+          description="We work with founders, hiring managers and any recruiter you already have. Series A B2B SaaS teams of 15–60 people are where we do our best work. We also partner with growing teams at other stages when a search needs an owner."
         />
         <div className="mt-8">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="who_we_help_hero_book">
@@ -48,7 +48,7 @@ export function WhoWeServe() {
           <article className="rounded-lg border border-stone-200 bg-ivory p-6">
             <h3 className="text-lg text-ink">Stage</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Series A is our sweet spot. We also work with earlier and later-stage teams when there&rsquo;s a well-defined hiring need we can own.
+              Series A B2B SaaS teams of 15–60 people are where we do our best work. We also partner with growing teams at other stages.
             </p>
           </article>
           <article className="rounded-lg border border-stone-200 bg-ivory p-6">

@@ -9,6 +9,6 @@ export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "FAQ",
     title: "Common questions.",
-    description: "Answers about fractional recruiting, talent projects, and how JGR Talent works.",
+    description: "Answers about fractional recruiting, talent projects, and how JGR Talent works alongside your team.",
   });
 }

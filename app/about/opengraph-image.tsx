@@ -9,6 +9,6 @@ export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "About",
     title: "Meet the co-founders",
-    description: "Derek Johnson and Simone King, co-founders of JGR Talent (Just Genius Recruiting).",
+    description: "Derek Johnson and Simone King work alongside growing teams on the searches that matter most.",
   });
 }

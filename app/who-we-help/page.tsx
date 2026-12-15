@@ -5,9 +5,9 @@ import { Reveal } from "@/components/Reveal";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Who We Help: Series A B2B SaaS Hiring",
+  title: "Who We Help",
   description:
-    "Built for U.S. Series A B2B SaaS teams of 15–60 people with no recruiter yet and a stuck search in any function. We also support healthcare teams.",
+    "We work alongside founders, hiring managers and any recruiter you already have. Series A B2B SaaS teams of 15–60 people are where we do our best work.",
   path: "/who-we-help",
 });
 

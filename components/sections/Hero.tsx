@@ -9,10 +9,10 @@ export function Hero() {
       <Container className="relative">
         <p className="eyebrow">Hand off what&rsquo;s stuck.</p>
         <h1 className="mt-6 max-w-4xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
-          Stuck on a critical hire? We run the search for Series A SaaS teams without a recruiter.
+          Stuck on a critical hire? We run the search alongside your team.
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-          JGR Talent (Just Genius Recruiting) is fractional recruiting for U.S. Series A B2B SaaS teams of 15–60 people. We take on the stuck search, in any function, from defining the role to presenting candidates. You pay for the recruiting work itself, scoped up front. You keep the hiring decision.
+          JGR Talent (Just Genius Recruiting) gives growing teams hands-on recruiting help for the roles that matter most. We work with your hiring managers, or next to your recruiter if you have one. Series A B2B SaaS is where we do our best work, and we also partner with growing teams at other stages. You pay for the recruiting work itself, scoped up front, and you keep the hiring decision.
         </p>
 
         <div className="mt-10 flex flex-col gap-4 sm:flex-row">

@@ -50,12 +50,12 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "We're built for U.S. Series A B2B SaaS teams of 15–60 people with no recruiter yet and a stuck search in any function. We work with founders, COOs, People leaders and hiring managers. JGR Talent also supports healthcare teams.",
+      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15–60 people are where we do our best work. JGR Talent also supports healthcare teams.",
   },
   {
     question: "What company stages do you work with?",
     answer:
-      "Series A is our sweet spot. We also work with earlier and later-stage teams when there's a well-defined hiring need we can own.",
+      "Series A B2B SaaS is where we do our best work. We also work with earlier and later-stage teams when there's a well-defined hiring need we can own.",
   },
   {
     question: "What roles can you recruit for?",

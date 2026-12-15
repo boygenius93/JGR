@@ -8,7 +8,7 @@ export const alt = "JGR Talent (Just Genius Recruiting)";
 export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "Who We Help",
-    title: "Built for Series A SaaS teams with a stuck search.",
-    description: "U.S. Series A B2B SaaS teams of 15–60 people, with support for healthcare teams too.",
+    title: "Recruiting that works alongside your team.",
+    description: "Series A B2B SaaS teams of 15–60 people are where we do our best work.",
   });
 }
