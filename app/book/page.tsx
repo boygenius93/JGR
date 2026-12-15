@@ -7,7 +7,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
   title: "Book a Hiring Call",
-  description: "Book a 30-minute call with Derek Johnson to talk through a hiring priority and where JGR could help.",
+  description: "Book a 30-minute call with Derek Johnson to talk through a hiring priority and where JGR Talent could help.",
   path: "/book",
 });
 
@@ -18,22 +18,22 @@ function bookingCopy(help: SearchParams[string]) {
     case "search":
       return {
         heading: "Talk through your priority search.",
-        detail: "In 30 minutes, we’ll talk through the role, where it’s getting stuck, and what JGR could take off your team’s plate.",
+        detail: "In 30 minutes, we’ll talk through the role, where it’s getting stuck, and what JGR Talent could take off your team’s plate.",
       };
     case "sourcing":
       return {
         heading: "Tell us who you need to find.",
-        detail: "In 30 minutes, we’ll talk through the role, what makes someone worth interviewing, and how JGR could build your shortlist.",
+        detail: "In 30 minutes, we’ll talk through the role, what makes someone worth interviewing, and how JGR Talent could build your shortlist.",
       };
     case "operations":
       return {
         heading: "Tell us what’s slowing down hiring.",
-        detail: "Bring one thing you’d like to fix, whether it’s your ATS, interviews, or role scorecards. In 30 minutes, we’ll talk through what JGR could take on as a project.",
+        detail: "Bring one thing you’d like to fix, whether it’s your ATS, interviews or role scorecards. In 30 minutes, we’ll talk through what JGR Talent could take on as a project.",
       };
     default:
       return {
         heading: "Bring one hiring priority.",
-        detail: "In 30 minutes, we’ll talk through the role or bottleneck, what your team can own, and where JGR could help.",
+        detail: "In 30 minutes, we’ll talk through the role or bottleneck, what your team can own, and where JGR Talent could help.",
       };
   }
 }
@@ -90,7 +90,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
             <Image src="/images/derek.jpg" alt="" width={56} height={56} className="h-14 w-14 shrink-0 rounded-full object-cover" />
             <div>
               <p className="font-semibold text-ink">Derek Johnson</p>
-              <p className="mt-1 text-sm text-stone-600">Co-Founder &amp; CEO, Just Genius Recruiting</p>
+              <p className="mt-1 text-sm text-stone-600">Co-Founder &amp; CEO, JGR Talent</p>
             </div>
           </div>
           <p className="mt-6 text-sm leading-relaxed text-stone-600">

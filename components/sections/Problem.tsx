@@ -1,22 +1,22 @@
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
-import { Button } from "@/components/Button";
 
 const PAIN_POINTS = [
   "Too many open roles",
+  "Nobody owns recruiting",
   "Not enough sourcing capacity",
   "Difficult-to-find talent",
   "Hiring managers overwhelmed",
   "Inconsistent candidate pipelines",
-  "Internal recruiters stretched across priorities",
 ];
 
 export function Problem() {
   return (
-    <section className="py-20 sm:py-28">
+    <section className="py-16 sm:py-24">
       <Container>
         <SectionHeader
-          eyebrow="The Problem"
+          eyebrow="The problem"
           title="Growing shouldn’t make hiring harder."
           description="You’ve got more roles. More hiring managers. More pressure. And recruiting is becoming another job for people who already have one."
         />
@@ -33,16 +33,13 @@ export function Problem() {
           ))}
         </ul>
 
-        <div className="mt-14 max-w-2xl border-l-2 border-accent pl-6">
+        <div className="mt-14 max-w-2xl">
           <p className="text-xl leading-relaxed text-ink">
-            You might not need a new recruiting team.
+            You might need someone to own the work your team can&rsquo;t take on right now.
           </p>
-          <p className="mt-2 text-xl leading-relaxed text-ink">
-            You might just need someone to own the work your team can&rsquo;t take on right now.
-          </p>
-          <Button href="#services" sectionJump variant="secondary" className="mt-8" trackId="problem_see_how_we_help">
-            See How We Help
-          </Button>
+          <Link href="/series-a-saas" className="mt-6 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            See Series A SaaS recruiting
+          </Link>
         </div>
       </Container>
     </section>

@@ -7,7 +7,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Who We Help",
   description:
-    "Recruiting for healthcare and SaaS founders, COOs, and People leaders making a critical hire or adding capacity alongside their team.",
+    "We work alongside founders, hiring managers and any recruiter you already have. Series A B2B SaaS teams of 15–60 people are where we do our best work.",
   path: "/who-we-help",
 });
 

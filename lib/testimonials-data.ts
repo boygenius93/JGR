@@ -49,11 +49,4 @@ export const TESTIMONIALS: Testimonial[] = [
     title: "VP, Talent",
     company: "Hazel Health",
   },
-  {
-    quote:
-      "Derek is the man! He nailed every placement we ever worked on together. He was excellent at sourcing candidates that fit the bill for what we were looking for.",
-    name: "Robert Scarpati, CPA, MBA",
-    title: "VP, Finance & Controller",
-    company: "Hazel Health",
-  },
 ];

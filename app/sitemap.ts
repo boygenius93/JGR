@@ -4,8 +4,8 @@ import { BRIEF_PATH } from "@/lib/hiring-brief";
 
 const PUBLIC_ROUTES = [
   "/",
+  "/series-a-saas",
   "/fractional-recruiting",
-  "/fractional-recruiting/saas",
   "/fractional-recruiting/healthcare",
   "/talent-projects",
   "/who-we-help",
@@ -14,6 +14,7 @@ const PUBLIC_ROUTES = [
   "/contact",
   "/book",
   "/resources/recruiting-partnership",
+  "/resources/first-sales-hire",
   "/resources/when-to-hire-a-fractional-recruiter",
   BRIEF_PATH,
   "/privacy",

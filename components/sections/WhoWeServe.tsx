@@ -1,115 +1,72 @@
 import Link from "next/link";
+import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
-import { IndustryCard } from "@/components/IndustryCard";
-import { cn } from "@/lib/utils";
-
-const STAGES = [
-  { label: "Seed", sweetSpot: true },
-  { label: "Series A", sweetSpot: true },
-  { label: "Series B", sweetSpot: true },
-  { label: "Series C+", sweetSpot: false },
-];
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 export function WhoWeServe() {
   return (
-    <section id="who-we-serve" className="py-20 sm:py-28">
+    <section id="who-we-serve" className="py-16 sm:py-24">
       <Container>
         <SectionHeader
-          eyebrow="Who We Serve"
+          eyebrow="Who we help"
           heading="h1"
-          title="When hiring needs more time or a better process."
-          description="We work with founders, COOs, People leaders, and hiring managers at healthcare and SaaS companies when an important search needs more attention or their hiring process needs work."
+          title="Recruiting that works alongside your team."
+          description="We work with founders, hiring managers and any recruiter you already have. Series A B2B SaaS teams of 15–60 people are where we do our best work. We also partner with growing teams at other stages when a search needs an owner."
         />
+        <div className="mt-8">
+          <Button href={PRIMARY_CTA_HREF} size="lg" trackId="who_we_help_hero_book">
+            {PRIMARY_CTA_LABEL}
+          </Button>
+        </div>
 
-        <div aria-label="When to bring in Just Genius" className="mt-10 grid gap-6 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 lg:grid-cols-3">
           <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
-            <h3 className="text-xl text-ink">I’m making a pivotal hire</h3>
+            <h3 className="text-xl text-ink">I&rsquo;m making a pivotal hire</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Maybe you’re hiring your first sales leader or a technical lead.
-              We can help define the role, agree on what good looks like, and
-              run the parts of the search you want to hand off.
+              Maybe you&rsquo;re hiring your first sales leader or a technical lead. We can help define the role, agree on what good looks like, and run the parts of the search you want to hand off.
             </p>
           </article>
           <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">My team is at capacity</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Maybe your recruiter is focused on clinical roles while a critical
-              go-to-market search needs attention. We can own that search
-              alongside your team, while you keep pipeline visibility and make
-              the hiring decision.
+              Maybe a founder or hiring manager is running a critical search on top of their day job. We can own that search, while you see the pipeline and make the hiring decision.
             </p>
           </article>
           <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">We need to fix how we hire</h3>
-            <p className="mt-3 leading-relaxed text-stone-600">Maybe interview feedback is scattered and every manager uses a different scorecard. We can set up consistent interview stages and scorecards in your ATS while your team keeps running the searches.</p>
-            <Link href="/talent-projects#recruiting-ops-example" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">See a recruiting ops example</Link>
+            <p className="mt-3 leading-relaxed text-stone-600">
+              Maybe interview feedback is scattered and every manager uses a different scorecard. We can set up consistent interview stages and scorecards in your ATS while your team keeps running the searches.
+            </p>
+            <Link href="/talent-projects#recruiting-ops-example" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">
+              See a recruiting ops example
+            </Link>
           </article>
         </div>
 
-        <div className="mt-10 rounded-lg border border-stone-200 bg-ivory px-6 py-5 sm:px-7">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <span className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
-              Early <span className="text-stone-300">→</span> Growth
-            </span>
-            <ul className="flex flex-wrap gap-2">
-              {STAGES.map((stage) => (
-                <li
-                  key={stage.label}
-                  className={cn(
-                    "rounded-full px-3.5 py-1.5 text-sm font-medium",
-                    stage.sweetSpot
-                      ? "border border-accent bg-accent-soft text-accent-dim"
-                      : "border border-stone-200 text-stone-600"
-                  )}
-                >
-                  {stage.label}
-                </li>
-              ))}
-            </ul>
-          </div>
-          <p className="mt-4 text-sm text-stone-500">
-            Seed through Series B is our primary focus. We also work with teams
-            outside that range when there&rsquo;s a well-defined hiring need we can own.
-          </p>
-        </div>
-
-        <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-2">
-          <div className="flex flex-col gap-3">
-            <IndustryCard
-              title="Healthcare & Healthtech"
-              description="Companies building the technology and services behind clinical care and health operations."
-              examples={[
-                "Digital health",
-                "Care delivery",
-                "Healthcare SaaS",
-                "Healthcare AI",
-                "Clinical technology",
-                "Healthtech platforms",
-              ]}
-            />
-            <Link href="/fractional-recruiting/healthcare" className="self-start text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+        <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
+          <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <h3 className="text-lg text-ink">Stage</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">
+              Series A B2B SaaS teams of 15–60 people are where we do our best work. We also partner with growing teams at other stages.
+            </p>
+          </article>
+          <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <h3 className="text-lg text-ink">B2B SaaS</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">
+              Software companies building product, go-to-market and engineering teams.
+            </p>
+            <Link href="/series-a-saas" className="mt-3 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See Series A SaaS recruiting
+            </Link>
+          </article>
+          <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <h3 className="text-lg text-ink">Healthcare &amp; Healthtech</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">JGR Talent also supports healthcare teams.</p>
+            <Link href="/fractional-recruiting/healthcare" className="mt-3 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See fractional recruiting for healthcare and healthtech teams
             </Link>
-          </div>
-          <div className="flex flex-col gap-3">
-            <IndustryCard
-              title="SaaS"
-              description="Software companies scaling product, go-to-market, and engineering teams at once."
-              examples={[
-                "B2B SaaS",
-                "Consumer SaaS",
-                "Vertical SaaS",
-                "AI SaaS",
-                "Enterprise software",
-                "Workflow platforms",
-                "Developer tools",
-              ]}
-            />
-            <Link href="/fractional-recruiting/saas" className="self-start text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See fractional recruiting for SaaS teams
-            </Link>
-          </div>
+          </article>
         </div>
       </Container>
     </section>

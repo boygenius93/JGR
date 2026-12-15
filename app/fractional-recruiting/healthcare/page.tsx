@@ -5,9 +5,9 @@ import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Fractional Recruiting for Healthcare and Healthtech",
+  title: "Healthcare & Healthtech Recruiting",
   description:
-    "Fractional recruiting for healthcare and healthtech teams across clinical care, operations, go-to-market, engineering, and product. Hand off one critical search or a defined set of roles.",
+    "Fractional recruiting for healthcare and healthtech teams across clinical care, operations, go-to-market, engineering and product.",
   path: "/fractional-recruiting/healthcare",
 });
 
@@ -52,18 +52,18 @@ export default function HealthcareRecruitingPage() {
               <li aria-current="page" className="font-semibold text-ink">Healthcare &amp; Healthtech</li>
             </ol>
           </nav>
-          <p className="eyebrow">Just Genius Recruiting</p>
+          <p className="eyebrow">JGR Talent (Just Genius Recruiting)</p>
           <h1 className="mt-5 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
             Fractional recruiting for healthcare and healthtech teams
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 sm:text-xl">
-            Launching a care program or building the teams behind it? JGR can own a critical
-            search or take on a defined set of roles alongside the recruiter you already have.
+            Launching a care program or building the teams behind it? JGR Talent can own a critical
+            search or take on a defined set of roles, working with your hiring team.
             We hire across clinical care, operations, G&amp;A, engineering, product, and go-to-market.
           </p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-stone-600">
             For founders, COOs, and People leaders at growing care delivery, digital health,
-            and healthcare technology companies, especially Seed through Series B.
+            and healthcare technology companies, especially from early stage through growth.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href={PRIMARY_CTA_HREF} trackId="healthcare_service_hero_hiring_call">{PRIMARY_CTA_LABEL}</Button>

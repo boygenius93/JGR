@@ -48,7 +48,7 @@ export function Navbar() {
           : "border-transparent bg-ivory/0"
       )}
     >
-      <Container className="flex h-[72px] items-center justify-between">
+      <Container className="flex h-[72px] items-center justify-between gap-3">
         <Logo />
 
         <nav className="hidden items-center gap-9 lg:flex" aria-label="Primary">
@@ -64,14 +64,18 @@ export function Navbar() {
         </nav>
 
         <div className="hidden lg:block">
-          <Button href={PRIMARY_CTA_HREF} size="md" trackId="nav_lets_talk">
-            Let&rsquo;s Talk
+          <Button href={PRIMARY_CTA_HREF} size="md" trackId="nav_book_hiring_call">
+            Book a Hiring Call
           </Button>
         </div>
 
+        <div className="flex shrink-0 items-center gap-2 lg:hidden">
+          <Button href={PRIMARY_CTA_HREF} size="md" className="whitespace-nowrap px-3 py-2 text-[13px] leading-none" trackId="mobile_nav_book_hiring_call">
+            Book a Hiring Call
+          </Button>
         <button
           type="button"
-          className="flex h-10 w-10 items-center justify-center rounded-md text-ink lg:hidden"
+          className="flex h-10 w-10 items-center justify-center rounded-md text-ink"
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? "Close menu" : "Open menu"}
@@ -85,6 +89,7 @@ export function Navbar() {
             )}
           </svg>
         </button>
+        </div>
       </Container>
 
       {open ? (
@@ -104,10 +109,10 @@ export function Navbar() {
               href={PRIMARY_CTA_HREF}
               size="lg"
               className="mt-3 w-full"
-              trackId="mobile_nav_lets_talk"
+              trackId="mobile_menu_book_hiring_call"
               onClick={() => setOpen(false)}
             >
-              Let&rsquo;s Talk
+              Book a Hiring Call
             </Button>
           </Container>
         </div>

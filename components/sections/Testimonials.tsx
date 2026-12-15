@@ -5,12 +5,18 @@ import { TESTIMONIALS } from "@/lib/testimonials-data";
 
 export function Testimonials() {
   return (
-    <section className="bg-ivory-alt py-20 sm:py-28">
+    <section className="bg-ivory py-16 sm:py-24">
       <Container>
+        {/*
+          PROOF BLOCK: DISABLED. Enable only after Derek supplies approved client material.
+          ## H2: What clients say about working with JGR Talent
+          [CLIENT RESULT: needs Derek's approved proof]
+          [CLIENT QUOTE: needs Derek's approved proof]
+          [CLIENT LOGOS: optional, only with permission]
+        */}
         <SectionHeader
-          eyebrow="Credibility"
-          title="What people who’ve worked with Derek say."
-          description="Feedback from hiring managers, recruiting leaders, and colleagues Derek has worked with directly."
+          title="What people who&rsquo;ve worked with Derek say."
+          description="Feedback from hiring managers, recruiting leaders and colleagues Derek has worked with directly."
         />
         <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {TESTIMONIALS.map((testimonial) => (

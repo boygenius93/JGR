@@ -54,7 +54,7 @@ export default function FractionalRecruiterGuide() {
       <header className="border-b border-stone-200 bg-ivory-alt py-16 sm:py-24">
         <Container>
           <div className="max-w-3xl">
-            <p className="eyebrow">JGR Hiring Guide</p>
+            <p className="eyebrow">Hiring guide</p>
             <h1 className="mt-5 text-4xl leading-[1.08] text-ink sm:text-5xl">{TITLE}</h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 sm:text-xl">
               Bring in a fractional recruiter when an important, approved search has no one
@@ -62,7 +62,7 @@ export default function FractionalRecruiterGuide() {
               from another priority. You don&rsquo;t need to replace your recruiter. You need
               to decide which work moves off their plate.
             </p>
-            <p className="mt-5 text-sm font-semibold text-stone-600">By Just Genius Recruiting</p>
+            <p className="mt-5 text-sm font-semibold text-stone-600">By JGR Talent (Just Genius Recruiting)</p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <a href="/resources/jgr-assets/Hiring-Handoff-Worksheet.pdf" download data-track="handoff_worksheet_download" className="inline-flex items-center justify-center rounded-md bg-ink px-5 py-2.5 text-sm font-semibold text-ivory transition-colors hover:bg-ink-soft focus-visible:outline-2">
                 Download the fillable worksheet
@@ -161,20 +161,20 @@ export default function FractionalRecruiterGuide() {
                 {PRIMARY_CTA_LABEL}
               </Button>
               <Link href="/resources/recruiting-partnership" className="text-sm font-semibold text-ivory underline underline-offset-4 hover:text-white">
-                See what JGR takes on
+                See what JGR Talent takes on
               </Link>
             </div>
           </section>
 
           <p className="text-sm">
-            Comparing engagement options?{" "}
+            Comparing engagement options? See{" "}
             <Link href="/fractional-recruiting" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See JGR&rsquo;s fractional recruiting services.
-            </Link>{" "}
-            If you&rsquo;re hiring in software, see how we support{" "}
-            <Link href="/fractional-recruiting/saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              B2B and consumer SaaS teams.
+              JGR Talent&rsquo;s fractional recruiting services
             </Link>
+            . If you&rsquo;re hiring in software, see how we support{" "}
+            <Link href="/series-a-saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Series A B2B SaaS teams
+            </Link>.
           </p>
         </div>
       </Container>

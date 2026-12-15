@@ -8,7 +8,7 @@ import { TalentNetworkForm } from "./TalentNetworkForm";
 
 export const metadata: Metadata = {
   title: "JGR Talent Network",
-  description: "Tell JGR what you want to do next and hear about relevant future opportunities.",
+  description: "Tell JGR Talent what you want to do next and hear about relevant future opportunities.",
   robots: { index: false, follow: true },
 };
 

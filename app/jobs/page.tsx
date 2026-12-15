@@ -6,7 +6,7 @@ import { getOpenRoles, isJobsBoardEnabled } from "@/lib/jobs-board";
 
 export const metadata: Metadata = {
   title: "Open Roles",
-  description: "Browse open roles at companies Just Genius Recruiting recruits for.",
+  description: "Browse open roles at companies JGR Talent recruits for.",
   robots: { index: false, follow: true },
 };
 
@@ -64,7 +64,7 @@ export default function JobsPage() {
             )}
             <p className="mt-8 text-sm leading-relaxed text-stone-600">
               Apply directly through the link on each role.{" "}
-              <Link href="/privacy" className="font-semibold text-accent underline underline-offset-4">JGR Privacy Policy</Link>
+              <Link href="/privacy" className="font-semibold text-accent underline underline-offset-4">Privacy Policy</Link>
             </p>
           </div>
         </Container>

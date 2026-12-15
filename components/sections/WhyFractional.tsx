@@ -6,46 +6,46 @@ const ROWS = [
     label: "Engagement Model",
     agency: "Pay-per-placement, transactional",
     fullTime: "Salary and benefits",
-    justGenius: "Predictable monthly engagement",
+    jgr: "Scoped monthly engagement",
   },
   {
     label: "Recruiting Ownership",
     agency: "External vendor, limited ongoing ownership",
     fullTime: "Owned in-house, requires internal hiring",
-    justGenius: "Hands-on, working inside your team",
+    jgr: "Hands-on, working with your team",
   },
   {
     label: "Capacity",
     agency: "Limited to what you post",
-    fullTime: "Fixed; may fluctuate with hiring demand",
-    justGenius: "Flexible, scales with hiring demand",
+    fullTime: "Fixed, may fluctuate with hiring demand",
+    jgr: "Matched to the searches we agree to own",
   },
   {
     label: "Relationship",
     agency: "Transactional",
     fullTime: "Long-term, single company",
-    justGenius: "Ongoing, hiring-manager partnership",
+    jgr: "Ongoing, hiring-manager partnership",
   },
   {
     label: "Strategic Support",
     agency: "Limited beyond the search itself",
     fullTime: "Depends on the individual hire",
-    justGenius: "Strategic recruiting support built in",
+    jgr: "Strategic recruiting support built in",
   },
 ];
 
 export function WhyFractional() {
   return (
-    <section className="bg-ivory-alt py-20 sm:py-28">
+    <section className="bg-ivory-alt py-16 sm:py-24">
       <Container>
         <SectionHeader
-          eyebrow="The Un-Agency Model"
-          title="Hands-on recruiting, with or alongside your team."
-          description="We work inside your team and agree on which searches we’ll own. That can mean taking on work directly for a founder or picking up defined searches alongside an in-house recruiter. Here’s how it compares to a pay-per-placement agency or a full-time hire."
+          eyebrow="How we work"
+          title="Hands-on recruiting that works with your team."
+          description="We work with your founders and hiring managers and agree on which searches we’ll own. Here’s how that compares to a pay-per-placement agency or a full-time hire."
         />
 
         <p className="mt-10 text-sm font-medium text-accent sm:hidden">
-          Swipe to see how Just Genius compares &rarr;
+          Swipe to see how JGR Talent compares &rarr;
         </p>
 
         <div className="relative mt-4 sm:mt-12">
@@ -56,23 +56,14 @@ export function WhyFractional() {
                   <th scope="col" className="p-5 text-left">
                     <span className="sr-only">Comparison dimension</span>
                   </th>
-                  <th
-                    scope="col"
-                    className="p-5 text-left text-xs font-semibold uppercase tracking-[0.1em] text-stone-500"
-                  >
+                  <th scope="col" className="p-5 text-left text-xs font-semibold uppercase tracking-[0.1em] text-stone-500">
                     Contingency Agency
                   </th>
-                  <th
-                    scope="col"
-                    className="p-5 text-left text-xs font-semibold uppercase tracking-[0.1em] text-stone-500"
-                  >
+                  <th scope="col" className="p-5 text-left text-xs font-semibold uppercase tracking-[0.1em] text-stone-500">
                     Full-Time Recruiter
                   </th>
-                  <th
-                    scope="col"
-                    className="bg-accent-soft p-5 text-left text-xs font-semibold uppercase tracking-[0.1em] text-accent-dim"
-                  >
-                    Just Genius
+                  <th scope="col" className="bg-accent-soft p-5 text-left text-xs font-semibold uppercase tracking-[0.1em] text-accent-dim">
+                    JGR Talent
                   </th>
                 </tr>
               </thead>
@@ -84,18 +75,13 @@ export function WhyFractional() {
                     </th>
                     <td className="p-5 align-top text-stone-600">{row.agency}</td>
                     <td className="p-5 align-top text-stone-600">{row.fullTime}</td>
-                    <td className="bg-accent-soft/50 p-5 align-top font-medium text-ink">
-                      {row.justGenius}
-                    </td>
+                    <td className="bg-accent-soft/50 p-5 align-top font-medium text-ink">{row.jgr}</td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-          <div
-            className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-white to-transparent sm:hidden"
-            aria-hidden="true"
-          />
+          <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-white to-transparent sm:hidden" aria-hidden="true" />
         </div>
       </Container>
     </section>
