@@ -3,11 +3,12 @@ import { renderOgImage, OG_IMAGE_SIZE, OG_IMAGE_CONTENT_TYPE } from "@/lib/og-im
 export const runtime = "nodejs";
 export const size = OG_IMAGE_SIZE;
 export const contentType = OG_IMAGE_CONTENT_TYPE;
+export const alt = "JGR Talent (Just Genius Recruiting)";
 
 export default function OpengraphImage() {
   return renderOgImage({
     eyebrow: "Who We Help",
-    title: "When a priority hire needs more attention.",
-    description: "Recruiting support for one critical hire or extra capacity alongside your team.",
+    title: "Built for Series A SaaS teams with a stuck search.",
+    description: "U.S. Series A B2B SaaS teams of 15–60 people, with support for healthcare teams too.",
   });
 }

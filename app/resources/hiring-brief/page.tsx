@@ -22,11 +22,11 @@ export default function HiringBriefPage() {
           <div className="min-w-0">
             <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.15em] text-accent-soft">
               <span aria-hidden="true" className="h-0.5 w-7 shrink-0 bg-[#a99fff]" />
-              An editorial newsletter from JGR
+              An editorial newsletter from JGR Talent
             </p>
             <h1 id="hiring-brief-title" className="mt-5 text-5xl leading-none tracking-[-0.072em] text-ivory sm:text-7xl lg:text-[5.25rem] xl:text-[6.25rem]">The Hiring <span className="lg:block">Brief</span></h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-100 sm:text-xl">
-              One hiring decision and one practical tool every other week, for leaders building teams in SaaS and healthcare.
+              One hiring decision and one practical tool every other week, for leaders building teams in SaaS.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
               <SectionJumpLink href="#subscribe" trackId="brief_hero_subscribe" className="inline-flex min-h-12 items-center justify-center rounded-md bg-ivory px-5 py-3 text-sm font-bold text-ink transition-colors hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
@@ -79,7 +79,7 @@ export default function HiringBriefPage() {
           </div>
           <div>
             <h2 id="brief-editors-title" className="font-bold text-ink">Written by Derek Johnson &amp; Simone King</h2>
-            <p className="mt-1 text-sm leading-relaxed text-stone-700">From the co-founders of Just Genius Recruiting, drawing on what we’ve learned building hiring teams from the inside.</p>
+            <p className="mt-1 text-sm leading-relaxed text-stone-700">From the co-founders of JGR Talent (Just Genius Recruiting), drawing on what we’ve learned building hiring teams from the inside.</p>
           </div>
         </aside>
       </Container>

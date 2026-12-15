@@ -20,6 +20,7 @@ export function buildPageMetadata({
   path: string;
 }): Metadata {
   const url = path === "/" ? SITE_URL : `${SITE_URL}${path}`;
+  const fullTitle = `${title} | ${SITE_NAME}`;
   return {
     title,
     description,
@@ -28,12 +29,12 @@ export function buildPageMetadata({
       type: "website",
       url,
       siteName: SITE_NAME,
-      title,
+      title: fullTitle,
       description,
     },
     twitter: {
       card: "summary_large_image",
-      title,
+      title: fullTitle,
       description,
     },
   };

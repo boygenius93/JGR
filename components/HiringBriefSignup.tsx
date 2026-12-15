@@ -13,7 +13,7 @@ export function HiringBriefSignup() {
         <p className="mt-4 max-w-sm text-xs leading-relaxed text-stone-700">Check your inbox to confirm. Unsubscribe any time. Read our <Link href="/privacy" className="underline underline-offset-2">Privacy Policy</Link>.</p>
       </div>
       <div className="min-w-0 rounded-lg border border-stone-200 bg-ivory pb-2">
-        <iframe title="Subscribe to The Hiring Brief by JGR" src={formUrl} className="block h-[230px] w-full rounded-t-lg border-0" />
+        <iframe title="Subscribe to The Hiring Brief by JGR Talent" src={formUrl} className="block h-[230px] w-full rounded-t-lg border-0" />
         <p className="px-4 text-center text-xs text-stone-600">
           <a href={formUrl} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-accent underline underline-offset-2">Open signup form directly <span className="ml-1"> (new tab)</span></a>
         </p>

@@ -1,8 +1,6 @@
 /**
- * The four Un-Agency beliefs, shared between Positioning.tsx (Home, full
- * dark treatment) and WhyFractional.tsx (/fractional-recruiting, light
- * treatment). Centralized so the two pages state the same philosophy in
- * the same words rather than drifting apart over future edits.
+ * How JGR Talent works with a hiring team. Shared so the homepage states
+ * the same four points if another section needs them later.
  */
 
 export interface UnAgencyBelief {
@@ -12,23 +10,19 @@ export interface UnAgencyBelief {
 
 export const UN_AGENCY_BELIEFS: UnAgencyBelief[] = [
   {
-    title: "Partnership economics",
-    description:
-      "We’re paid for the engagement, not a fee every time someone accepts an offer.",
+    title: "Scoped up front",
+    description: "You pay for the recruiting work itself, scoped up front.",
   },
   {
     title: "Full pipeline visibility",
-    description:
-      "You see search progress and candidate status as it happens, not just when we’ve got someone to show you.",
+    description: "You see search progress and candidate status as it happens.",
   },
   {
     title: "We build it, you keep it",
-    description:
-      "Scorecards, process, and market intel stay with your team after the engagement ends.",
+    description: "Scorecards, process and market intel stay with your team after the engagement ends.",
   },
   {
-    title: "Capacity that flexes",
-    description:
-      "Cover an agreed set of searches when hiring accelerates, whether you already have a recruiter or not.",
+    title: "Capacity that fits the work",
+    description: "Cover one stuck search with a sprint, or an agreed set of searches with a partnership.",
   },
 ];

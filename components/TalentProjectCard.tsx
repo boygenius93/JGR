@@ -8,6 +8,7 @@ export function TalentProjectCard({ project }: { project: TalentProject }) {
         {project.category}
       </span>
       <h3 className="mt-3 text-lg leading-snug text-ink">{project.name}</h3>
+      {project.kicker ? <p className="mt-1 text-sm italic text-stone-500">{project.kicker}</p> : null}
       <p className="mt-2.5 text-sm leading-relaxed text-stone-600">{project.description}</p>
 
       <ul className="mt-5 flex flex-wrap gap-1.5">
@@ -32,7 +33,7 @@ export function TalentProjectCard({ project }: { project: TalentProject }) {
 
         <Button
           href={project.ctaHref}
-          variant="secondary"
+          variant="primary"
           className="mt-5 w-full"
           trackId={`talent_project_${project.id}`}
         >

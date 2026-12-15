@@ -4,7 +4,7 @@ import { Container } from "@/components/Container";
 import { BRIEF_PATH } from "@/lib/hiring-brief";
 import { isJobsBoardEnabled } from "@/lib/jobs-board";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
-import { SITE_NAME, SITE_INITIALS, LINKEDIN_URL } from "@/lib/constants";
+import { LINKEDIN_URL } from "@/lib/constants";
 
 const footerLink =
   "inline-block py-1 text-sm leading-relaxed text-stone-600 underline-offset-4 hover:text-ink hover:underline focus-visible:underline";
@@ -15,6 +15,7 @@ export function Footer() {
     {
       title: "Services",
       links: [
+        { label: "Series A SaaS", href: "/series-a-saas" },
         { label: "Fractional Recruiting", href: "/fractional-recruiting" },
         { label: "Talent Projects", href: "/talent-projects" },
         { label: "Who We Help", href: "/who-we-help" },
@@ -23,6 +24,8 @@ export function Footer() {
     {
       title: "Resources",
       links: [
+        { label: "How We Work", href: "/resources/recruiting-partnership" },
+        { label: "First Sales Hire Worksheet", href: "/resources/first-sales-hire" },
         { label: "When to Hire a Fractional Recruiter", href: "/resources/when-to-hire-a-fractional-recruiter" },
         { label: "The Hiring Brief", href: BRIEF_PATH },
         { label: "FAQ", href: "/faq" },
@@ -31,8 +34,9 @@ export function Footer() {
     {
       title: "Company",
       links: [
-        { label: "About JGR", href: "/about" },
+        { label: "About JGR Talent", href: "/about" },
         { label: "Contact", href: "/contact" },
+        { label: "Healthcare & Healthtech", href: "/fractional-recruiting/healthcare" },
         ...(LINKEDIN_URL ? [{ label: "LinkedIn", href: LINKEDIN_URL, newTab: true }] : []),
       ],
     },
@@ -48,16 +52,15 @@ export function Footer() {
   return (
     <footer className="border-t border-stone-200 bg-ivory-alt">
       <Container className="py-12 sm:py-14">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,2fr)] lg:gap-12">
-          <div className="max-w-xs">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,2.4fr)] lg:gap-12">
+          <div className="max-w-sm">
             <Logo />
             <p className="mt-4 text-sm leading-relaxed text-stone-600">
-              Fractional recruiting and talent acquisition support for growing
-              healthcare and SaaS companies.
+              Fractional recruiting and talent projects for growing SaaS companies. JGR Talent (Just Genius Recruiting) also supports healthcare teams.
             </p>
           </div>
 
-          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-5 gap-y-6 sm:grid-cols-3 sm:gap-x-8">
+          <nav aria-label="Footer" className="grid grid-cols-2 gap-x-5 gap-y-8 sm:grid-cols-4 sm:gap-x-6">
             {groups.map(({ title, links }) => (
               <div key={title} className="min-w-0">
                 <h2 className="text-sm font-semibold text-ink">{title}</h2>
@@ -82,7 +85,7 @@ export function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col gap-3 border-t border-stone-200 pt-6 text-xs text-stone-500 sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; {year} {SITE_NAME} ({SITE_INITIALS}). All rights reserved.</p>
+          <p>&copy; {year} JGR Talent (Just Genius Recruiting). All rights reserved.</p>
           <Link href="/privacy" className="underline-offset-4 hover:text-ink hover:underline focus-visible:underline">
             Privacy Policy
           </Link>

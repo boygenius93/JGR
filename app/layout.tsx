@@ -8,7 +8,6 @@ import {
   SITE_NAME,
   SITE_SHORT_NAME,
   SITE_URL,
-  SITE_INITIALS,
   DESCRIPTION,
   CONTACT_EMAIL,
   LINKEDIN_URL,
@@ -50,7 +49,7 @@ const ORGANIZATION_JSON_LD = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} | Fractional Recruiting for Growing Companies`,
+    default: `Stuck Searches for Series A SaaS | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: DESCRIPTION,
@@ -68,26 +67,26 @@ export const metadata: Metadata = {
     "recruiting process optimization",
     "hiring strategy",
     "talent sourcing",
-    "JGR",
+    "JGR Talent",
   ],
   authors: [{ name: SITE_NAME }],
   alternates: {
     canonical: "/",
   },
   appleWebApp: {
-    title: SITE_INITIALS,
+    title: SITE_NAME,
     statusBarStyle: "default",
   },
   openGraph: {
     type: "website",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `${SITE_NAME} | Fractional Recruiting for Growing Companies`,
+    title: `Stuck Searches for Series A SaaS | ${SITE_NAME}`,
     description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${SITE_NAME} | Fractional Recruiting for Growing Companies`,
+    title: `Stuck Searches for Series A SaaS | ${SITE_NAME}`,
     description: DESCRIPTION,
   },
   verification: {

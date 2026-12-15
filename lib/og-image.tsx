@@ -1,16 +1,36 @@
+import { readFile } from "fs/promises";
+import path from "path";
 import { ImageResponse } from "next/og";
 
 /**
  * Shared visual template for per-page Open Graph / Twitter card images.
  * Each app/**\/opengraph-image.tsx route file calls this with its own
  * eyebrow/title/description and re-exports the route-segment config
- * (runtime, size, contentType) itself — those three exports are read
+ * (runtime, size, contentType, alt) itself. Those exports are read
  * statically by Next.js from the route file, so they can't live here.
  */
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 };
 export const OG_IMAGE_CONTENT_TYPE = "image/png";
+export const OG_ALT = "JGR Talent (Just Genius Recruiting)";
 
-export function renderOgImage({
+let fontPromise: Promise<{ name: string; data: Buffer; weight: 400 | 700; style: "normal" }[]> | null =
+  null;
+
+function loadFonts() {
+  if (!fontPromise) {
+    const dir = path.join(process.cwd(), "lib/fonts");
+    fontPromise = Promise.all([
+      readFile(path.join(dir, "PlusJakartaSans-Regular.ttf")),
+      readFile(path.join(dir, "PlusJakartaSans-Bold.ttf")),
+    ]).then(([regular, bold]) => [
+      { name: "Plus Jakarta Sans", data: regular, weight: 400 as const, style: "normal" as const },
+      { name: "Plus Jakarta Sans", data: bold, weight: 700 as const, style: "normal" as const },
+    ]);
+  }
+  return fontPromise;
+}
+
+export async function renderOgImage({
   eyebrow,
   title,
   description,
@@ -19,6 +39,7 @@ export function renderOgImage({
   title: string;
   description: string;
 }) {
+  const fonts = await loadFonts();
   return new ImageResponse(
     (
       <div
@@ -30,28 +51,20 @@ export function renderOgImage({
           justifyContent: "center",
           padding: "80px",
           backgroundColor: "#15161A",
-          fontFamily: "sans-serif",
+          color: "#FAF8F3",
+          fontFamily: "Plus Jakarta Sans",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-          <svg width="36" height="36" viewBox="0 0 64 64" fill="none">
-            <line x1="14" y1="46" x2="32" y2="28" stroke="#9C978A" strokeWidth="6" strokeLinecap="round" />
-            <line x1="32" y1="28" x2="50" y2="14" stroke="#7A6BFF" strokeWidth="6" strokeLinecap="round" />
-            <circle cx="14" cy="46" r="6" fill="#9C978A" />
-            <circle cx="32" cy="28" r="7.5" fill="#DCD9D0" />
-            <circle cx="50" cy="14" r="9.5" fill="#7A6BFF" />
-          </svg>
-          <div style={{ display: "flex", fontSize: 22, color: "#FAF8F3", fontWeight: 700, letterSpacing: 1 }}>
-            JUST GENIUS
-          </div>
+        <div style={{ display: "flex", fontSize: 28, fontWeight: 700, letterSpacing: -0.4 }}>
+          JGR Talent
         </div>
         {eyebrow ? (
           <div
             style={{
               display: "flex",
-              marginTop: 44,
+              marginTop: 36,
               fontSize: 22,
-              color: "#9F91FF",
+              color: "#C4B8FF",
               fontWeight: 700,
               letterSpacing: 2,
               textTransform: "uppercase",
@@ -63,21 +76,31 @@ export function renderOgImage({
         <div
           style={{
             display: "flex",
-            marginTop: eyebrow ? 16 : 48,
-            fontSize: 54,
-            lineHeight: 1.15,
-            color: "#FAF8F3",
+            marginTop: eyebrow ? 16 : 36,
+            fontSize: 64,
+            lineHeight: 1.08,
             fontWeight: 700,
-            maxWidth: 950,
+            letterSpacing: -1.5,
+            maxWidth: 980,
           }}
         >
           {title}
         </div>
-        <div style={{ display: "flex", marginTop: 28, fontSize: 26, color: "#C1BDB0", maxWidth: 900 }}>
+        <div
+          style={{
+            display: "flex",
+            marginTop: 28,
+            fontSize: 28,
+            lineHeight: 1.35,
+            color: "#DCD9D0",
+            fontWeight: 400,
+            maxWidth: 920,
+          }}
+        >
           {description}
         </div>
       </div>
     ),
-    OG_IMAGE_SIZE
+    { ...OG_IMAGE_SIZE, fonts }
   );
 }

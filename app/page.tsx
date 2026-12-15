@@ -2,11 +2,15 @@ import type { Metadata, ResolvingMetadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { Problem } from "@/components/sections/Problem";
 import { Positioning } from "@/components/sections/Positioning";
-import { ServicePaths } from "@/components/sections/ServicePaths";
+import { OfferCards } from "@/components/OfferCards";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CTASection } from "@/components/CTASection";
 import { Reveal } from "@/components/Reveal";
+
+const TITLE = "Stuck Searches for Series A SaaS";
+const DESCRIPTION =
+  "Fractional recruiting for U.S. Series A B2B SaaS teams with no recruiter yet. We get stuck searches moving, in any function.";
 
 export async function generateMetadata(
   _props: unknown,
@@ -15,6 +19,16 @@ export async function generateMetadata(
   const verification = (await parent).verification;
 
   return {
+    title: { absolute: `${TITLE} | JGR Talent` },
+    description: DESCRIPTION,
+    openGraph: {
+      title: `${TITLE} | JGR Talent`,
+      description: DESCRIPTION,
+    },
+    twitter: {
+      title: `${TITLE} | JGR Talent`,
+      description: DESCRIPTION,
+    },
     verification: {
       ...verification,
       other: {
@@ -29,7 +43,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <ServicePaths />
+      <OfferCards />
       <Reveal>
         <Problem />
       </Reveal>

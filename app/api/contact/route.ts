@@ -50,7 +50,7 @@ export async function POST(request: Request) {
   }
 
   const resend = new Resend(apiKey);
-  const fromAddress = process.env.RESEND_FROM_EMAIL || "Just Genius <onboarding@resend.dev>";
+  const fromAddress = process.env.RESEND_FROM_EMAIL || "JGR Talent <onboarding@resend.dev>";
 
   try {
     // The internal notification is the actual lead delivery — if this fails, the

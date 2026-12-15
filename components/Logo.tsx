@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
-import { SITE_INITIALS, SITE_NAME } from "@/lib/constants";
+import { SITE_NAME } from "@/lib/constants";
 
 /**
  * The "Ascent" mark: three nodes climbing left to right, tracing the same
@@ -29,14 +29,14 @@ export function Logo({ className, dark = false }: { className?: string; dark?: b
     <Link
       href="/"
       className={cn(
-        "inline-flex items-center gap-2.5 text-lg font-semibold tracking-tight",
+        "inline-flex min-w-0 items-center gap-2 font-semibold tracking-tight sm:gap-2.5",
         dark ? "text-ivory" : "text-ink",
         className
       )}
-      aria-label={`${SITE_NAME} (${SITE_INITIALS}) home`}
+      aria-label={`${SITE_NAME} home`}
     >
       <AscentMark className="h-7 w-7 shrink-0" dark={dark} />
-      <span>JUST GENIUS</span>
+      <span className="text-sm sm:text-base lg:text-lg">JUST GENIUS</span>
     </Link>
   );
 }
