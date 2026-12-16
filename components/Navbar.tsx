@@ -42,10 +42,23 @@ export function Navbar() {
   const [whoMobileOpen, setWhoMobileOpen] = useState(false);
   const desktopWhoRef = useRef<HTMLDivElement>(null);
   const whoButtonRef = useRef<HTMLButtonElement>(null);
-  const suppressFocusOpen = useRef(false);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
+  const whoOpenRef = useRef(false);
+  const hoverOpenTimer = useRef<number | null>(null);
   const desktopMenuId = useId();
   const mobileMenuId = useId();
   const whoHelpsActive = WHO_WE_HELP_LINKS.some((link) => isCurrent(pathname, link.href));
+
+  function setWhoOpenState(next: boolean) {
+    whoOpenRef.current = next;
+    setWhoOpen(next);
+  }
+
+  function clearHoverOpenTimer() {
+    if (hoverOpenTimer.current === null) return;
+    window.clearTimeout(hoverOpenTimer.current);
+    hoverOpenTimer.current = null;
+  }
 
   useEffect(() => {
     function onScroll() {
@@ -64,7 +77,9 @@ export function Navbar() {
   }, [open]);
 
   useEffect(() => {
+    clearHoverOpenTimer();
     setOpen(false);
+    whoOpenRef.current = false;
     setWhoOpen(false);
     setWhoMobileOpen(false);
   }, [pathname]);
@@ -73,12 +88,11 @@ export function Navbar() {
     if (!whoOpen) return;
     function onKey(event: KeyboardEvent) {
       if (event.key !== "Escape") return;
-      suppressFocusOpen.current = true;
-      setWhoOpen(false);
+      setWhoOpenState(false);
       whoButtonRef.current?.focus();
     }
     function onPointer(event: MouseEvent) {
-      if (!desktopWhoRef.current?.contains(event.target as Node)) setWhoOpen(false);
+      if (!desktopWhoRef.current?.contains(event.target as Node)) setWhoOpenState(false);
     }
     document.addEventListener("keydown", onKey);
     document.addEventListener("mousedown", onPointer);
@@ -87,6 +101,17 @@ export function Navbar() {
       document.removeEventListener("mousedown", onPointer);
     };
   }, [whoOpen]);
+
+  useEffect(() => {
+    if (!open) return;
+    function onKey(event: KeyboardEvent) {
+      if (event.key !== "Escape") return;
+      setOpen(false);
+      menuButtonRef.current?.focus();
+    }
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [open]);
 
   return (
     <header
@@ -107,17 +132,22 @@ export function Navbar() {
                 key={link.label}
                 ref={desktopWhoRef}
                 className="relative"
-                onMouseEnter={() => setWhoOpen(true)}
-                onMouseLeave={() => setWhoOpen(false)}
-                onFocus={() => {
-                  if (suppressFocusOpen.current) {
-                    suppressFocusOpen.current = false;
-                    return;
-                  }
-                  setWhoOpen(true);
+                onPointerEnter={(event) => {
+                  if (event.pointerType !== "mouse") return;
+                  // Let a click in this same gesture toggle before hover opens the menu.
+                  clearHoverOpenTimer();
+                  hoverOpenTimer.current = window.setTimeout(() => {
+                    hoverOpenTimer.current = null;
+                    setWhoOpenState(true);
+                  }, 0);
+                }}
+                onPointerLeave={(event) => {
+                  if (event.pointerType !== "mouse") return;
+                  clearHoverOpenTimer();
+                  setWhoOpenState(false);
                 }}
                 onBlur={(event) => {
-                  if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setWhoOpen(false);
+                  if (!event.currentTarget.contains(event.relatedTarget as Node | null)) setWhoOpenState(false);
                 }}
               >
                 <button
@@ -126,8 +156,18 @@ export function Navbar() {
                   className={cn(desktopLink, "inline-flex items-center gap-1", whoHelpsActive && activeLink)}
                   aria-expanded={whoOpen}
                   aria-controls={desktopMenuId}
+                  aria-haspopup="true"
                   data-track={link.trackId}
-                  onClick={() => setWhoOpen(true)}
+                  onClick={(event) => {
+                    if (event.detail === 0) return;
+                    clearHoverOpenTimer();
+                    setWhoOpenState(!whoOpenRef.current);
+                  }}
+                  onKeyDown={(event) => {
+                    if (event.key !== "Enter" && event.key !== " " && event.key !== "ArrowDown") return;
+                    event.preventDefault();
+                    setWhoOpenState(true);
+                  }}
                 >
                   {link.label}
                   <Chevron open={whoOpen} />
@@ -148,7 +188,7 @@ export function Navbar() {
                             "flex min-h-11 items-center rounded-md px-3 text-sm font-medium text-stone-600 hover:bg-stone-50 hover:text-ink",
                             isCurrent(pathname, child.href) && activeLink
                           )}
-                          onClick={() => setWhoOpen(false)}
+                          onClick={() => setWhoOpenState(false)}
                         >
                           {child.label}
                         </Link>
@@ -182,6 +222,7 @@ export function Navbar() {
             Book a Hiring Call
           </Button>
           <button
+            ref={menuButtonRef}
             type="button"
             className="flex h-11 w-11 items-center justify-center rounded-md text-ink"
             aria-expanded={open}
