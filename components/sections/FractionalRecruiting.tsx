@@ -38,12 +38,12 @@ export function FractionalRecruiting() {
         </ul>
         <ul className="mt-8 max-w-2xl space-y-2 text-sm">
           <li>
-            <Link href="/series-a-saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/series-a-saas" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See how we help SaaS teams
             </Link>
           </li>
           <li>
-            <Link href="/talent-projects" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/talent-projects" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               Need a shortlist or a fix to your hiring process? Explore Talent Projects
             </Link>
           </li>

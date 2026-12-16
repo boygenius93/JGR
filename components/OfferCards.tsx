@@ -54,7 +54,7 @@ export function OfferCards({
                   Book a Hiring Call
                 </Button>
                 {showSecondary ? (
-                  <Link href={offer.secondary.href} className="text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                  <Link href={offer.secondary.href} className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                     {offer.secondary.label}
                   </Link>
                 ) : null}

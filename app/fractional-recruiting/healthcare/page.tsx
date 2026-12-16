@@ -64,9 +64,9 @@ export default function HealthcareRecruitingPage() {
         <Container>
           <nav aria-label="Breadcrumb" className="mb-7 text-sm text-stone-600">
             <ol className="flex flex-wrap items-center gap-2">
-              <li><Link href="/" className="underline underline-offset-4 hover:text-ink">Home</Link></li>
+              <li><Link href="/" className="inline-flex min-h-11 min-w-11 items-center underline underline-offset-4 hover:text-ink">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li><Link href="/who-we-help" className="underline underline-offset-4 hover:text-ink">Who We Help</Link></li>
+              <li><Link href="/who-we-help" className="inline-flex min-h-11 min-w-11 items-center underline underline-offset-4 hover:text-ink">Who We Help</Link></li>
               <li aria-hidden="true">/</li>
               <li aria-current="page" className="font-semibold text-ink">Healthcare &amp; Healthtech</li>
             </ol>
@@ -117,13 +117,13 @@ export default function HealthcareRecruitingPage() {
             and owns any required credentialing and final hiring decisions.
           </p>
           <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm">
-            <Link href="/resources/recruiting-partnership#first-two-weeks" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/resources/recruiting-partnership#first-two-weeks" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See what the first two weeks could look like
             </Link>
-            <Link href="/resources/when-to-hire-a-fractional-recruiter" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/resources/when-to-hire-a-fractional-recruiter" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               Decide what to hand off
             </Link>
-            <Link href="/fractional-recruiting#pricing" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/fractional-recruiting#pricing" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               Compare engagement options
             </Link>
           </div>

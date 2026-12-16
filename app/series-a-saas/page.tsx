@@ -176,7 +176,7 @@ export default function SeriesASaasPage() {
             </article>
           </div>
           <p className="mt-6">
-            <Link href="/about" className="text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/about" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               Read more about Derek and Simone
             </Link>
           </p>

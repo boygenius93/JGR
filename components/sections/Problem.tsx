@@ -37,7 +37,7 @@ export function Problem() {
           <p className="text-xl leading-relaxed text-ink">
             You might need someone to own the work your team can&rsquo;t take on right now.
           </p>
-          <Link href="/series-a-saas" className="mt-6 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+          <Link href="/series-a-saas" className="mt-6 inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
             See how we help SaaS teams
           </Link>
         </div>
