@@ -38,7 +38,7 @@ export function Problem() {
             You might need someone to own the work your team can&rsquo;t take on right now.
           </p>
           <Link href="/series-a-saas" className="mt-6 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-            See Series A SaaS recruiting
+            See how we help SaaS teams
           </Link>
         </div>
       </Container>
