@@ -58,9 +58,6 @@ export function WhoWeServe() {
             <p className="mt-3 leading-relaxed text-stone-600">
               Series A B2B SaaS teams of 15 to 60 people are where we do our best work. We also partner with growing teams at other stages.
             </p>
-            <Link href="/series-a-saas" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See how we help SaaS teams
-            </Link>
           </article>
           <article className="rounded-lg border border-stone-200 bg-ivory p-6">
             <h3 className="text-lg text-ink">B2B SaaS</h3>

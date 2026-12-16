@@ -143,19 +143,6 @@ export default function HealthcareRecruitingPage() {
         </Container>
       </section>
 
-      <section aria-labelledby="healthcare-start" className="bg-ink py-14 text-ivory sm:py-20">
-        <Container>
-          <h2 id="healthcare-start" className="text-3xl leading-tight sm:text-4xl">Which hire is holding up the next step?</h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-stone-300">
-            Tell us what the hire needs to do and what your team already covers.
-            We can help you decide whether to hand off a search or start with a smaller piece of work.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Button href={PRIMARY_CTA_HREF} variant="inverse" trackId="healthcare_service_final_hiring_call">{PRIMARY_CTA_LABEL}</Button>
-            <Button href="/contact" variant="inverse-outline" trackId="healthcare_service_contact">Send a note</Button>
-          </div>
-        </Container>
-      </section>
       <CTASection />
     </>
   );

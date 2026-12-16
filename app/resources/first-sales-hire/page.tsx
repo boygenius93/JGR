@@ -4,13 +4,30 @@ import { Container } from "@/components/Container";
 import { campaignTags } from "@/lib/campaign-tags";
 import { buildPageMetadata } from "@/lib/metadata";
 
-export const metadata = buildPageMetadata({
+const firstSalesMetadata = buildPageMetadata({
   title: "First Sales Hire Worksheet for Founders",
   description:
     "Use five questions to define your first account executive's role, decide what to hand off by day 90, and plan what to assess in interviews.",
   path: "/resources/first-sales-hire",
   type: "article",
 });
+
+const firstSalesShareTitle = "Define your first sales hire | JGR Talent";
+const firstSalesShareDescription = "Five questions to work through before you open your first AE search.";
+
+export const metadata = {
+  ...firstSalesMetadata,
+  openGraph: {
+    ...firstSalesMetadata.openGraph,
+    title: firstSalesShareTitle,
+    description: firstSalesShareDescription,
+  },
+  twitter: {
+    ...firstSalesMetadata.twitter,
+    title: firstSalesShareTitle,
+    description: firstSalesShareDescription,
+  },
+};
 
 type SearchParams = Record<string, string | string[] | undefined>;
 
@@ -76,16 +93,18 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
         </Container>
       </section>
 
-      <section className="bg-ink py-14 text-ivory sm:py-20" aria-labelledby="next">
+      <section className="py-14 sm:py-20" aria-labelledby="next">
         <Container>
-          <p className="eyebrow text-accent-soft">JGR Talent (Just Genius Recruiting)</p>
-          <h2 id="next" className="mt-4 max-w-2xl text-3xl leading-tight sm:text-4xl">Want a second opinion on the role?</h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-stone-300">Bring one deal you closed and the part you want to hand off. We can talk through what to test in interviews and where JGR Talent could run the search.</p>
-          <div className="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-            <Button href={bookHref} variant="inverse" trackId="first_sales_hire_book_hiring_call">Book a Hiring Call</Button>
-            <Link href="/resources/recruiting-partnership#offers" className="text-sm font-semibold text-ivory underline underline-offset-4">
-              See how JGR Talent works
-            </Link>
+          <div className="max-w-3xl rounded-lg border border-[#d8d2fa] bg-accent-soft p-6 sm:p-8">
+            <p className="eyebrow">JGR Talent (Just Genius Recruiting)</p>
+            <h2 id="next" className="mt-4 max-w-2xl text-3xl leading-tight text-ink sm:text-4xl">Want a second opinion on the role?</h2>
+            <p className="mt-4 max-w-2xl leading-relaxed text-stone-700">Bring one deal you closed and the part you want to hand off. We can talk through what to test in interviews and where JGR Talent could run the search.</p>
+            <div className="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+              <Button href={bookHref} trackId="first_sales_hire_book_hiring_call">Book a Hiring Call</Button>
+              <Link href="/resources/recruiting-partnership#offers" className="text-sm font-semibold text-accent underline underline-offset-4">
+                See how JGR Talent works
+              </Link>
+            </div>
           </div>
         </Container>
       </section>

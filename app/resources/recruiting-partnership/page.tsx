@@ -3,13 +3,30 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { buildPageMetadata } from "@/lib/metadata";
 
-export const metadata = buildPageMetadata({
+const howWeWorkMetadata = buildPageMetadata({
   title: "How We Work",
   description:
     "What JGR Talent takes off your plate and what stays with your team, for one critical hire or a defined set of searches in B2B SaaS.",
   path: "/resources/recruiting-partnership",
   type: "article",
 });
+
+const howWeWorkShareTitle = "What we take off your plate. What stays with your team. | JGR Talent";
+const howWeWorkShareDescription = "Run one critical search or bring senior recruiting support into your team part-time.";
+
+export const metadata = {
+  ...howWeWorkMetadata,
+  openGraph: {
+    ...howWeWorkMetadata.openGraph,
+    title: howWeWorkShareTitle,
+    description: howWeWorkShareDescription,
+  },
+  twitter: {
+    ...howWeWorkMetadata.twitter,
+    title: howWeWorkShareTitle,
+    description: howWeWorkShareDescription,
+  },
+};
 
 export default function HowWeWorkPage() {
   return (
@@ -43,24 +60,24 @@ export default function HowWeWorkPage() {
         </Container>
       </section>
 
-      <section className="bg-ink py-14 text-ivory sm:py-20" aria-labelledby="difference">
+      <section className="bg-ivory-alt py-14 sm:py-20" aria-labelledby="difference">
         <Container>
-          <h2 id="difference" className="max-w-2xl text-3xl leading-tight sm:text-4xl">We take on the work behind the hire.</h2>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-300">
+          <h2 id="difference" className="max-w-2xl text-3xl leading-tight text-ink sm:text-4xl">We take on the work behind the hire.</h2>
+          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
             Rather than starting with résumés, we start with what the hire needs to do. Then we agree with your team on what we&rsquo;ll own, what you&rsquo;ll decide, and how you&rsquo;ll know the search is progressing.
           </p>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
-            <div>
-              <h3 className="text-lg">Define the role</h3>
-              <p className="mt-2 leading-relaxed text-stone-300">Get clear on what the hire needs to own and what candidates should show in interviews.</p>
+            <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
+              <h3 className="text-lg text-ink">Define the role</h3>
+              <p className="mt-2 leading-relaxed text-stone-700">Get clear on what the hire needs to own and what candidates should show in interviews.</p>
             </div>
-            <div>
-              <h3 className="text-lg">Run the work</h3>
-              <p className="mt-2 leading-relaxed text-stone-300">We can source, screen, coordinate interviews, and help close the offer.</p>
+            <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
+              <h3 className="text-lg text-ink">Run the work</h3>
+              <p className="mt-2 leading-relaxed text-stone-700">We can source, screen, coordinate interviews, and help close the offer.</p>
             </div>
-            <div>
-              <h3 className="text-lg">Keep your process</h3>
-              <p className="mt-2 leading-relaxed text-stone-300">Your team makes the hiring decision and keeps the scorecard, process, and records you build together.</p>
+            <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
+              <h3 className="text-lg text-ink">Keep your process</h3>
+              <p className="mt-2 leading-relaxed text-stone-700">Your team makes the hiring decision and keeps the scorecard, process, and records you build together.</p>
             </div>
           </div>
         </Container>
@@ -137,13 +154,15 @@ export default function HowWeWorkPage() {
         </Container>
       </section>
 
-      <section className="bg-ink py-14 text-ivory sm:py-20" aria-labelledby="next">
+      <section className="py-14 sm:py-20" aria-labelledby="next">
         <Container>
-          <p className="eyebrow text-accent-soft">A place to start</p>
-          <h2 id="next" className="mt-4 max-w-2xl text-3xl leading-tight sm:text-4xl">Tell us about the hire you&rsquo;re trying to make.</h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-stone-300">Tell us what you need this person to own and where you could use help. We can talk through whether a single search or part-time coverage makes more sense.</p>
-          <div className="mt-6">
-            <Button href="/book" variant="inverse" trackId="how_we_work_book_hiring_call">Book a Hiring Call</Button>
+          <div className="max-w-3xl rounded-lg border border-[#d8d2fa] bg-accent-soft p-6 sm:p-8">
+            <p className="eyebrow">A place to start</p>
+            <h2 id="next" className="mt-4 max-w-2xl text-3xl leading-tight text-ink sm:text-4xl">Tell us about the hire you&rsquo;re trying to make.</h2>
+            <p className="mt-4 max-w-2xl leading-relaxed text-stone-700">Tell us what you need this person to own and where you could use help. We can talk through whether a single search or part-time coverage makes more sense.</p>
+            <div className="mt-6">
+              <Button href="/book" trackId="how_we_work_book_hiring_call">Book a Hiring Call</Button>
+            </div>
           </div>
         </Container>
       </section>
