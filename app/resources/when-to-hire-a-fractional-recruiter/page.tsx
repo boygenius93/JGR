@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 import { BRIEF_PATH } from "@/lib/hiring-brief";
 
@@ -42,6 +43,12 @@ const CHECKLIST = [
 export default function FractionalRecruiterGuide() {
   return (
     <article>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "When to Hire a Fractional Recruiter", path: PAGE_PATH },
+        ]}
+      />
       <header className="border-b border-stone-200 bg-ivory-alt py-16 sm:py-24">
         <Container>
           <div className="max-w-3xl">

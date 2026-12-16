@@ -1,3 +1,4 @@
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { Container } from "@/components/Container";
 import { buildPageMetadata } from "@/lib/metadata";
 import { CONTACT_EMAIL, SITE_NAME } from "@/lib/constants";
@@ -12,6 +13,12 @@ export const metadata = buildPageMetadata({
 export default function PrivacyPage() {
   return (
     <section className="py-20 sm:py-28">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Privacy Policy", path: "/privacy" },
+        ]}
+      />
       <Container>
         <div className="max-w-3xl">
           <h1 className="text-3xl leading-[1.1] text-ink sm:text-4xl">Privacy Policy</h1>

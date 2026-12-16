@@ -8,7 +8,9 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
  * a subpage that only sets `title` would otherwise inherit the root
  * layout's Open Graph title/URL and canonical, which point at the
  * homepage. `title` is passed as a plain string so the root layout's
- * `%s | JGR Talent` template still applies.
+ * `%s | JGR Talent` template still applies. Set `exactTitle` when the
+ * document title, og:title, and twitter:title must be that string with
+ * no site-name suffix.
  *
  * Share images are the approved static PNGs. Do not add twitter:site or
  * twitter:creator. JGR Talent has no X account.
@@ -48,17 +50,19 @@ export function buildPageMetadata({
   description,
   path,
   type = "website",
+  exactTitle = false,
 }: {
   title: string;
   description: string;
   path: string;
   type?: "website" | "article";
+  exactTitle?: boolean;
 }): Metadata {
   const url = path === "/" ? SITE_URL : `${SITE_URL}${path}`;
-  const fullTitle = `${title} | ${SITE_NAME}`;
+  const fullTitle = exactTitle ? title : `${title} | ${SITE_NAME}`;
   const image = shareImageForPath(path);
   return {
-    title,
+    title: exactTitle ? { absolute: title } : title,
     description,
     alternates: { canonical: path },
     openGraph: {

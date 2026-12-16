@@ -3,10 +3,16 @@ import Link from "next/link";
 import { Container } from "@/components/Container";
 import { HiringBriefSignup } from "@/components/HiringBriefSignup";
 import { SectionJumpLink } from "@/components/SectionJumpLink";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
-import { BRIEF_PATH, BRIEF_PITCH } from "@/lib/hiring-brief";
+import { BRIEF_PATH } from "@/lib/hiring-brief";
 
-export const metadata = buildPageMetadata({ title: "The Hiring Brief", description: BRIEF_PITCH, path: BRIEF_PATH });
+export const metadata = buildPageMetadata({
+  title: "The Hiring Brief: SaaS Hiring Newsletter",
+  description:
+    "The Hiring Brief from JGR Talent: one hiring decision and one practical tool every other week, for leaders building teams in SaaS. Starting January 2027.",
+  path: BRIEF_PATH,
+});
 
 const columns = [
   { label: "The decision", title: "Know what to do next.", detail: "Should you open the role, fix the interview process, or bring in help? We take one decision at a time." },
@@ -17,6 +23,12 @@ const columns = [
 export default function HiringBriefPage() {
   return (
     <div className="bg-ivory">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "The Hiring Brief", path: BRIEF_PATH },
+        ]}
+      />
       <section aria-labelledby="hiring-brief-title" className="overflow-hidden bg-ink text-ivory">
         <Container className="grid items-center gap-9 py-11 sm:gap-12 sm:py-16 lg:grid-cols-[minmax(0,1.14fr)_minmax(0,0.86fr)] lg:gap-14 lg:py-20">
           <div className="min-w-0">

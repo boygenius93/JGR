@@ -4,23 +4,14 @@ import { Container } from "@/components/Container";
 import { CTASection } from "@/components/CTASection";
 import { OfferCards } from "@/components/OfferCards";
 import { TestimonialCard } from "@/components/TestimonialCard";
-import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL, SITE_URL } from "@/lib/constants";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 import { TESTIMONIALS } from "@/lib/testimonials-data";
 
 const HEALTHCARE_TESTIMONIALS = TESTIMONIALS.filter(
   (item) => item.company === "Cartwheel" || item.company === "Hazel Health",
 );
-
-const BREADCRUMB_JSON_LD = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
-    { "@type": "ListItem", position: 2, name: "Who We Help", item: `${SITE_URL}/who-we-help` },
-    { "@type": "ListItem", position: 3, name: "Healthcare & Healthtech", item: `${SITE_URL}/fractional-recruiting/healthcare` },
-  ],
-};
 
 export const metadata = buildPageMetadata({
   title: "Healthcare & Healthtech Recruiting",
@@ -59,7 +50,13 @@ const SCENARIOS = [
 export default function HealthcareRecruitingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_JSON_LD) }} />
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Who We Help", path: "/who-we-help" },
+          { name: "Healthcare & Healthtech", path: "/fractional-recruiting/healthcare" },
+        ]}
+      />
       <section className="border-b border-stone-200 bg-ivory-alt py-14 sm:py-20">
         <Container>
           <nav aria-label="Breadcrumb" className="mb-7 text-sm text-stone-600">

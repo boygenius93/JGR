@@ -1,0 +1,74 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "ProfessionalService"
+      ],
+      "@id": "https://www.jgrtalent.com/#organization",
+      "name": "JGR Talent",
+      "alternateName": [
+        "JGR Talent (Just Genius Recruiting)",
+        "Just Genius Recruiting"
+      ],
+      "url": "https://www.jgrtalent.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.jgrtalent.com/brand/JGR-icon-square-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://www.jgrtalent.com/og/default.png",
+      "slogan": "Hand off what's stuck.",
+      "description": "JGR Talent (Just Genius Recruiting) is a fractional recruiting firm that runs recruiting alongside growing teams. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and JGR Talent also partners with growing teams at other stages, including healthcare and healthtech teams.",
+      "email": "team@jgrtalent.com",
+      "areaServed": {
+        "@type": "Country",
+        "name": "United States"
+      },
+      "founder": [
+        {
+          "@type": "Person",
+          "@id": "https://www.jgrtalent.com/about#derek-johnson",
+          "name": "Derek Johnson",
+          "jobTitle": "Co-Founder & Chief Executive Officer",
+          "worksFor": {
+            "@id": "https://www.jgrtalent.com/#organization"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.jgrtalent.com/about#simone-king",
+          "name": "Simone King",
+          "jobTitle": "Co-Founder & Chief Operating Officer",
+          "worksFor": {
+            "@id": "https://www.jgrtalent.com/#organization"
+          }
+        }
+      ],
+      "knowsAbout": [
+        "Fractional recruiting",
+        "Sourcing sprints",
+        "Recruiting audits",
+        "Recruiting operations",
+        "SaaS recruiting",
+        "Healthcare recruiting"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/company/jgr-talent/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.jgrtalent.com/#website",
+      "url": "https://www.jgrtalent.com",
+      "name": "JGR Talent",
+      "alternateName": "JGR Talent (Just Genius Recruiting)",
+      "publisher": {
+        "@id": "https://www.jgrtalent.com/#organization"
+      },
+      "inLanguage": "en-US"
+    }
+  ]
+}

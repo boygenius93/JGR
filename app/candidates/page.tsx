@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { Container } from "@/components/Container";
 import { getOpenRoles, isJobsBoardEnabled } from "@/lib/jobs-board";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
@@ -23,6 +24,12 @@ export default function CandidatesPage() {
 
   return (
     <section className="bg-ivory py-14 sm:py-20" aria-labelledby="talent-heading">
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Join the Talent Network", path: "/candidates" },
+        ]}
+      />
       <Container>
         <div className="mx-auto max-w-3xl rounded-xl border border-stone-200 bg-ivory-alt p-6 shadow-card sm:p-10">
           <p className="eyebrow">For candidates</p>

@@ -3,12 +3,14 @@ import Link from "next/link";
 import { Container } from "@/components/Container";
 import { BOOKING_URL, SITE_URL } from "@/lib/constants";
 import { campaignTags } from "@/lib/campaign-tags";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
 
 export const metadata = buildPageMetadata({
   title: "Book a Hiring Call",
-  description: "Book a 30-minute call with Derek Johnson to talk through a hiring priority and where JGR Talent could help.",
+  description:
+    "Book a 30-minute call with Derek or Simone at JGR Talent to talk through a hiring priority and where JGR Talent could help.",
   path: "/book",
 });
 
@@ -59,6 +61,13 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
   const talentNetwork = Boolean(getTalentIntakeConfig());
 
   return (
+    <>
+    <BreadcrumbJsonLd
+      items={[
+        { name: "Home", path: "/" },
+        { name: "Book a Hiring Call", path: "/book" },
+      ]}
+    />
     <section className="py-10 sm:py-16 lg:py-20" aria-labelledby="booking-title">
       <Container className="grid gap-y-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-x-12 lg:gap-y-7">
         <header className="lg:col-start-1 lg:row-start-1">
@@ -115,5 +124,6 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
         </div>
       </Container>
     </section>
+    </>
   );
 }

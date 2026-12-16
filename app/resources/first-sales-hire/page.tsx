@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { campaignTags } from "@/lib/campaign-tags";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
 const firstSalesMetadata = buildPageMetadata({
@@ -51,6 +52,12 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "First Sales Hire Worksheet", path: "/resources/first-sales-hire" },
+        ]}
+      />
       <section className="border-b border-stone-200 bg-ivory py-14 sm:py-20">
         <Container className="grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)] lg:items-start">
           <div>

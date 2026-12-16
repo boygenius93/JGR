@@ -7,18 +7,25 @@ import { WhyFractional } from "@/components/sections/WhyFractional";
 import { Pricing } from "@/components/sections/Pricing";
 import { Reveal } from "@/components/Reveal";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Fractional Partnerships",
+  title: "Fractional Recruiting Services for Growing Teams",
   description:
-    "Foundational and Growth fractional recruiting partnerships for growing SaaS teams. Hand off one or more priority searches. 90-day initial commitment.",
+    "Fractional recruiting from JGR Talent: hands-on recruiting for one priority search or a defined set of roles, working alongside your team. 90-day initial commitment.",
   path: "/fractional-recruiting",
 });
 
 export default function FractionalRecruitingPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Fractional Recruiting", path: "/fractional-recruiting" },
+        ]}
+      />
       <FractionalRecruiting />
       <section id="one-search-or-ongoing" aria-labelledby="one-search-or-ongoing-title" className="scroll-mt-24 border-b border-stone-200 py-12 sm:py-16">
         <Container>
