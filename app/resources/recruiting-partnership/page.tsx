@@ -13,7 +13,7 @@ const howWeWorkMetadata = buildPageMetadata({
 });
 
 const howWeWorkShareTitle = "How We Work: Running a Critical Search | JGR Talent";
-const howWeWorkShareDescription = "Run one critical search or bring senior recruiting support into your team part-time.";
+const howWeWorkShareDescription = "What JGR Talent takes off your plate and what stays with your team, for one critical hire or a defined set of searches, with a two-week search example.";
 
 export const metadata = {
   ...howWeWorkMetadata,
