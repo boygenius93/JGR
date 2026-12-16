@@ -28,7 +28,7 @@ export default function CandidatesPage() {
             Tell us what you want to do next. If a role with one of our clients looks like a fit, we may reach out.
           </p>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-stone-700">
-            This is not an application for an open job. Your résumé goes to JGR through Happlicant. We&rsquo;ll ask
+            This is not an application for an open job. Your résumé goes to JGR Talent through Happlicant. We&rsquo;ll ask
             before sharing it with a client. See our <Link href="/privacy" className="font-semibold text-accent underline underline-offset-4">privacy policy</Link>.
           </p>
           <TalentNetworkForm />

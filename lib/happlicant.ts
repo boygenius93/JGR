@@ -64,7 +64,7 @@ export async function logWebsiteLead(
   // The full inquiry remains in Gmail, not duplicated into the CRM.
   const stage = options.stage?.trim();
   await call("/clients/with-contact", {
-    client: { name: company, contact_email: email, description: ["Source: JGR website contact form", options.source].filter(Boolean).join("\n"), ...(stage ? { stage } : {}) },
+    client: { name: company, contact_email: email, description: ["Source: JGR Talent website contact form", options.source].filter(Boolean).join("\n"), ...(stage ? { stage } : {}) },
     contact,
   });
   return "created";

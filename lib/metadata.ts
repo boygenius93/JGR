@@ -8,7 +8,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/constants";
  * a subpage that only sets `title` would otherwise inherit the root
  * layout's Open Graph title/URL and canonical, which point at the
  * homepage. `title` is passed as a plain string so the root layout's
- * `%s | Just Genius Recruiting` template still applies.
+ * `%s | JGR Talent` template still applies.
  */
 export function buildPageMetadata({
   title,

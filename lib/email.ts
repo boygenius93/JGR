@@ -16,7 +16,7 @@ function row(label: string, value: string): string {
   )}</td><td style="padding:6px 0;color:#15161A;font-size:14px;">${escapeHtml(value)}</td></tr>`;
 }
 
-/** Internal notification sent to Just Genius when a new lead comes in. */
+/** Internal notification sent to JGR Talent when a new lead comes in. */
 export function buildNotificationEmail(data: ContactFormData, source = "") {
   const subject = `New inquiry: ${data.company} (${data.name})`;
   const html = `

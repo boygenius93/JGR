@@ -1,12 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 import { SITE_NAME } from "@/lib/constants";
 
 /**
- * The "Ascent" mark: three nodes climbing left to right, tracing the same
- * founder-led → Just Genius → internal-team shape used in the Positioning
- * section. Reused as-is for the nav/footer lockup, the browser favicon, the
- * OG image badge, and the apple touch icon so one mark shows up everywhere.
+ * The Ascent mark alone. The header and footer use the official lockup
+ * files instead of drawing the wordmark here.
  */
 export function AscentMark({ className, dark = false }: { className?: string; dark?: boolean }) {
   const dim = dark ? "#9C978A" : "#79766D";
@@ -24,19 +23,26 @@ export function AscentMark({ className, dark = false }: { className?: string; da
   );
 }
 
+const LOCKUP = {
+  light: "/brand/JGR-logo-primary-on-light.svg",
+  dark: "/brand/JGR-logo-primary-on-dark.svg",
+} as const;
+
 export function Logo({ className, dark = false }: { className?: string; dark?: boolean }) {
   return (
     <Link
       href="/"
-      className={cn(
-        "inline-flex min-w-0 items-center gap-2 font-semibold tracking-tight sm:gap-2.5",
-        dark ? "text-ivory" : "text-ink",
-        className
-      )}
+      className={cn("inline-flex shrink-0 items-center", className)}
       aria-label={`${SITE_NAME} home`}
     >
-      <AscentMark className="h-7 w-7 shrink-0" dark={dark} />
-      <span className="text-sm sm:text-base lg:text-lg">JUST GENIUS</span>
+      <Image
+        src={dark ? LOCKUP.dark : LOCKUP.light}
+        alt=""
+        width={1178}
+        height={240}
+        unoptimized
+        className="h-7 w-auto"
+      />
     </Link>
   );
 }

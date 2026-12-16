@@ -39,7 +39,7 @@ export async function POST(req: Request) {
   if (!cfg) return json("The talent network isn’t accepting résumés yet.", 404);
 
   const origin = req.headers.get("origin") || "";
-  if (!allowedOrigins.has(origin)) return json("Please submit from the JGR website.", 403);
+  if (!allowedOrigins.has(origin)) return json("Please submit from the JGR Talent website.", 403);
   const form = await readForm(req);
   if (!form) return json("Choose a PDF résumé no larger than 2 MB.", 400);
 
@@ -79,7 +79,7 @@ export async function POST(req: Request) {
     });
     // Never overwrite a candidate based on a public form or confirm which
     // email addresses already exist in the private ATS.
-    if (saved.status === 409) return json("Thanks. If your details are already on file, we’ll keep the existing record. Contact JGR directly if you’d like to update it.", 200);
+    if (saved.status === 409) return json("Thanks. If your details are already on file, we’ll keep the existing record. Contact JGR Talent directly if you’d like to update it.", 200);
     const data = saved.ok ? await saved.json() : null;
     if (data?.success !== true || !data?.data?.id) {
       return json("We couldn’t confirm that your résumé was saved. Please try again later.", 502);

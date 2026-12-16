@@ -1,5 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Tagline } from "@/components/Tagline";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 import { OfferCards } from "@/components/OfferCards";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
@@ -81,7 +82,7 @@ export default function SeriesASaasPage() {
     <>
       <section className="border-b border-stone-200 bg-ivory pb-12 pt-12 sm:pb-16 sm:pt-16">
         <Container>
-          <p className="eyebrow">Hand off what&rsquo;s stuck.</p>
+          <Tagline />
           <h1 className="mt-5 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
@@ -162,7 +163,7 @@ export default function SeriesASaasPage() {
 
       <section className="bg-ink py-16 text-ivory sm:py-20">
         <Container>
-          <p className="eyebrow text-accent-soft">Hand off what&rsquo;s stuck.</p>
+          <Tagline tone="dark" />
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-300">
             Tell us what the hire needs to own and where the search is getting stuck. In 30 minutes, we&rsquo;ll talk through what your team can own and where JGR Talent could help.
           </p>

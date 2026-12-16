@@ -4,8 +4,7 @@ import { SITE_NAME, DESCRIPTION } from "@/lib/constants";
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: SITE_NAME,
-    // Home-screen icons truncate long names — JGR is the initialism this
-    // short_name exists for.
+    // Home-screen label. The full name is JGR Talent.
     short_name: SITE_NAME,
     description: DESCRIPTION,
     start_url: "/",

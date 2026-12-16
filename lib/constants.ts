@@ -16,8 +16,10 @@ export const SITE_URL =
   "https://www.jgrtalent.com";
 
 export const TAGLINE = "Hand off what's stuck.";
+export const TAGLINE_SUPPORT = "We run it alongside your team.";
+export const TAGLINE_INLINE = `${TAGLINE} ${TAGLINE_SUPPORT}`;
 export const DESCRIPTION =
-  "Fractional recruiting and talent projects for growing SaaS companies. Hand off a stuck search or fix what slows hiring down.";
+  "Stuck on a critical hire? We'll get the search moving. We work with your hiring managers, or next to your recruiter if you have one.";
 
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "team@jgrtalent.com";
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendly.com/derek-jgrtalent/30min";
