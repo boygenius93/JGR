@@ -10,7 +10,7 @@ import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Fractional Recruiting Partnerships",
+  title: "Fractional Partnerships",
   description:
     "Foundational and Growth fractional recruiting partnerships for growing SaaS teams. Hand off one or more priority searches. 90-day initial commitment.",
   path: "/fractional-recruiting",
