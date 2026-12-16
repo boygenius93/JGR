@@ -10,7 +10,7 @@ export function Hero() {
       <Container className="relative">
         <Tagline />
         <h1 className="mt-6 max-w-4xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
-          Stuck on a critical hire? We run the search alongside your team.
+          Stuck on a critical hire? We&rsquo;ll get the search moving.
         </h1>
         <p className="mt-7 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
           JGR Talent (Just Genius Recruiting) gives growing teams hands-on recruiting help for the roles that matter most. We work with your hiring managers, or next to your recruiter if you have one. Series A B2B SaaS is where we do our best work, and we also partner with growing teams at other stages. You pay for the recruiting work itself, scoped up front, and you keep the hiring decision.

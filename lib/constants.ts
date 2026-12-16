@@ -19,7 +19,7 @@ export const TAGLINE = "Hand off what's stuck.";
 export const TAGLINE_SUPPORT = "We run it alongside your team.";
 export const TAGLINE_INLINE = `${TAGLINE} ${TAGLINE_SUPPORT}`;
 export const DESCRIPTION =
-  "Stuck on a critical hire? We run the search alongside your team. We work with your hiring managers, or next to your recruiter if you have one.";
+  "Stuck on a critical hire? We'll get the search moving. We work with your hiring managers, or next to your recruiter if you have one.";
 
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "team@jgrtalent.com";
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendly.com/derek-jgrtalent/30min";

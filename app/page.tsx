@@ -8,9 +8,9 @@ import { Testimonials } from "@/components/sections/Testimonials";
 import { CTASection } from "@/components/CTASection";
 import { Reveal } from "@/components/Reveal";
 
-const TITLE = "Stuck on a critical hire? We run the search alongside your team.";
+const TITLE = "Stuck on a critical hire? We'll get the search moving.";
 const DESCRIPTION =
-  "Stuck on a critical hire? We run the search alongside your team. We work with your hiring managers, or next to your recruiter if you have one.";
+  "Stuck on a critical hire? We'll get the search moving. We work with your hiring managers, or next to your recruiter if you have one.";
 
 export async function generateMetadata(
   _props: unknown,

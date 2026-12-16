@@ -49,7 +49,7 @@ const ORGANIZATION_JSON_LD = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Stuck on a critical hire? We run the search alongside your team. | ${SITE_NAME}`,
+    default: `Stuck on a critical hire? We'll get the search moving. | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: DESCRIPTION,
@@ -81,12 +81,12 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `Stuck on a critical hire? We run the search alongside your team. | ${SITE_NAME}`,
+    title: `Stuck on a critical hire? We'll get the search moving. | ${SITE_NAME}`,
     description: DESCRIPTION,
   },
   twitter: {
     card: "summary_large_image",
-    title: `Stuck on a critical hire? We run the search alongside your team. | ${SITE_NAME}`,
+    title: `Stuck on a critical hire? We'll get the search moving. | ${SITE_NAME}`,
     description: DESCRIPTION,
   },
   verification: {
