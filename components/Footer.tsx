@@ -15,7 +15,7 @@ export function Footer() {
     {
       title: "Services",
       links: [
-        { label: "Series A SaaS", href: "/series-a-saas" },
+        { label: "SaaS Teams", href: "/series-a-saas" },
         { label: "Fractional Recruiting", href: "/fractional-recruiting" },
         { label: "Talent Projects", href: "/talent-projects" },
         { label: "Who We Help", href: "/who-we-help" },
