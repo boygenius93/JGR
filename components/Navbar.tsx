@@ -10,7 +10,7 @@ import { NAV_LINKS, PRIMARY_CTA_HREF, WHO_WE_HELP_LINKS } from "@/lib/constants"
 import { cn } from "@/lib/utils";
 
 const desktopLink =
-  "text-sm font-medium text-stone-600 transition-colors hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent";
+  "inline-flex min-h-11 min-w-11 items-center px-2 -mx-2 text-sm font-medium text-stone-600 transition-colors hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent";
 const activeLink = "text-accent";
 const menuLink =
   "flex min-h-11 items-center rounded-md px-3 text-base font-medium text-ink hover:bg-stone-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";

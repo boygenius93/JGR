@@ -37,7 +37,7 @@ export default function CandidatesPage() {
             before sharing it with a client. See our <Link href="/privacy" className="font-semibold text-accent underline underline-offset-4">privacy policy</Link>.
           </p>
           <TalentNetworkForm />
-          {hasRoles && <p className="mt-6 text-sm"><Link href="/jobs" className="font-semibold text-accent underline underline-offset-4">Browse open roles</Link></p>}
+          {hasRoles && <p className="mt-6 text-sm"><Link href="/jobs" className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4">Browse open roles</Link></p>}
         </div>
       </Container>
     </section>

@@ -68,7 +68,7 @@ export function HowItWorks() {
           <ul className="mt-3 space-y-2 text-sm">
             {RESOURCES.map((resource) => (
               <li key={resource.href}>
-                <Link href={resource.href} className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                <Link href={resource.href} className="inline-flex min-h-11 min-w-11 items-center font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                   {resource.label}
                 </Link>
               </li>

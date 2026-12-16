@@ -3,7 +3,7 @@
 import { useRef, useState, type FormEvent } from "react";
 import { MAX_RESUME_BYTES } from "@/lib/talent-network-fields";
 
-const field = "mt-1 block w-full rounded-md border border-stone-300 bg-ivory px-3 py-2.5 text-base text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
+const field = "mt-1 block min-h-11 w-full rounded-md border border-stone-300 bg-ivory px-3 py-2.5 text-base text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
 
 export function TalentNetworkForm() {
   const formRef = useRef<HTMLFormElement>(null);
@@ -42,7 +42,7 @@ export function TalentNetworkForm() {
         <label className="block font-semibold text-ink">What kinds of roles interest you? <span className="font-normal text-stone-600">(optional)</span><textarea name="interests" maxLength={300} rows={2} className={field} /></label>
         <label className="block font-semibold text-ink">Résumé <span className="font-normal text-stone-600">(PDF, up to 2 MB)</span><input name="resume" type="file" accept="application/pdf,.pdf" required className={field} /></label>
         <label className="hidden" aria-hidden="true">Company website<input name="company_website" tabIndex={-1} autoComplete="off" /></label>
-        <label className="flex items-start gap-3 text-sm leading-relaxed text-stone-700"><input name="consent" value="yes" type="checkbox" required className="mt-1 size-4 accent-accent" /><span>Yes, JGR Talent can keep my résumé and contact me about relevant future roles.</span></label>
+        <label className="flex min-h-11 items-start gap-3 text-sm leading-relaxed text-stone-700"><input name="consent" value="yes" type="checkbox" required className="mt-1 size-4 shrink-0 accent-accent" /><span>Yes, JGR Talent can keep my résumé and contact me about relevant future roles.</span></label>
         <button type="submit" disabled={busy} className="min-h-11 rounded-md bg-accent px-5 py-3 font-semibold text-white hover:bg-accent-dim focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent disabled:opacity-60">{busy ? "Sending…" : "Join the Talent Network"}</button>
       </>}
       <p aria-live="polite" role="status" className="text-sm leading-relaxed text-ink">{message}</p>

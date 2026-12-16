@@ -63,7 +63,7 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
               <a className="inline-flex min-h-11 items-center rounded-md bg-accent px-5 text-sm font-semibold text-ivory hover:bg-accent-dim" href="/resources/jgr-assets/First-Sales-Hire-Worksheet.pdf" download>
                 Download the fillable worksheet (PDF)
               </a>
-              <Link href="#worksheet" className="text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              <Link href="#worksheet" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                 Read the five questions
               </Link>
             </div>
@@ -101,7 +101,7 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
             <p className="mt-4 max-w-2xl leading-relaxed text-stone-700">Bring one deal you closed and the part you want to hand off. We can talk through what to test in interviews and where JGR Talent could run the search.</p>
             <div className="mt-6 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <Button href={bookHref} trackId="first_sales_hire_book_hiring_call">Book a Hiring Call</Button>
-              <Link href="/resources/recruiting-partnership#offers" className="text-sm font-semibold text-accent underline underline-offset-4">
+              <Link href="/resources/recruiting-partnership#offers" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4">
                 See how JGR Talent works
               </Link>
             </div>
