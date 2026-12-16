@@ -5,7 +5,7 @@ import { Container } from "@/components/Container";
 const OFFERS = [
   {
     title: "Sourcing Sprint",
-    meta: "Fixed fee, one role, 2–4 weeks",
+    meta: "Fixed fee, one role, 2 to 4 weeks",
     who: "Teams that need candidates for one role and can run interviews and offers themselves.",
     what: "We calibrate the candidate profile, map the market, reach out to candidates and present a shortlist, with a note on why each person is worth interviewing. Your team takes it from interviews through offer.",
     bookHref: "/book?help=sourcing",

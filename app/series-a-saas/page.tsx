@@ -1,10 +1,14 @@
+import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Tagline } from "@/components/Tagline";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 import { OfferCards } from "@/components/OfferCards";
+import { TestimonialCard } from "@/components/TestimonialCard";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
+import { TESTIMONIALS } from "@/lib/testimonials-data";
 
 export const metadata = buildPageMetadata({
   title: "Series A SaaS Recruiting, Stuck Searches",
@@ -49,16 +53,17 @@ const FAQS: FAQItem[] = [
   {
     question: "How does pricing work?",
     answer:
-      "You pay for the recruiting work itself, scoped up front. We set the scope and fee together before we start, and we'll walk you through it on the call.",
+      "You pay for the recruiting work itself, scoped up front. The Sourcing Sprint and talent projects like the Recruiting Audit are a fixed fee. Fractional Partnerships are a monthly fee and start with a 90-day commitment. We agree on the scope and fee with you before work starts, and we'll walk you through it on the call.",
   },
   {
-    question: "Is there a placement fee?",
-    answer: "No. There's no placement fee.",
+    question: "Do you charge per hire?",
+    answer:
+      "No. The fee covers the recruiting work we agree on, and it stays the same whether or not you make a hire.",
   },
   {
     question: "How long does it take?",
     answer:
-      "A Sourcing Sprint runs 2–4 weeks and ends with a shortlist. Foundational and Growth partnerships start with a 90-day commitment. Audit timelines are agreed when we scope the work.",
+      "A Sourcing Sprint runs 2 to 4 weeks and ends with a shortlist. Foundational and Growth partnerships start with a 90-day commitment. Audit timelines are agreed when we scope the work.",
   },
   {
     question: "What does our team still own?",
@@ -73,7 +78,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Can we bring you in for just one search or a short sprint?",
     answer:
-      "Yes. The Sourcing Sprint covers one role over 2–4 weeks and ends with a shortlist. Your team takes it from interviews through offer.",
+      "Yes. The Sourcing Sprint covers one role over 2 to 4 weeks and ends with a shortlist. Your team takes it from interviews through offer.",
   },
 ];
 
@@ -87,7 +92,12 @@ export default function SeriesASaasPage() {
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15–60 people with no recruiter yet. Any function: sales, customer success, engineering, product, operations or finance.
+            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 60 people with no recruiter yet. Any function: sales, customer success, engineering, product, operations or finance.
+          </p>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+            Seed or Series B? We run this same work for teams at other stages too.{" "}
+            <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">Book a call</Link>
+            {" "}and tell us about the role.
           </p>
           <div className="mt-8">
             <Button href={PRIMARY_CTA_HREF} size="lg" trackId="series_a_hero_book_hiring_call">
@@ -139,6 +149,48 @@ export default function SeriesASaasPage() {
           <p className="mt-3 max-w-3xl leading-relaxed text-stone-700">
             Your team keeps the hiring decision, and the scorecards, process and market intel stay with you afterward.
           </p>
+        </Container>
+      </section>
+
+      <section className="py-14 sm:py-20" aria-labelledby="who-youll-work-with">
+        <Container>
+          <h2 id="who-youll-work-with" className="text-3xl leading-tight sm:text-4xl">Who you&rsquo;ll work with</h2>
+          <div className="mt-8 grid max-w-3xl gap-6 sm:grid-cols-2">
+            <article className="flex gap-4">
+              <Image src="/images/derek.jpg" alt="" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover" />
+              <div>
+                <h3 className="text-lg text-ink">Derek Johnson</h3>
+                <p className="mt-1 text-sm leading-relaxed text-stone-600">
+                  Derek has spent more than six years recruiting inside growing healthcare and technology companies, hiring across go-to-market, G&amp;A, engineering, product and clinical teams.
+                </p>
+              </div>
+            </article>
+            <article className="flex gap-4">
+              <Image src="/images/simone-king.jpg" alt="" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover object-[50%_20%]" />
+              <div>
+                <h3 className="text-lg text-ink">Simone King</h3>
+                <p className="mt-1 text-sm leading-relaxed text-stone-600">
+                  Simone King is a recruiter, talent operations leader and U.S. Air Force veteran with more than six years of recruiting experience.
+                </p>
+              </div>
+            </article>
+          </div>
+          <p className="mt-6">
+            <Link href="/about" className="text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Read more about Derek and Simone
+            </Link>
+          </p>
+        </Container>
+      </section>
+
+      <section className="border-t border-stone-200 bg-ivory py-14 sm:py-20" aria-labelledby="series-a-proof">
+        <Container>
+          <h2 id="series-a-proof" className="text-3xl leading-tight sm:text-4xl">What people who&rsquo;ve worked with Derek say</h2>
+          <div className="mt-8 grid gap-6 lg:grid-cols-3">
+            {TESTIMONIALS.slice(0, 3).map((testimonial) => (
+              <TestimonialCard key={testimonial.name} testimonial={testimonial} />
+            ))}
+          </div>
         </Container>
       </section>
 

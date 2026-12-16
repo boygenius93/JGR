@@ -34,7 +34,7 @@ function Chevron({ open }: { open: boolean }) {
   );
 }
 
-export function Navbar() {
+export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: boolean }) {
   const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -218,13 +218,13 @@ export function Navbar() {
         </div>
 
         <div className="flex shrink-0 items-center gap-2 lg:hidden">
-          <Button href={PRIMARY_CTA_HREF} size="md" className="whitespace-nowrap px-3 py-2 text-[13px] leading-none" trackId="mobile_nav_book_hiring_call">
+          <Button href={PRIMARY_CTA_HREF} size="md" className="min-h-11 whitespace-nowrap px-3 text-[13px]" trackId="mobile_nav_book_hiring_call">
             Book a Hiring Call
           </Button>
           <button
             ref={menuButtonRef}
             type="button"
-            className="flex h-11 w-11 items-center justify-center rounded-md text-ink"
+            className="flex h-11 min-h-11 w-11 min-w-11 items-center justify-center rounded-md text-ink"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -289,6 +289,16 @@ export function Navbar() {
                 </Link>
               )
             )}
+            {showTalentNetwork ? (
+              <Link
+                href="/candidates"
+                onClick={() => setOpen(false)}
+                data-track="mobile_menu_talent_network"
+                className={menuLink}
+              >
+                Looking for a role? Join the JGR Talent Network
+              </Link>
+            ) : null}
             <Button
               href={PRIMARY_CTA_HREF}
               size="lg"

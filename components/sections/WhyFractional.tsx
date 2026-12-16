@@ -44,13 +44,32 @@ export function WhyFractional() {
           description="We work with your founders and hiring managers and agree on which searches we’ll own. Here’s how that compares to a pay-per-placement agency or a full-time hire."
         />
 
-        <p className="mt-10 text-sm font-medium text-accent sm:hidden">
-          Swipe to see how JGR Talent compares &rarr;
-        </p>
+        <div className="mt-10 space-y-4 lg:hidden">
+          {[
+            { name: "JGR Talent", values: ROWS.map((row) => ({ label: row.label, value: row.jgr })), featured: true },
+            { name: "Contingency Agency", values: ROWS.map((row) => ({ label: row.label, value: row.agency })), featured: false },
+            { name: "Full-Time Recruiter", values: ROWS.map((row) => ({ label: row.label, value: row.fullTime })), featured: false },
+          ].map((option) => (
+            <article
+              key={option.name}
+              className={option.featured ? "rounded-lg border-2 border-accent bg-accent-soft p-5" : "rounded-lg border border-stone-200 bg-ivory p-5"}
+            >
+              <h3 className={option.featured ? "text-lg text-accent-dim" : "text-lg text-ink"}>{option.name}</h3>
+              <dl className="mt-4 space-y-3">
+                {option.values.map((item) => (
+                  <div key={item.label}>
+                    <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-stone-600">{item.label}</dt>
+                    <dd className="mt-1 text-sm leading-relaxed text-ink">{item.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </article>
+          ))}
+        </div>
 
-        <div className="relative mt-4 sm:mt-12">
+        <div className="relative mt-12 hidden lg:block">
           <div className="overflow-x-auto rounded-lg border border-stone-200 bg-ivory">
-            <table className="w-full min-w-[640px] border-collapse text-sm">
+            <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="border-b border-stone-200">
                   <th scope="col" className="p-5 text-left">
@@ -81,7 +100,6 @@ export function WhyFractional() {
               </tbody>
             </table>
           </div>
-          <div className="pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-white to-transparent sm:hidden" aria-hidden="true" />
         </div>
       </Container>
     </section>

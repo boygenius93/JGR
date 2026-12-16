@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Container } from "@/components/Container";
-import { SectionHeader } from "@/components/SectionHeader";
 import { ProcessStep } from "@/components/ProcessStep";
+import { BeliefGrid } from "@/components/BeliefGrid";
+import { UN_AGENCY_BELIEFS } from "@/lib/positioning-data";
 
 const STEPS = [
   {
@@ -42,13 +43,26 @@ export function HowItWorks() {
   return (
     <section id="how-it-works" className="bg-ivory-alt py-16 sm:py-24">
       <Container>
-        <SectionHeader title="Simple by design." />
+        <p className="eyebrow">How we work</p>
+        <h2 className="mt-4 max-w-2xl text-3xl leading-[1.1] text-ink sm:text-4xl lg:text-[2.75rem]">
+          Recruiting that works like part of your team.
+        </h2>
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
+          We can take a critical search off a founder&rsquo;s calendar and run it with your hiring managers. We agree up front on what we&rsquo;ll own, what your team will decide, and how we&rsquo;ll work together.
+        </p>
+        <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+          At check-ins, you see who we recommend, why they meet the bar we set together, and what needs your decision. If the search isn&rsquo;t moving, we&rsquo;ll show you what we&rsquo;re learning and agree on what to change.
+        </p>
 
-        <div className="mt-12 max-w-xl">
+        <h3 className="mt-14 text-2xl leading-tight text-ink sm:text-3xl">Simple by design.</h3>
+        <div className="mt-8 max-w-xl">
           {STEPS.map((step, i) => (
             <ProcessStep key={step.index} {...step} isLast={i === STEPS.length - 1} />
           ))}
         </div>
+
+        <BeliefGrid beliefs={UN_AGENCY_BELIEFS} className="mt-6" />
+
         <aside aria-labelledby="hiring-resources" className="mt-10 max-w-xl rounded-lg border border-stone-200 bg-ivory p-6">
           <h3 id="hiring-resources" className="text-lg font-semibold text-ink">Resources for your hiring team</h3>
           <ul className="mt-3 space-y-2 text-sm">

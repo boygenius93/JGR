@@ -56,7 +56,7 @@ export function Footer() {
           <div className="max-w-sm">
             <Logo />
             <p className="mt-4 text-sm leading-relaxed text-stone-600">
-              Fractional recruiting and talent projects for growing SaaS companies. JGR Talent (Just Genius Recruiting) also supports healthcare teams.
+              JGR Talent (Just Genius Recruiting) runs recruiting alongside growing teams in B2B SaaS, healthcare and healthtech.
             </p>
           </div>
 
@@ -84,7 +84,7 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-10 flex flex-col gap-3 border-t border-stone-200 pt-6 text-xs text-stone-500 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-3 border-t border-stone-200 pt-6 text-xs text-stone-600 sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {year} JGR Talent (Just Genius Recruiting). All rights reserved.</p>
           <Link href="/privacy" className="underline-offset-4 hover:text-ink hover:underline focus-visible:underline">
             Privacy Policy

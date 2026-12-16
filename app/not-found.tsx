@@ -1,6 +1,11 @@
+import type { Metadata } from "next";
 import { Container } from "@/components/Container";
 import { Button } from "@/components/Button";
 import { AscentMark } from "@/components/Logo";
+
+export const metadata: Metadata = {
+  title: { absolute: "Page not found | JGR Talent" },
+};
 
 export default function NotFound() {
   return (

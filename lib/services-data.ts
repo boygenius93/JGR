@@ -92,7 +92,7 @@ export const TALENT_PROJECTS: TalentProject[] = [
       "Passive candidate outreach",
       "Candidate presentation",
     ],
-    kicker: "Fixed fee, one role, 2–4 weeks",
+    kicker: "Fixed fee, one role, 2 to 4 weeks",
     ctaLabel: PRIMARY_CTA_LABEL,
     ctaHref: "/book?help=sourcing",
     featured: true,

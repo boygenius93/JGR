@@ -13,7 +13,7 @@ export function ContactSection() {
             <SectionHeader
               eyebrow="Get Started"
               heading="h1"
-              title="Bring one hiring priority."
+              title="Prefer to write first? Tell us about the hire."
               description="Bring one priority role or a hiring bottleneck. We'll talk through what your team can keep, what JGR Talent could take on, and whether outside help makes sense."
             />
             <Button href={PRIMARY_CTA_HREF} size="lg" className="mt-8" trackId="contact_book_call">
@@ -21,9 +21,7 @@ export function ContactSection() {
             </Button>
           </div>
           <div>
-            <div className="mb-6">
-              <h2 className="text-base font-semibold text-ink">Prefer to write first?</h2>
-            </div>
+            <h2 className="mb-6 text-base font-semibold text-ink">Send a note</h2>
             <ContactForm />
           </div>
         </div>

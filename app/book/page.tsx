@@ -4,6 +4,7 @@ import { Container } from "@/components/Container";
 import { BOOKING_URL, SITE_URL } from "@/lib/constants";
 import { campaignTags } from "@/lib/campaign-tags";
 import { buildPageMetadata } from "@/lib/metadata";
+import { getTalentIntakeConfig } from "@/lib/talent-network";
 
 export const metadata = buildPageMetadata({
   title: "Book a Hiring Call",
@@ -53,7 +54,9 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
   const contact = tags.size ? `/contact?${tags}` : "/contact";
   calendar.searchParams.set("embed_domain", new URL(SITE_URL).hostname);
   calendar.searchParams.set("embed_type", "Inline");
+  calendar.searchParams.set("hide_landing_page_details", "1");
   calendar.searchParams.set("primary_color", "4536d9");
+  const talentNetwork = Boolean(getTalentIntakeConfig());
 
   return (
     <section className="py-10 sm:py-16 lg:py-20" aria-labelledby="booking-title">
@@ -65,6 +68,9 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
           </h1>
           <p className="mt-5 max-w-md text-base leading-relaxed text-stone-600 sm:text-lg">
             {copy.detail}
+          </p>
+          <p className="mt-4 max-w-md text-base leading-relaxed text-stone-600">
+            On the call, you&rsquo;ll talk with Derek or Simone about one role or bottleneck. We&rsquo;ll ask what the hire needs to own and where the search is stuck, and tell you honestly whether outside help makes sense. If it&rsquo;s a fit, we&rsquo;ll send a written scope and fee after the call.
           </p>
         </header>
 
@@ -81,6 +87,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
           <iframe
             src={calendar.href}
             title="Choose a time with Derek Johnson on Calendly"
+            loading="lazy"
             className="block h-[775px] w-full rounded-b-2xl border-0"
           />
         </section>
@@ -97,6 +104,14 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
             Prefer to start in writing?{" "}
             <Link href={contact} className="font-semibold text-accent underline underline-offset-4" data-track="booking_send_note">Send us a note</Link>.
           </p>
+          {talentNetwork ? (
+            <p className="mt-3 text-sm leading-relaxed text-stone-600">
+              Looking for a role?{" "}
+              <Link href="/candidates" className="font-semibold text-accent underline underline-offset-4" data-track="booking_talent_network">
+                Join the JGR Talent Network
+              </Link>
+            </p>
+          ) : null}
         </div>
       </Container>
     </section>
