@@ -67,10 +67,9 @@ See `.env.example` for the full list with inline comments.
   `tailwind.config.ts` and `app/globals.css`. Reusable UI primitives are in
   `components/` (Button, Container, SectionHeader, cards, FAQ accordion);
   page sections are in `components/sections/`.
-- **SEO**: metadata lives in `app/layout.tsx`; `app/sitemap.ts` and
-  `app/robots.ts` use the Next.js file-convention APIs; the Open Graph image
-  is generated on the fly by `app/opengraph-image.tsx` (`next/og`), so there's
-  no static image asset to keep in sync with copy changes.
+- **SEO**: metadata lives in `app/layout.tsx` and `lib/metadata.ts`; `app/sitemap.ts` and
+  `app/robots.ts` use the Next.js file-convention APIs. Share images are the static
+  PNGs in `public/og/` (`default.png`, `series-a-saas.png`, `healthcare.png`).
 - **Only verified claims are published.** The brief listed "6+ years
   recruiting experience," "150+ hires," and "95%+ offer acceptance" as
   *potential* metrics. Only the 6+ years figure is corroborated (it's

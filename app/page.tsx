@@ -7,10 +7,8 @@ import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CTASection } from "@/components/CTASection";
 import { Reveal } from "@/components/Reveal";
-
-const TITLE = "Stuck on a critical hire? We'll get the search moving.";
-const DESCRIPTION =
-  "Stuck on a critical hire? We'll get the search moving. We work with your hiring managers, or next to your recruiter if you have one.";
+import { DESCRIPTION } from "@/lib/constants";
+import { buildPageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata(
   _props: unknown,
@@ -19,16 +17,14 @@ export async function generateMetadata(
   const verification = (await parent).verification;
 
   return {
-    title: { absolute: `${TITLE} | JGR Talent` },
-    description: DESCRIPTION,
-    openGraph: {
-      title: `${TITLE} | JGR Talent`,
+    ...buildPageMetadata({
+      title: "Fractional Recruiting for Growing Teams",
       description: DESCRIPTION,
-    },
-    twitter: {
-      title: `${TITLE} | JGR Talent`,
-      description: DESCRIPTION,
-    },
+      path: "/",
+    }),
+    // The homepage uses generateMetadata. Next does not apply the layout
+    // title template to that return value, so set the document title absolutely.
+    title: { absolute: "Fractional Recruiting for Growing Teams | JGR Talent" },
     verification: {
       ...verification,
       other: {

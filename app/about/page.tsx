@@ -5,7 +5,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "About the Co-Founders",
   description:
-    "Meet Derek Johnson and Simone King, co-founders of JGR Talent (Just Genius Recruiting). They work alongside growing teams on the searches that matter most.",
+    "Meet Derek Johnson and Simone King, co-founders of JGR Talent. They work alongside growing teams on the searches that matter most.",
   path: "/about",
 });
 

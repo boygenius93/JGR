@@ -4,11 +4,16 @@ import { notFound } from "next/navigation";
 import { Container } from "@/components/Container";
 import { getOpenRoles, isJobsBoardEnabled } from "@/lib/jobs-board";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
+import { buildPageMetadata } from "@/lib/metadata";
 import { TalentNetworkForm } from "./TalentNetworkForm";
 
 export const metadata: Metadata = {
-  title: "JGR Talent Network",
-  description: "Tell JGR Talent what you want to do next and hear about relevant future opportunities.",
+  ...buildPageMetadata({
+    title: "For Candidates",
+    description:
+      "Share your background with JGR Talent and hear about roles at growing teams that fit what you're looking for.",
+    path: "/candidates",
+  }),
   robots: { index: false, follow: true },
 };
 
