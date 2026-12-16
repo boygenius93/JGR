@@ -7,6 +7,7 @@ import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 import { OfferCards } from "@/components/OfferCards";
 import { TestimonialCard } from "@/components/TestimonialCard";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 import { TESTIMONIALS } from "@/lib/testimonials-data";
 
@@ -85,6 +86,13 @@ const FAQS: FAQItem[] = [
 export default function SeriesASaasPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Who We Help", path: "/who-we-help" },
+          { name: "SaaS Teams", path: "/series-a-saas" },
+        ]}
+      />
       <section className="border-b border-stone-200 bg-ivory pb-12 pt-12 sm:pb-16 sm:pt-16">
         <Container>
           <Tagline />

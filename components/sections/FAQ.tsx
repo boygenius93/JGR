@@ -75,9 +75,23 @@ const FAQS: FAQItem[] = [
   },
 ];
 
+const FAQ_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
+};
+
 export function FAQ() {
   return (
     <section className="py-16 sm:py-24">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }} />
       <Container>
         <SectionHeader eyebrow="FAQ" heading="h1" title="Common questions." />
         <div className="mt-12 max-w-3xl">

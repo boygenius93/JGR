@@ -1,17 +1,25 @@
 import { AboutFounders } from "@/components/sections/AboutFounders";
 import { CTASection } from "@/components/CTASection";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "About the Co-Founders",
+  title: "About JGR Talent and Founders Derek Johnson and Simone King",
   description:
-    "Meet Derek Johnson and Simone King, co-founders of JGR Talent. They work alongside growing teams on the searches that matter most.",
+    "Meet Derek Johnson and Simone King, co-founders of JGR Talent (Just Genius Recruiting), a fractional recruiting firm that works alongside growing teams.",
   path: "/about",
+  exactTitle: true,
 });
 
 export default function AboutPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "About JGR Talent", path: "/about" },
+        ]}
+      />
       <AboutFounders />
       <CTASection />
     </>

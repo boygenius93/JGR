@@ -1,18 +1,19 @@
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
 const howWeWorkMetadata = buildPageMetadata({
-  title: "How We Work",
+  title: "How We Work: Running a Critical Search",
   description:
-    "What JGR Talent takes off your plate and what stays with your team, for one critical hire or a defined set of searches in B2B SaaS.",
+    "What JGR Talent takes off your plate and what stays with your team, for one critical hire or a defined set of searches, with a two-week search example.",
   path: "/resources/recruiting-partnership",
   type: "article",
 });
 
-const howWeWorkShareTitle = "What we take off your plate. What stays with your team. | JGR Talent";
-const howWeWorkShareDescription = "Run one critical search or bring senior recruiting support into your team part-time.";
+const howWeWorkShareTitle = "How We Work: Running a Critical Search | JGR Talent";
+const howWeWorkShareDescription = "What JGR Talent takes off your plate and what stays with your team, for one critical hire or a defined set of searches, with a two-week search example.";
 
 export const metadata = {
   ...howWeWorkMetadata,
@@ -31,6 +32,12 @@ export const metadata = {
 export default function HowWeWorkPage() {
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "How We Work", path: "/resources/recruiting-partnership" },
+        ]}
+      />
       <section className="border-b border-stone-200 bg-ivory py-14 sm:py-20">
         <Container className="grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)] lg:items-start">
           <div>

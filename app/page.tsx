@@ -6,7 +6,6 @@ import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CTASection } from "@/components/CTASection";
 import { Reveal } from "@/components/Reveal";
-import { DESCRIPTION } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata(
@@ -18,7 +17,8 @@ export async function generateMetadata(
   return {
     ...buildPageMetadata({
       title: "Fractional Recruiting for Growing Teams",
-      description: DESCRIPTION,
+      description:
+        "JGR Talent (Just Genius Recruiting) is a fractional recruiting firm that runs recruiting alongside growing teams. Sourcing Sprints, fractional partnerships and recruiting audits.",
       path: "/",
     }),
     // The homepage uses generateMetadata. Next does not apply the layout

@@ -1,12 +1,25 @@
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Contact",
-  description: "Get in touch with JGR Talent. Book a call or send a message about your hiring needs.",
+  title: "Contact JGR Talent | Tell Us About the Hire",
+  description:
+    "Tell JGR Talent about one priority role or a hiring bottleneck. Send a note or book a 30-minute hiring call with Derek or Simone.",
   path: "/contact",
+  exactTitle: true,
 });
 
 export default function ContactPage() {
-  return <ContactSection />;
+  return (
+    <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Contact", path: "/contact" },
+        ]}
+      />
+      <ContactSection />
+    </>
+  );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { Container } from "@/components/Container";
 import { getOpenRoles, isJobsBoardEnabled } from "@/lib/jobs-board";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -20,6 +21,12 @@ export default function JobsPage() {
 
   return (
     <>
+      <BreadcrumbJsonLd
+        items={[
+          { name: "Home", path: "/" },
+          { name: "Open Roles", path: "/jobs" },
+        ]}
+      />
       <section className="border-b border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="jobs-heading">
         <Container>
           <div className="mx-auto max-w-4xl">
