@@ -50,8 +50,7 @@ export default function FractionalRecruiterGuide() {
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 sm:text-xl">
               Bring in a fractional recruiter when an important, approved search has no one
               who can do the work it needs, and taking it on internally would pull someone away
-              from another priority. You don&rsquo;t need to replace your recruiter. You need
-              to decide which work moves off their plate.
+              from another priority. Start by deciding which work moves off your recruiter&rsquo;s plate.
             </p>
             <p className="mt-5 text-sm font-semibold text-stone-600">By JGR Talent (Just Genius Recruiting)</p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
