@@ -54,7 +54,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
   const contact = tags.size ? `/contact?${tags}` : "/contact";
   calendar.searchParams.set("embed_domain", new URL(SITE_URL).hostname);
   calendar.searchParams.set("embed_type", "Inline");
-  calendar.searchParams.set("hide_landing_page_details", "1");
+  calendar.searchParams.set("hide_event_type_details", "1");
   calendar.searchParams.set("primary_color", "4536d9");
   const talentNetwork = Boolean(getTalentIntakeConfig());
 
