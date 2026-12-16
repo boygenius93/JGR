@@ -1,9 +1,8 @@
 # JGR Talent (Just Genius Recruiting)
 
 Marketing and lead-generation site for JGR Talent, a fractional recruiting
-partner for growing healthcare and SaaS companies (Seed–Series A is the
-sweet spot, not an exclusion criterion). Positioning:
-**"We build your team while you build your company."**
+partner for growing healthcare and SaaS companies. Positioning:
+**"Hand off what's stuck. We run it alongside your team."**
 
 ## Stack
 

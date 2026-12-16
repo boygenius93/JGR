@@ -4,11 +4,11 @@ import { ImageResponse } from "next/og";
 
 /**
  * One share image for every page: the Ascent mark, "JGR Talent", and
- * "Hand off what's stuck." on ivory. Page files re-export the route config.
+ * the tagline with its support line on ivory. Page files re-export the route config.
  */
 export const OG_IMAGE_SIZE = { width: 1200, height: 630 };
 export const OG_IMAGE_CONTENT_TYPE = "image/png";
-export const OG_ALT = "JGR Talent. Hand off what's stuck.";
+export const OG_ALT = "JGR Talent. Hand off what's stuck. We run it alongside your team.";
 
 let fontPromise: Promise<{ name: string; data: Buffer; weight: 400 | 700; style: "normal" }[]> | null =
   null;
@@ -67,6 +67,18 @@ export async function renderOgImage() {
           }}
         >
           {"Hand off what's stuck."}
+        </div>
+        <div
+          style={{
+            display: "flex",
+            marginTop: 12,
+            fontSize: 28,
+            fontWeight: 400,
+            letterSpacing: -0.3,
+            color: "#79766D",
+          }}
+        >
+          {"We run it alongside your team."}
         </div>
       </div>
     ),

@@ -1,12 +1,13 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Tagline } from "@/components/Tagline";
 import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 export function CTASection({ bookHref = PRIMARY_CTA_HREF }: { bookHref?: string }) {
   return (
     <section id="contact-cta" className="bg-ink py-20 sm:py-28">
       <Container className="text-center">
-        <p className="eyebrow text-accent-soft">Hand off what&rsquo;s stuck.</p>
+        <Tagline tone="dark" align="center" />
         <h2 className="mx-auto mt-6 max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl lg:text-[2.75rem]">
           Bring us the role that&rsquo;s stuck.
         </h2>

@@ -1,5 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Tagline } from "@/components/Tagline";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 export function Hero() {
@@ -7,7 +8,7 @@ export function Hero() {
     <section className="relative overflow-hidden pb-6 pt-14 sm:pb-10 sm:pt-20">
       <HeroBackdrop />
       <Container className="relative">
-        <p className="eyebrow">Hand off what&rsquo;s stuck.</p>
+        <Tagline />
         <h1 className="mt-6 max-w-4xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
           Stuck on a critical hire? We run the search alongside your team.
         </h1>

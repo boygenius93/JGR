@@ -16,6 +16,8 @@ export const SITE_URL =
   "https://www.jgrtalent.com";
 
 export const TAGLINE = "Hand off what's stuck.";
+export const TAGLINE_SUPPORT = "We run it alongside your team.";
+export const TAGLINE_INLINE = `${TAGLINE} ${TAGLINE_SUPPORT}`;
 export const DESCRIPTION =
   "Stuck on a critical hire? We run the search alongside your team. We work with your hiring managers, or next to your recruiter if you have one.";
 
