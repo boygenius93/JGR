@@ -77,6 +77,10 @@ export interface TalentProject {
   ctaLabel: string;
   ctaHref: string;
   featured?: boolean;
+  secondary?: {
+    label: string;
+    href: string;
+  };
 }
 
 export const TALENT_PROJECTS: TalentProject[] = [
@@ -95,6 +99,10 @@ export const TALENT_PROJECTS: TalentProject[] = [
     kicker: "Fixed fee, one role, 2 to 4 weeks",
     ctaLabel: PRIMARY_CTA_LABEL,
     ctaHref: "/book?help=sourcing",
+    secondary: {
+      label: "See the Sourcing Sprint",
+      href: "/talent-projects/sourcing-sprint",
+    },
     featured: true,
   },
   {
@@ -111,6 +119,10 @@ export const TALENT_PROJECTS: TalentProject[] = [
     kicker: "A fixed-scope talent project",
     ctaLabel: PRIMARY_CTA_LABEL,
     ctaHref: "/book?help=operations",
+    secondary: {
+      label: "See the Recruiting Audit",
+      href: "/talent-projects/recruiting-audit",
+    },
     featured: true,
   },
   {

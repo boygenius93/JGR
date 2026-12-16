@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Button } from "@/components/Button";
 import type { TalentProject } from "@/lib/services-data";
 
@@ -39,6 +40,14 @@ export function TalentProjectCard({ project }: { project: TalentProject }) {
         >
           {project.ctaLabel}
         </Button>
+        {project.secondary ? (
+          <Link
+            href={project.secondary.href}
+            className="mt-3 inline-flex min-h-11 w-full items-center justify-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim"
+          >
+            {project.secondary.label}
+          </Link>
+        ) : null}
       </div>
     </div>
   );
