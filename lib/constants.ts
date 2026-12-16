@@ -19,7 +19,7 @@ export const TAGLINE = "Hand off what's stuck.";
 export const TAGLINE_SUPPORT = "We run it alongside your team.";
 export const TAGLINE_INLINE = `${TAGLINE} ${TAGLINE_SUPPORT}`;
 export const DESCRIPTION =
-  "Stuck on a critical hire? We'll get the search moving. We work with your hiring managers, or next to your recruiter if you have one.";
+  "JGR Talent gives growing teams hands-on recruiting help for the roles that matter most. Hand off what's stuck. We run it alongside your team.";
 
 export const CONTACT_EMAIL = process.env.CONTACT_EMAIL ?? "team@jgrtalent.com";
 export const BOOKING_URL = process.env.NEXT_PUBLIC_BOOKING_URL || "https://calendly.com/derek-jgrtalent/30min";
@@ -30,7 +30,7 @@ export const PRIMARY_CTA_LABEL = "Book a Hiring Call";
 
 export const LINKEDIN_URL =
   process.env.NEXT_PUBLIC_LINKEDIN_URL ||
-  "https://www.linkedin.com/company/just-genius-recruiting-jgr";
+  "https://www.linkedin.com/company/jgr-talent/";
 
 export const NAV_LINKS = [
   { label: "Series A SaaS", href: "/series-a-saas" },

@@ -12,6 +12,7 @@ import {
   CONTACT_EMAIL,
   LINKEDIN_URL,
 } from "@/lib/constants";
+import { DEFAULT_SHARE_IMAGE } from "@/lib/metadata";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -35,7 +36,7 @@ const ORGANIZATION_JSON_LD = {
   alternateName: SITE_SHORT_NAME,
   url: SITE_URL,
   logo: `${SITE_URL}/apple-touch-icon.png`,
-  image: `${SITE_URL}/opengraph-image`,
+  image: `${SITE_URL}${DEFAULT_SHARE_IMAGE.url}`,
   description: DESCRIPTION,
   email: CONTACT_EMAIL,
   areaServed: "US",
@@ -49,7 +50,7 @@ const ORGANIZATION_JSON_LD = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `Stuck on a critical hire? We'll get the search moving. | ${SITE_NAME}`,
+    default: `Fractional Recruiting for Growing Teams | ${SITE_NAME}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: DESCRIPTION,
@@ -81,13 +82,15 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE_URL,
     siteName: SITE_NAME,
-    title: `Stuck on a critical hire? We'll get the search moving. | ${SITE_NAME}`,
+    title: `Fractional Recruiting for Growing Teams | ${SITE_NAME}`,
     description: DESCRIPTION,
+    images: [DEFAULT_SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
-    title: `Stuck on a critical hire? We'll get the search moving. | ${SITE_NAME}`,
+    title: `Fractional Recruiting for Growing Teams | ${SITE_NAME}`,
     description: DESCRIPTION,
+    images: [DEFAULT_SHARE_IMAGE.url],
   },
   verification: {
     other: { "msvalidate.01": "DCBD8DB3828BEE8C4B60970787EC8FAE" },

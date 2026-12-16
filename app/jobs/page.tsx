@@ -3,10 +3,14 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Container } from "@/components/Container";
 import { getOpenRoles, isJobsBoardEnabled } from "@/lib/jobs-board";
+import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = {
-  title: "Open Roles",
-  description: "Browse open roles at companies JGR Talent recruits for.",
+  ...buildPageMetadata({
+    title: "Open Roles",
+    description: "Browse open roles at companies JGR Talent recruits for.",
+    path: "/jobs",
+  }),
   robots: { index: false, follow: true },
 };
 

@@ -7,23 +7,14 @@ import { BRIEF_PATH } from "@/lib/hiring-brief";
 
 const PAGE_PATH = "/resources/when-to-hire-a-fractional-recruiter";
 const TITLE = "When to bring in a fractional recruiter even if you already have one";
-const DESCRIPTION =
-  "Decide when to add fractional recruiting support, what to hand off, and when to keep the work in-house. Includes a healthtech example and a five-question checklist.";
 
-const baseMetadata = buildPageMetadata({
-  title: "When to Hire a Fractional Recruiter",
-  description: DESCRIPTION,
+export const metadata = buildPageMetadata({
+  title: "When to Add a Fractional Recruiter",
+  description:
+    "Decide when to add fractional recruiting support, what to hand off, and what to keep in-house. Includes a healthtech example and a five-question checklist.",
   path: PAGE_PATH,
+  type: "article",
 });
-
-export const metadata = {
-  ...baseMetadata,
-  openGraph: {
-    ...baseMetadata.openGraph,
-    type: "article" as const,
-    title: TITLE,
-  },
-};
 
 const OPTIONS = [
   {
