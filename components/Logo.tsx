@@ -32,7 +32,7 @@ export function Logo({ className, dark = false }: { className?: string; dark?: b
   return (
     <Link
       href="/"
-      className={cn("inline-flex shrink-0 items-center", className)}
+      className={cn("inline-flex min-h-11 shrink-0 items-center py-2 -my-2", className)}
       aria-label={`${SITE_NAME} home`}
     >
       <Image

@@ -49,7 +49,7 @@ export default function HowWeWorkPage() {
               When a priority hire needs more attention than your team can give it, we can run that search or take on several alongside your existing team.
             </p>
             <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-              <Link href="#saas-first-two-weeks" className="text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              <Link href="#saas-first-two-weeks" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                 See a two-week example
               </Link>
               <a className="inline-flex min-h-11 items-center rounded-md bg-accent px-5 text-sm font-semibold text-ivory hover:bg-accent-dim" href="/resources/jgr-assets/How-We-Work.pdf" download>
@@ -71,7 +71,7 @@ export default function HowWeWorkPage() {
         <Container>
           <h2 id="difference" className="max-w-2xl text-3xl leading-tight text-ink sm:text-4xl">We take on the work behind the hire.</h2>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
-            Rather than starting with résumés, we start with what the hire needs to do. Then we agree with your team on what we&rsquo;ll own, what you&rsquo;ll decide, and how you&rsquo;ll know the search is progressing.
+            We start with what the hire needs to do. Then we agree with your team on what we&rsquo;ll own, what you&rsquo;ll decide, and how you&rsquo;ll know the search is progressing.
           </p>
           <div className="mt-8 grid gap-6 md:grid-cols-3">
             <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">

@@ -61,10 +61,10 @@ export default function FractionalRecruiterGuide() {
             </p>
             <p className="mt-5 text-sm font-semibold text-stone-600">By JGR Talent (Just Genius Recruiting)</p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
-              <a href="/resources/jgr-assets/Hiring-Handoff-Worksheet.pdf" download data-track="handoff_worksheet_download" className="inline-flex items-center justify-center rounded-md bg-ink px-5 py-2.5 text-sm font-semibold text-ivory transition-colors hover:bg-ink-soft focus-visible:outline-2">
+              <a href="/resources/jgr-assets/Hiring-Handoff-Worksheet.pdf" download data-track="handoff_worksheet_download" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md bg-ink px-5 py-2.5 text-sm font-semibold text-ivory transition-colors hover:bg-ink-soft focus-visible:outline-2">
                 Download the fillable worksheet
               </a>
-              <a href="/resources/jgr-assets/Fractional-Recruiting-Decision-Guide.pdf" download data-track="fractional_decision_guide_download" className="inline-flex items-center justify-center rounded-md border border-stone-300 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-white focus-visible:outline-2">
+              <a href="/resources/jgr-assets/Fractional-Recruiting-Decision-Guide.pdf" download data-track="fractional_decision_guide_download" className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-md border border-stone-300 px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-white focus-visible:outline-2">
                 Download the guide (PDF)
               </a>
             </div>
@@ -148,7 +148,7 @@ export default function FractionalRecruiterGuide() {
           </section>
 
           <section aria-labelledby="guide-next" className="rounded-lg bg-ink p-6 text-ivory sm:p-8">
-            <h2 id="guide-next" className="text-2xl leading-tight sm:text-3xl">Not sure what to hand off?</h2>
+            <h2 id="guide-next" className="text-2xl leading-tight text-ivory sm:text-3xl">Not sure what to hand off?</h2>
             <p className="mt-4 text-stone-300">
               Bring one live role and tell us what your team already covers. We can talk
               through which part we&rsquo;d take on and whether the work needs outside help at all.
@@ -157,7 +157,7 @@ export default function FractionalRecruiterGuide() {
               <Button href={PRIMARY_CTA_HREF} variant="inverse" trackId="fractional_guide_hiring_call">
                 {PRIMARY_CTA_LABEL}
               </Button>
-              <Link href="/resources/recruiting-partnership" className="text-sm font-semibold text-ivory underline underline-offset-4 hover:text-white">
+              <Link href="/resources/recruiting-partnership" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-ivory underline underline-offset-4 hover:text-white">
                 See what JGR Talent takes on
               </Link>
             </div>

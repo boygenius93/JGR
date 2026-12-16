@@ -169,7 +169,7 @@ function Field({
 
 function inputClass(hasError: boolean) {
   return [
-    "w-full rounded-md border bg-white px-3.5 py-2.5 text-sm text-ink shadow-sm transition-colors",
+    "min-h-11 w-full rounded-md border bg-white px-3.5 py-2.5 text-sm text-ink shadow-sm transition-colors",
     "focus-visible:outline-2",
     hasError ? "border-red-400" : "border-stone-300",
   ].join(" ");

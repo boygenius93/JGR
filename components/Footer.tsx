@@ -7,7 +7,7 @@ import { getTalentIntakeConfig } from "@/lib/talent-network";
 import { LINKEDIN_URL } from "@/lib/constants";
 
 const footerLink =
-  "inline-block py-1 text-sm leading-relaxed text-stone-600 underline-offset-4 hover:text-ink hover:underline focus-visible:underline";
+  "inline-flex min-h-11 min-w-11 items-center text-sm leading-relaxed text-stone-600 underline-offset-4 hover:text-ink hover:underline focus-visible:underline";
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -86,7 +86,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col gap-3 border-t border-stone-200 pt-6 text-xs text-stone-600 sm:flex-row sm:items-center sm:justify-between">
           <p>&copy; {year} JGR Talent (Just Genius Recruiting). All rights reserved.</p>
-          <Link href="/privacy" className="underline-offset-4 hover:text-ink hover:underline focus-visible:underline">
+          <Link href="/privacy" className="inline-flex min-h-11 min-w-11 items-center underline-offset-4 hover:text-ink hover:underline focus-visible:underline">
             Privacy Policy
           </Link>
         </div>

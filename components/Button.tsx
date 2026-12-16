@@ -20,8 +20,8 @@ const variants: Record<ButtonVariant, string> = {
 };
 
 const sizes: Record<ButtonSize, string> = {
-  md: "px-5 py-2.5 text-sm",
-  lg: "px-7 py-3.5 text-base",
+  md: "min-h-11 min-w-11 px-5 py-2.5 text-sm",
+  lg: "min-h-11 min-w-11 px-7 py-3.5 text-base",
 };
 
 interface CommonProps {
