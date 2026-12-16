@@ -33,6 +33,11 @@ function bookingCopy(help: SearchParams[string]) {
         heading: "Tell us what’s slowing down hiring.",
         detail: "Bring one thing you’d like to fix, whether it’s your ATS, interviews or role scorecards. In 30 minutes, we’ll talk through what JGR Talent could take on as a project.",
       };
+    case "healthcare":
+      return {
+        heading: "Tell us about the hire holding up your next step.",
+        detail: "In 30 minutes, we’ll talk through the role, what it’s holding up, and how we’d run the search with your team.",
+      };
     default:
       return {
         heading: "Bring one hiring priority.",

@@ -39,7 +39,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we also partner with growing teams at other stages, including healthcare and healthtech teams.",
+      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout.",
   },
   {
     question: "What happens on the call?",
@@ -167,7 +167,11 @@ export default function RecruitingAuditPage() {
         </Container>
       </section>
 
-      <CTASection />
+      <CTASection
+        bookHref="/book?help=operations"
+        heading="Tell us what you’d like the audit to look at."
+        body="Bring one thing you’d like to fix: your ATS, interview stages, scorecards or a slow funnel. In 30 minutes, we’ll talk through what a project would cover and what your team keeps."
+      />
     </>
   );
 }

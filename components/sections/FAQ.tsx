@@ -51,7 +51,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we also partner with growing teams at other stages, including healthcare and healthtech teams.",
+      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout.",
   },
   {
     question: "What company stages do you work with?",
@@ -72,6 +72,11 @@ const FAQS: FAQItem[] = [
     question: "What happens on the call?",
     answer:
       "On the call, you'll talk with Derek or Simone about one role or bottleneck. We'll ask what the hire needs to own and where the search is stuck, and tell you honestly whether outside help makes sense. If it's a fit, we'll send a written scope and fee after the call.",
+  },
+  {
+    question: "I'm looking for a job. How do I get on your radar?",
+    answer:
+      "Join the JGR Talent Network. Tell us what you want to do next. If a client role looks like a fit, we may reach out.",
   },
 ];
 

@@ -20,7 +20,11 @@ export default function TalentProjectsPage() {
         ]}
       />
       <TalentProjects />
-      <CTASection />
+      <CTASection
+        bookHref="/book?help=operations"
+        heading="Tell us what’s slowing down hiring."
+        body="Bring one thing you’d like to fix: your ATS, interview stages, scorecards or a slow funnel. In 30 minutes, we’ll talk through what a project would cover and what your team keeps."
+      />
     </>
   );
 }

@@ -22,7 +22,10 @@ export default function FAQPage() {
       />
       <FAQ />
       <Reveal>
-        <CTASection />
+        <CTASection
+          heading="Have a question about your hire?"
+          body="Bring it to a 30-minute call. We’ll talk through one role or bottleneck and tell you honestly whether outside help makes sense."
+        />
       </Reveal>
     </>
   );

@@ -16,6 +16,7 @@ export function Footer() {
       title: "Services",
       links: [
         { label: "SaaS Teams", href: "/series-a-saas" },
+        { label: "Healthcare & Healthtech", href: "/fractional-recruiting/healthcare" },
         { label: "Fractional Recruiting", href: "/fractional-recruiting" },
         { label: "Talent Projects", href: "/talent-projects" },
         { label: "Who We Help", href: "/who-we-help" },
@@ -36,7 +37,6 @@ export function Footer() {
       links: [
         { label: "About JGR Talent", href: "/about" },
         { label: "Contact", href: "/contact" },
-        { label: "Healthcare & Healthtech", href: "/fractional-recruiting/healthcare" },
         ...(LINKEDIN_URL ? [{ label: "LinkedIn", href: LINKEDIN_URL, newTab: true }] : []),
       ],
     },
