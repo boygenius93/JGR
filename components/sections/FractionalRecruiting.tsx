@@ -39,7 +39,7 @@ export function FractionalRecruiting() {
         <ul className="mt-8 max-w-2xl space-y-2 text-sm">
           <li>
             <Link href="/series-a-saas" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              Built for Series A SaaS teams? Start here
+              See how we help SaaS teams
             </Link>
           </li>
           <li>

@@ -1,8 +1,26 @@
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
-import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { CTASection } from "@/components/CTASection";
+import { OfferCards } from "@/components/OfferCards";
+import { TestimonialCard } from "@/components/TestimonialCard";
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL, SITE_URL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
+import { TESTIMONIALS } from "@/lib/testimonials-data";
+
+const HEALTHCARE_TESTIMONIALS = TESTIMONIALS.filter(
+  (item) => item.company === "Cartwheel" || item.company === "Hazel Health",
+);
+
+const BREADCRUMB_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
+    { "@type": "ListItem", position: 2, name: "Who We Help", item: `${SITE_URL}/who-we-help` },
+    { "@type": "ListItem", position: 3, name: "Healthcare & Healthtech", item: `${SITE_URL}/fractional-recruiting/healthcare` },
+  ],
+};
 
 export const metadata = buildPageMetadata({
   title: "Healthcare & Healthtech Recruiting",
@@ -41,13 +59,14 @@ const SCENARIOS = [
 export default function HealthcareRecruitingPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(BREADCRUMB_JSON_LD) }} />
       <section className="border-b border-stone-200 bg-ivory-alt py-14 sm:py-20">
         <Container>
           <nav aria-label="Breadcrumb" className="mb-7 text-sm text-stone-600">
             <ol className="flex flex-wrap items-center gap-2">
               <li><Link href="/" className="underline underline-offset-4 hover:text-ink">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li><Link href="/fractional-recruiting" className="underline underline-offset-4 hover:text-ink">Fractional Recruiting</Link></li>
+              <li><Link href="/who-we-help" className="underline underline-offset-4 hover:text-ink">Who We Help</Link></li>
               <li aria-hidden="true">/</li>
               <li aria-current="page" className="font-semibold text-ink">Healthcare &amp; Healthtech</li>
             </ol>
@@ -111,19 +130,20 @@ export default function HealthcareRecruitingPage() {
         </Container>
       </section>
 
-      <section aria-labelledby="healthcare-start" className="bg-ink py-14 text-ivory sm:py-20">
+      <OfferCards heading="Three ways to work with JGR Talent" />
+
+      <section className="border-t border-stone-200 bg-ivory py-14 sm:py-20" aria-labelledby="healthcare-proof">
         <Container>
-          <h2 id="healthcare-start" className="text-3xl leading-tight sm:text-4xl">Which hire is holding up the next step?</h2>
-          <p className="mt-4 max-w-2xl leading-relaxed text-stone-300">
-            Tell us what the hire needs to do and what your team already covers.
-            We can help you decide whether to hand off a search or start with a smaller piece of work.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Button href={PRIMARY_CTA_HREF} variant="inverse" trackId="healthcare_service_final_hiring_call">{PRIMARY_CTA_LABEL}</Button>
-            <Button href="/contact" variant="inverse-outline" trackId="healthcare_service_contact">Send a note</Button>
+          <h2 id="healthcare-proof" className="text-3xl leading-tight sm:text-4xl">What people who&rsquo;ve worked with Derek say</h2>
+          <div className="mt-8 grid gap-6 lg:grid-cols-2">
+            {HEALTHCARE_TESTIMONIALS.map((testimonial) => (
+              <TestimonialCard key={testimonial.name} testimonial={testimonial} />
+            ))}
           </div>
         </Container>
       </section>
+
+      <CTASection />
     </>
   );
 }

@@ -11,21 +11,22 @@ const FAQS: FAQItem[] = [
   {
     question: "Can we bring you in for just one search or a short sprint?",
     answer:
-      "Yes. The Sourcing Sprint covers one role over 2–4 weeks and ends with a shortlist; your team runs interviews and offers. If you want us to run one search through offer support, we can scope that separately as a defined project.",
+      "Yes. The Sourcing Sprint covers one role over 2 to 4 weeks and ends with a shortlist; your team runs interviews and offers. If you want us to run one search through offer support, we can scope that separately as a defined project.",
   },
   {
     question: "How does pricing work?",
     answer:
-      "You pay for the recruiting work itself, scoped up front. Every engagement is scoped around your hiring goals, complexity, seniority and volume. We'll talk about what you're building and recommend the right level of support and a fee to match on the call.",
+      "You pay for the recruiting work itself, scoped up front. The Sourcing Sprint and talent projects like the Recruiting Audit are a fixed fee. Fractional Partnerships are a monthly fee and start with a 90-day commitment. We agree on the scope and fee with you before work starts, and we'll walk you through it on the call.",
   },
   {
-    question: "Is there a placement fee?",
-    answer: "No. There's no placement fee.",
+    question: "Do you charge per hire?",
+    answer:
+      "No. The fee covers the recruiting work we agree on, and it stays the same whether or not you make a hire.",
   },
   {
     question: "How long are engagements?",
     answer:
-      "A Sourcing Sprint runs 2–4 weeks. Foundational and Growth fractional partnerships start with a 90-day commitment. Talent project timelines are agreed when we scope the work.",
+      "A Sourcing Sprint runs 2 to 4 weeks. Foundational and Growth fractional partnerships start with a 90-day commitment. Talent project timelines are agreed when we scope the work.",
   },
   {
     question: "What does our team still own?",
@@ -50,7 +51,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15–60 people are where we do our best work. JGR Talent also supports healthcare teams.",
+      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we also partner with growing teams at other stages, including healthcare and healthtech teams.",
   },
   {
     question: "What company stages do you work with?",
@@ -66,6 +67,11 @@ const FAQS: FAQItem[] = [
     question: "What happens after I reach out?",
     answer:
       "If you book a call, you're on the calendar, and we'll meet then. If you send a note through the contact form instead, we'll follow up to schedule a call and see if JGR Talent is a fit.",
+  },
+  {
+    question: "What happens on the call?",
+    answer:
+      "On the call, you'll talk with Derek or Simone about one role or bottleneck. We'll ask what the hire needs to own and where the search is stuck, and tell you honestly whether outside help makes sense. If it's a fit, we'll send a written scope and fee after the call.",
   },
 ];
 

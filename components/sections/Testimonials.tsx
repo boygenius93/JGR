@@ -1,6 +1,8 @@
+import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TestimonialCard } from "@/components/TestimonialCard";
+import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { TESTIMONIALS } from "@/lib/testimonials-data";
 
 export function Testimonials() {
@@ -22,6 +24,11 @@ export function Testimonials() {
           {TESTIMONIALS.map((testimonial) => (
             <TestimonialCard key={testimonial.name} testimonial={testimonial} />
           ))}
+        </div>
+        <div className="mt-10">
+          <Button href={PRIMARY_CTA_HREF} size="lg" trackId="testimonials_book_hiring_call">
+            {PRIMARY_CTA_LABEL}
+          </Button>
         </div>
       </Container>
     </section>

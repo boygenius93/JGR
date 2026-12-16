@@ -1,7 +1,6 @@
 import type { Metadata, ResolvingMetadata } from "next";
 import { Hero } from "@/components/sections/Hero";
 import { Problem } from "@/components/sections/Problem";
-import { Positioning } from "@/components/sections/Positioning";
 import { OfferCards } from "@/components/OfferCards";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Testimonials } from "@/components/sections/Testimonials";
@@ -39,16 +38,13 @@ export default function HomePage() {
   return (
     <>
       <Hero />
-      <OfferCards />
       <Reveal>
         <Problem />
       </Reveal>
       <Reveal>
-        <Positioning />
-      </Reveal>
-      <Reveal>
         <HowItWorks />
       </Reveal>
+      <OfferCards />
       <Reveal>
         <Testimonials />
       </Reveal>

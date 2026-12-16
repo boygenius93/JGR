@@ -13,6 +13,7 @@ import {
   LINKEDIN_URL,
 } from "@/lib/constants";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/metadata";
+import { getTalentIntakeConfig } from "@/lib/talent-network";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -116,7 +117,7 @@ export default function RootLayout({
         <a href="#main-content" className="sr-only-focusable">
           Skip to main content
         </a>
-        <Navbar />
+        <Navbar showTalentNetwork={Boolean(getTalentIntakeConfig())} />
         <main id="main-content">{children}</main>
         <Footer />
         <AnalyticsListener />

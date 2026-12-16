@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef, useState, type FormEvent } from "react";
+import Link from "next/link";
 import { track } from "@vercel/analytics";
 import { Button } from "@/components/Button";
 import { captureInquirySource } from "@/lib/inquiry-source";
@@ -119,9 +120,15 @@ export function ContactForm() {
         </p>
       ) : null}
 
-      <Button type="submit" size="lg" className="w-full sm:w-auto" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending…" : "Send Message"}
-      </Button>
+      <div>
+        <Button type="submit" size="lg" className="w-full sm:w-auto" disabled={status === "submitting"}>
+          {status === "submitting" ? "Sending…" : "Send Message"}
+        </Button>
+        <p className="mt-3 text-sm leading-relaxed text-stone-600">
+          We use what you send to reply about the hire. Read the{" "}
+          <Link href="/privacy" className="font-semibold text-accent underline underline-offset-4">privacy policy</Link>.
+        </p>
+      </div>
     </form>
   );
 }

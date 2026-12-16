@@ -18,6 +18,10 @@ const CATEGORIES = [
     title: "G&A",
     roles: ["People", "Finance", "Operations", "Administrative Leadership"],
   },
+  {
+    title: "Clinical",
+    roles: ["Clinical leadership", "Providers", "Care operations"],
+  },
 ];
 
 export function TalentExpertise() {
@@ -27,11 +31,11 @@ export function TalentExpertise() {
         <SectionHeader
           eyebrow="Talent expertise"
           title="Recruiting across the teams that build and scale companies."
-          description="Go-to-market, engineering, product, operations and finance: recruiting support across every function a growing SaaS team needs."
+          description="Go-to-market, engineering, product, operations, finance and clinical roles for growing SaaS, healthcare and healthtech teams."
         />
 
         <div className="mt-10 rounded-lg border border-stone-200 bg-ivory p-7 sm:p-8">
-          <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-5">
             {CATEGORIES.map((category) => (
               <div key={category.title}>
                 <h3 className="text-xs font-semibold uppercase tracking-[0.1em] text-accent">

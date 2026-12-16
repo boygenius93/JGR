@@ -61,6 +61,6 @@
   }
 
   .sr-only-focusable {
-    @apply sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-3 focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-ivory;
+    @apply sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-[4.75rem] focus:z-[60] focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-ivory;
   }
 }
