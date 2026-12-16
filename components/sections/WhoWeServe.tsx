@@ -57,12 +57,12 @@ export function WhoWeServe() {
               Software companies building product, go-to-market and engineering teams.
             </p>
             <Link href="/series-a-saas" className="mt-3 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
-              See Series A SaaS recruiting
+              See how we help SaaS teams
             </Link>
           </article>
           <article className="rounded-lg border border-stone-200 bg-ivory p-6">
             <h3 className="text-lg text-ink">Healthcare &amp; Healthtech</h3>
-            <p className="mt-3 leading-relaxed text-stone-600">JGR Talent also supports healthcare teams.</p>
+            <p className="mt-3 leading-relaxed text-stone-600">Clinical, operations and product teams at healthcare and healthtech companies.</p>
             <Link href="/fractional-recruiting/healthcare" className="mt-3 inline-flex text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See fractional recruiting for healthcare and healthtech teams
             </Link>
