@@ -13,8 +13,8 @@ const firstSalesMetadata = buildPageMetadata({
   type: "article",
 });
 
-const firstSalesShareTitle = "Define your first sales hire | JGR Talent";
-const firstSalesShareDescription = "Five questions to work through before you open your first AE search.";
+const firstSalesShareTitle = "First Sales Hire Worksheet for Founders | JGR Talent";
+const firstSalesShareDescription = "Use five questions to define your first account executive's role, decide what to hand off by day 90, and plan what to assess in interviews.";
 
 export const metadata = {
   ...firstSalesMetadata,
