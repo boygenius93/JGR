@@ -32,11 +32,16 @@ export const LINKEDIN_URL =
   process.env.NEXT_PUBLIC_LINKEDIN_URL ||
   "https://www.linkedin.com/company/jgr-talent/";
 
+export const WHO_WE_HELP_LINKS = [
+  { label: "SaaS Teams", href: "/series-a-saas", trackId: "nav_saas_teams" },
+  { label: "Healthcare & Healthtech", href: "/fractional-recruiting/healthcare", trackId: "nav_healthcare_healthtech" },
+  { label: "All Teams We Help", href: "/who-we-help", trackId: "nav_all_teams" },
+] as const;
+
 export const NAV_LINKS = [
-  { label: "Series A SaaS", href: "/series-a-saas" },
-  { label: "Fractional Recruiting", href: "/fractional-recruiting" },
-  { label: "Talent Projects", href: "/talent-projects" },
-  { label: "Who We Help", href: "/who-we-help" },
-  { label: "About", href: "/about" },
-  { label: "FAQ", href: "/faq" },
+  { label: "Fractional Recruiting", href: "/fractional-recruiting", trackId: "nav_fractional_recruiting" },
+  { label: "Talent Projects", href: "/talent-projects", trackId: "nav_talent_projects" },
+  { label: "Who We Help", trackId: "nav_who_we_help", children: WHO_WE_HELP_LINKS },
+  { label: "About", href: "/about", trackId: "nav_about" },
+  { label: "FAQ", href: "/faq", trackId: "nav_faq" },
 ] as const;
