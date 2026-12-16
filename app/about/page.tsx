@@ -21,7 +21,10 @@ export default function AboutPage() {
         ]}
       />
       <AboutFounders />
-      <CTASection />
+      <CTASection
+        heading="Talk with Derek or Simone about your hire."
+        body="Bring one role or hiring problem. You’ll talk with one of us directly about what the hire needs to own and where we could help."
+      />
     </>
   );
 }

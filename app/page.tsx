@@ -1,5 +1,6 @@
 import type { Metadata, ResolvingMetadata } from "next";
 import { Hero } from "@/components/sections/Hero";
+import { StartingPoint } from "@/components/sections/StartingPoint";
 import { Problem } from "@/components/sections/Problem";
 import { OfferCards } from "@/components/OfferCards";
 import { HowItWorks } from "@/components/sections/HowItWorks";
@@ -38,6 +39,7 @@ export default function HomePage() {
   return (
     <>
       <Hero />
+      <StartingPoint />
       <Reveal>
         <Problem />
       </Reveal>
@@ -49,7 +51,10 @@ export default function HomePage() {
         <Testimonials />
       </Reveal>
       <Reveal>
-        <CTASection />
+        <CTASection
+          heading="Tell us about the hire that matters most right now."
+          body="Bring one role or one hiring problem. In 30 minutes, you’ll talk with Derek or Simone about what your team keeps, what we could run alongside you, and whether outside help makes sense at all."
+        />
       </Reveal>
     </>
   );

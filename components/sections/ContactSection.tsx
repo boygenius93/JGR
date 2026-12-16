@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Container } from "@/components/Container";
 import { SectionHeader } from "@/components/SectionHeader";
 import { ContactForm } from "@/components/ContactForm";
@@ -23,6 +24,13 @@ export function ContactSection() {
           <div>
             <h2 className="mb-6 text-base font-semibold text-ink">Send a note</h2>
             <ContactForm />
+            <p className="mt-6 text-sm leading-relaxed text-stone-600">
+              Looking for a role?{" "}
+              <Link href="/candidates" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim" data-track="contact_talent_network">
+                Join the JGR Talent Network
+              </Link>
+              .
+            </p>
           </div>
         </div>
       </Container>

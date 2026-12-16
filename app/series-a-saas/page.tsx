@@ -6,7 +6,7 @@ import { Tagline } from "@/components/Tagline";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 import { OfferCards } from "@/components/OfferCards";
 import { TestimonialCard } from "@/components/TestimonialCard";
-import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 import { TESTIMONIALS } from "@/lib/testimonials-data";
@@ -224,12 +224,18 @@ export default function SeriesASaasPage() {
       <section className="bg-ink py-16 text-ivory sm:py-20">
         <Container>
           <Tagline tone="dark" />
+          <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl">
+            Bring us the role that&rsquo;s stuck.
+          </h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-300">
-            Tell us what the hire needs to own and where the search is getting stuck. In 30 minutes, we&rsquo;ll talk through what your team can own and where JGR Talent could help.
+            Tell us about the search that keeps landing back on your calendar. In 30 minutes, we&rsquo;ll talk through what the hire needs to own, where the search is stuck, and how we&rsquo;d run it with you.
           </p>
-          <div className="mt-8">
+          <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <Button href={PRIMARY_CTA_HREF} variant="inverse" size="lg" trackId="series_a_final_book_hiring_call">
               {PRIMARY_CTA_LABEL}
+            </Button>
+            <Button href={`mailto:${CONTACT_EMAIL}`} variant="inverse-outline" size="lg" trackId="series_a_final_email">
+              Email the Team
             </Button>
           </div>
         </Container>

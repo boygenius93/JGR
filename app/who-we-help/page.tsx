@@ -8,7 +8,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Who We Help: SaaS and Healthcare Teams",
   description:
-    "Fractional recruiting that works alongside founders, hiring managers and any recruiter you already have. Series A B2B SaaS teams of 15 to 60 are where we do our best work.",
+    "Recruiting that runs alongside founders, hiring managers, People leads and COOs, including teams that already have a recruiter. We work with B2B SaaS, healthcare and healthtech teams. Series A B2B SaaS is where we do our best work.",
   path: "/who-we-help",
 });
 
@@ -26,7 +26,7 @@ export default function WhoWeHelpPage() {
         <TalentExpertise />
       </Reveal>
       <Reveal>
-        <CTASection />
+        <CTASection heading="Explore the ways JGR Talent can enable your team." />
       </Reveal>
     </>
   );

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
@@ -73,9 +74,7 @@ export default function HealthcareRecruitingPage() {
             Fractional recruiting for healthcare and healthtech teams
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700 sm:text-xl">
-            Launching a care program or building the teams behind it? JGR Talent can own a critical
-            search or take on a defined set of roles, working with your hiring team.
-            We hire across clinical care, operations, G&amp;A, engineering, product, and go-to-market.
+            The hire holding up your next step, such as a care program launch or a health system rollout. JGR Talent (Just Genius Recruiting) runs that search alongside your team, across clinical care, operations, G&amp;A, engineering, product and go-to-market.
           </p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-stone-600">
             For founders, COOs, and People leaders at growing care delivery, digital health,
@@ -129,6 +128,32 @@ export default function HealthcareRecruitingPage() {
 
       <OfferCards heading="Three ways to work with JGR Talent" />
 
+      <section className="border-t border-stone-200 py-14 sm:py-20" aria-labelledby="who-youll-work-with">
+        <Container>
+          <h2 id="who-youll-work-with" className="text-3xl leading-tight sm:text-4xl">Who you&rsquo;ll work with</h2>
+          <div className="mt-8 grid max-w-3xl gap-6 sm:grid-cols-2">
+            <article className="flex gap-4">
+              <Image src="/images/derek.jpg" alt="" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover" />
+              <div>
+                <h3 className="text-lg text-ink">Derek Johnson</h3>
+                <p className="mt-1 text-sm leading-relaxed text-stone-600">
+                  Derek has spent more than six years recruiting inside growing healthcare and technology companies, hiring across go-to-market, G&amp;A, engineering, product and clinical teams.
+                </p>
+              </div>
+            </article>
+            <article className="flex gap-4">
+              <Image src="/images/simone-king.jpg" alt="" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover object-[50%_20%]" />
+              <div>
+                <h3 className="text-lg text-ink">Simone King</h3>
+                <p className="mt-1 text-sm leading-relaxed text-stone-600">
+                  She&rsquo;s worked with growing healthcare and technology companies across clinical, engineering, product, go-to-market and business roles.
+                </p>
+              </div>
+            </article>
+          </div>
+        </Container>
+      </section>
+
       <section className="border-t border-stone-200 bg-ivory py-14 sm:py-20" aria-labelledby="healthcare-proof">
         <Container>
           <h2 id="healthcare-proof" className="text-3xl leading-tight sm:text-4xl">What people who&rsquo;ve worked with Derek say</h2>
@@ -140,7 +165,11 @@ export default function HealthcareRecruitingPage() {
         </Container>
       </section>
 
-      <CTASection />
+      <CTASection
+        bookHref="/book?help=healthcare"
+        heading="Tell us about the hire holding up your next step."
+        body="Bring the role standing between your team and a care program launch, a new market or a health system rollout. In 30 minutes, we’ll talk through what the hire needs to own and how we’d run the search with your clinical and operating leaders."
+      />
     </>
   );
 }
