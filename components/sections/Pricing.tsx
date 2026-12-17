@@ -20,7 +20,7 @@ export function Pricing() {
 
           <div className="mt-8 max-w-2xl space-y-4 text-sm leading-relaxed text-stone-500">
             <p>
-              Final scope depends on hiring volume, role complexity, seniority and the level of recruiting support required. Let&rsquo;s talk about what you&rsquo;re building.
+              You pay for the recruiting work itself, scoped up front. Final scope depends on hiring volume, role complexity, seniority and the level of recruiting support required. Let&rsquo;s talk about what you&rsquo;re building.
             </p>
             <Button href="/book?help=search" trackId="partnerships_book_hiring_call">
               {PRIMARY_CTA_LABEL}

@@ -40,6 +40,7 @@ export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: bool
   const [scrolled, setScrolled] = useState(false);
   const [whoOpen, setWhoOpen] = useState(false);
   const [whoMobileOpen, setWhoMobileOpen] = useState(false);
+  const [prevPathname, setPrevPathname] = useState(pathname);
   const desktopWhoRef = useRef<HTMLDivElement>(null);
   const whoButtonRef = useRef<HTMLButtonElement>(null);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -48,6 +49,14 @@ export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: bool
   const desktopMenuId = useId();
   const mobileMenuId = useId();
   const whoHelpsActive = WHO_WE_HELP_LINKS.some((link) => isCurrent(pathname, link.href));
+  const showBuyerCta = pathname !== "/candidates";
+
+  if (pathname !== prevPathname) {
+    setPrevPathname(pathname);
+    setOpen(false);
+    setWhoOpen(false);
+    setWhoMobileOpen(false);
+  }
 
   function setWhoOpenState(next: boolean) {
     whoOpenRef.current = next;
@@ -78,10 +87,7 @@ export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: bool
 
   useEffect(() => {
     clearHoverOpenTimer();
-    setOpen(false);
     whoOpenRef.current = false;
-    setWhoOpen(false);
-    setWhoMobileOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -212,15 +218,26 @@ export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: bool
         </nav>
 
         <div className="hidden lg:block">
-          <Button href={PRIMARY_CTA_HREF} size="md" trackId="nav_book_hiring_call">
-            Book a Hiring Call
-          </Button>
+          {showBuyerCta ? (
+            <Button href={PRIMARY_CTA_HREF} size="md" trackId="nav_book_hiring_call">
+              Book a Hiring Call
+            </Button>
+          ) : (
+            <span
+              aria-hidden="true"
+              className="invisible inline-flex min-h-11 min-w-11 select-none items-center px-5 py-2.5 text-sm font-semibold"
+            >
+              Book a Hiring Call
+            </span>
+          )}
         </div>
 
         <div className="flex shrink-0 items-center gap-2 lg:hidden">
-          <Button href={PRIMARY_CTA_HREF} size="md" className="min-h-11 whitespace-nowrap px-3 text-[13px]" trackId="mobile_nav_book_hiring_call">
-            Book a Hiring Call
-          </Button>
+          {showBuyerCta ? (
+            <Button href={PRIMARY_CTA_HREF} size="md" className="min-h-11 whitespace-nowrap px-3 text-[13px]" trackId="mobile_nav_book_hiring_call">
+              Book a Hiring Call
+            </Button>
+          ) : null}
           <button
             ref={menuButtonRef}
             type="button"
@@ -299,15 +316,17 @@ export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: bool
                 Looking for a role? Join the JGR Talent Network
               </Link>
             ) : null}
-            <Button
-              href={PRIMARY_CTA_HREF}
-              size="lg"
-              className="mt-3 w-full"
-              trackId="mobile_menu_book_hiring_call"
-              onClick={() => setOpen(false)}
-            >
-              Book a Hiring Call
-            </Button>
+            {showBuyerCta ? (
+              <Button
+                href={PRIMARY_CTA_HREF}
+                size="lg"
+                className="mt-3 w-full"
+                trackId="mobile_menu_book_hiring_call"
+                onClick={() => setOpen(false)}
+              >
+                Book a Hiring Call
+              </Button>
+            ) : null}
           </Container>
         </div>
       ) : null}

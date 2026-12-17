@@ -12,7 +12,7 @@ export function WhoWeServe() {
           eyebrow="Who we help"
           heading="h1"
           title="Recruiting that works alongside your team."
-          description="We work with founders, hiring managers and any recruiter you already have. Series A B2B SaaS teams of 15 to 60 people are where we do our best work. We also partner with growing teams at other stages when a search needs an owner."
+          description="We work with founders, hiring managers, People leads and COOs who are carrying a search on top of their day job. Series A B2B SaaS teams of 15 to 60 people are where we do our best work. We partner with growing teams at other stages too."
         />
         <div className="mt-8">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="who_we_help_hero_book">
@@ -20,7 +20,7 @@ export function WhoWeServe() {
           </Button>
         </div>
 
-        <h2 className="mt-14 text-2xl leading-tight text-ink sm:text-3xl">Where a search needs an owner</h2>
+        <h2 className="mt-14 text-2xl leading-tight text-ink sm:text-3xl">How we can help</h2>
         <div className="mt-6 grid gap-6 lg:grid-cols-3">
           <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">I&rsquo;m making a pivotal hire</h3>
