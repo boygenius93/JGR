@@ -104,7 +104,7 @@ export default function SeriesASaasPage() {
           </p>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
             Seed or Series B? We run this same work for teams at other stages too.{" "}
-            <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">Book a call</Link>
+            <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">{PRIMARY_CTA_LABEL}</Link>
             {" "}and tell us about the role.
           </p>
           <div className="mt-8">
@@ -113,7 +113,7 @@ export default function SeriesASaasPage() {
             </Button>
           </div>
           <p className="mt-4 max-w-xl text-sm leading-relaxed text-stone-600">
-            You pay for the recruiting work itself, scoped up front. You keep the hiring decision.
+            You keep the hiring decision, and the scorecards and process stay with your team.
           </p>
         </Container>
       </section>

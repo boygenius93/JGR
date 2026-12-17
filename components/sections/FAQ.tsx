@@ -41,7 +41,7 @@ const FAQS: FAQItem[] = [
   {
     question: "How is JGR Talent different from a traditional recruiting agency?",
     answer:
-      "A traditional placement agency typically introduces candidates and earns a fee if you hire one. With JGR Talent, you pay for the recruiting work itself, scoped up front. If your team can run interviews and close hires but needs a stronger pipeline, we can focus on finding, engaging and screening candidates against criteria we agree on together. If you need more support, we can run the full search or improve how your team interviews and makes decisions. Either way, you know what we'll own and what it will cost before we start, and your team makes the final hiring decision.",
+      "A traditional placement agency typically introduces candidates and earns a fee if you hire one. With JGR Talent, if your team can run interviews and close hires but needs a stronger pipeline, we can focus on finding, engaging and screening candidates against criteria we agree on together. If you need more support, we can run the full search or improve how your team interviews and makes decisions. Either way, you know what we'll own and what it will cost before we start, and your team makes the final hiring decision.",
   },
   {
     question: "What's the difference between a Fractional Partnership and a Talent Project?",
@@ -51,7 +51,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "We work alongside founders, COOs, People leaders, hiring managers and any recruiter already on the team. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout.",
+      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too.",
   },
   {
     question: "What company stages do you work with?",
