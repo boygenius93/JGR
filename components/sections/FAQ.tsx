@@ -56,12 +56,12 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover. Series A B2B SaaS teams of 15 to 75 people are where we do our best work, and we partner with growing teams at other stages too.",
+      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover.",
   },
   {
     question: "What company stages do you work with?",
     answer:
-      "Series A B2B SaaS is where we do our best work. We also work with earlier and later-stage teams when there's a well-defined hiring need we can own.",
+      "Series A B2B SaaS teams of 15 to 75 people, and earlier or later-stage teams when there's a well-defined hiring need we can own.",
   },
   {
     question: "What roles can you recruit for?",

@@ -101,7 +101,7 @@ export default function SourcingSprintPage() {
             <p>Teams that need candidates for one role and can run interviews and offers themselves.</p>
             <p>If you only need a shortlist, choose a Sourcing Sprint. We show why each candidate is worth interviewing, and your team keeps interviews and offers.</p>
             <p>If your team can run interviews and close hires but needs a stronger pipeline, we can focus on finding, engaging and screening candidates against criteria we agree on together.</p>
-            <p>Series A B2B SaaS teams of 15 to 75 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout.</p>
+            <p>We run this for growing teams at Series A and at other stages, including healthcare and healthtech, from a clinical lead for a new care program to the people behind a health system rollout.</p>
           </div>
         </Container>
       </section>

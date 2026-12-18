@@ -39,7 +39,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover. Series A B2B SaaS teams of 15 to 75 people are where we do our best work, and we partner with growing teams at other stages too.",
+      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover.",
   },
   {
     question: "What happens on the call?",
