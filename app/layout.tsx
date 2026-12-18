@@ -7,7 +7,6 @@ import { Footer } from "@/components/Footer";
 import { SITE_NAME, SITE_URL, DESCRIPTION } from "@/lib/constants";
 import { ORGANIZATION_JSON_LD } from "@/lib/organization-json";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/metadata";
-import { getTalentIntakeConfig } from "@/lib/talent-network";
 import "./globals.css";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -89,7 +88,7 @@ export default function RootLayout({
         <a href="#main-content" className="sr-only-focusable">
           Skip to main content
         </a>
-        <Navbar showTalentNetwork={Boolean(getTalentIntakeConfig())} />
+        <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
         <AnalyticsListener />

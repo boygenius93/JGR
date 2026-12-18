@@ -48,17 +48,6 @@ export function StartingPoint() {
             </Link>
           ))}
         </div>
-        <p className="mt-6 text-sm leading-relaxed text-stone-600">
-          Looking for a role?{" "}
-          <Link
-            href="/candidates"
-            data-track="starting_point_talent_network"
-            className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim"
-          >
-            Join the JGR Talent Network
-          </Link>
-          .
-        </p>
       </Container>
     </section>
   );

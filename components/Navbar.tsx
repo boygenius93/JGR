@@ -34,7 +34,7 @@ function Chevron({ open }: { open: boolean }) {
   );
 }
 
-export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: boolean }) {
+export function Navbar() {
   const pathname = usePathname() || "/";
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -306,16 +306,6 @@ export function Navbar({ showTalentNetwork = false }: { showTalentNetwork?: bool
                 </Link>
               )
             )}
-            {showTalentNetwork ? (
-              <Link
-                href="/candidates"
-                onClick={() => setOpen(false)}
-                data-track="mobile_menu_talent_network"
-                className={menuLink}
-              >
-                Looking for a role? Join the JGR Talent Network
-              </Link>
-            ) : null}
             {showBuyerCta ? (
               <Button
                 href={PRIMARY_CTA_HREF}
