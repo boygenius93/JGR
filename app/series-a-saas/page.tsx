@@ -72,9 +72,9 @@ const FAQS: FAQItem[] = [
       "The hiring decision, always. You run the interviews and decide who gets the offer, unless we agree otherwise. You also keep the scorecards, process and market intel we build together.",
   },
   {
-    question: "We don't have a recruiter. Who runs this day to day?",
+    question: "Who runs this day to day?",
     answer:
-      "We do, with your founders and hiring managers. We work inside your applicant tracking system, or help you set one up if you don't have one.",
+      "We do, alongside your founders and hiring managers, and alongside your recruiter if you have one. We work in your applicant tracking system, or help you set one up. Your team makes the hiring decision.",
   },
   {
     question: "Can we bring you in for just one search or a short sprint?",
@@ -100,7 +100,7 @@ export default function SeriesASaasPage() {
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 75 people with no recruiter yet. Any function: sales, customer success, engineering, product, operations or finance.
+            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 75 people with no recruiter yet. That can be sales, customer success, engineering, product, operations or finance.
           </p>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
             Well-funded Seed ($5M+) or Series B? We run this same work for teams at other stages too.{" "}

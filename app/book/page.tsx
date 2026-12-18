@@ -84,7 +84,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
             {copy.detail}
           </p>
           <p className="mt-4 max-w-md text-base leading-relaxed text-stone-600">
-            On the call, you&rsquo;ll talk with Derek or Simone about one role or bottleneck. We&rsquo;ll ask what the hire needs to own and where the search is stuck, and tell you honestly whether outside help makes sense. If it&rsquo;s a fit, we&rsquo;ll send a written scope and fee after the call.
+            You&rsquo;ll talk with Derek or Simone. We&rsquo;ll tell you honestly if outside help makes sense. If it does, you&rsquo;ll get a written scope and fee after the call.
           </p>
         </header>
 

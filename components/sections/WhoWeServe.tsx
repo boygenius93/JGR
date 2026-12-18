@@ -12,7 +12,7 @@ export function WhoWeServe() {
           eyebrow="Who we help"
           heading="h1"
           title="Recruiting that works alongside your team."
-          description="We work with founders, hiring managers, People leads and COOs who are carrying a search on top of their day job, and with teams whose solo recruiter or People generalist has one search nobody can cover. Many of those teams are Series A B2B SaaS companies of 15 to 75 people. We partner with growing teams at other stages too."
+          description="Founders, hiring managers, People leads and COOs come to us with a search they can't get to. So do teams whose solo recruiter or People generalist is already at capacity. Much of that work is with Series A B2B SaaS companies of 15 to 75 people, and with growing teams at other stages when the role is clear."
         />
         <div className="mt-8">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="who_we_help_hero_book">
@@ -25,7 +25,7 @@ export function WhoWeServe() {
           <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">I&rsquo;m making a pivotal hire</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Maybe you&rsquo;re hiring your first sales leader or a technical lead. We can help define the role, agree on what good looks like, and run the parts of the search you want to hand off.
+              A first sales leader, or the technical lead the team can&rsquo;t ship without. We&rsquo;ll help define the role, agree on what good looks like, and run the parts of the search you want to hand off.
             </p>
             <Link href="/series-a-saas" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See how we help with a critical hire
@@ -34,7 +34,7 @@ export function WhoWeServe() {
           <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">My team is at capacity</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Maybe a founder or hiring manager is running a critical search on top of their day job. We can own that search, while you see the pipeline and make the hiring decision.
+              A founder or hiring manager is running the search between everything else on the calendar. We can take it. You still see the pipeline and make the hire.
             </p>
             <Link href="/fractional-recruiting" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See fractional recruiting
