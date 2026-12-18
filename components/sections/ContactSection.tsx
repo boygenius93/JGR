@@ -12,7 +12,7 @@ export function ContactSection() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1.3fr] lg:gap-16">
           <div>
             <SectionHeader
-              eyebrow="Get Started"
+              eyebrow="Contact"
               heading="h1"
               title="Prefer to write first? Tell us about the hire."
               description="Bring one priority role or a hiring bottleneck. We'll talk through what your team can keep, what JGR Talent could take on, and whether outside help makes sense."

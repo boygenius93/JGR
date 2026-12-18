@@ -18,12 +18,12 @@ const STEPS = [
   {
     index: "03",
     title: "Search.",
-    description: "We identify and engage relevant candidates.",
+    description: "We map the market and reach out, including to people who are not looking.",
   },
   {
     index: "04",
     title: "Present.",
-    description: "You get curated candidates with context.",
+    description: "You get a shortlist, and the reason each person meets the bar.",
   },
   {
     index: "05",
@@ -48,7 +48,7 @@ export function HowItWorks() {
           Recruiting that works like part of your team.
         </h2>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
-          We can take a critical search off a founder&rsquo;s calendar and run it with your hiring managers. We agree up front on what we&rsquo;ll own, what your team will decide, and how we&rsquo;ll work together.
+          We can take a critical search off a founder&rsquo;s calendar and run it with your hiring managers. Before we start, we name what we&rsquo;ll run and what stays with you.
         </p>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
           At check-ins, you see who we recommend, why they meet the bar we set together, and what needs your decision. If the search isn&rsquo;t moving, we&rsquo;ll show you what we&rsquo;re learning and agree on what to change.

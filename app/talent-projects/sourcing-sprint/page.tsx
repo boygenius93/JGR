@@ -17,19 +17,19 @@ export const metadata = buildPageMetadata({
 const COVERS = [
   {
     title: "Candidate profile calibration.",
-    body: "We calibrate the candidate profile with your team.",
+    body: "We agree with you on who is worth interviewing before outreach starts.",
   },
   {
     title: "Talent-market mapping.",
-    body: "We map the market for the role.",
+    body: "We look at where those people actually work.",
   },
   {
     title: "Passive candidate outreach.",
-    body: "We reach out to candidates, including people who aren't looking.",
+    body: "We reach people who are not applying.",
   },
   {
     title: "Candidate presentation.",
-    body: "We present a shortlist, with a note on why each person is worth interviewing.",
+    body: "You get a shortlist and a reason each person is worth the interview.",
   },
 ];
 
@@ -98,10 +98,8 @@ export default function SourcingSprintPage() {
         <Container>
           <h2 id="who-its-for" className="text-3xl leading-tight sm:text-4xl">Who it&apos;s for</h2>
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-stone-700">
-            <p>Teams that need candidates for one role and can run interviews and offers themselves.</p>
-            <p>If you only need a shortlist, choose a Sourcing Sprint. We show why each candidate is worth interviewing, and your team keeps interviews and offers.</p>
-            <p>If your team can run interviews and close hires but needs a stronger pipeline, we can focus on finding, engaging and screening candidates against criteria we agree on together.</p>
-            <p>Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout.</p>
+            <p>Teams that can interview and close, and need candidates for one role.</p>
+            <p>If the pipeline is the gap, this is the project. It works the same way for a SaaS hire or a healthcare hire.</p>
           </div>
         </Container>
       </section>
@@ -126,7 +124,7 @@ export default function SourcingSprintPage() {
         <Container>
           <h2 id="what-you-get" className="text-3xl leading-tight sm:text-4xl">What you get</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
-            A shortlist for one role, with a note on why each person is worth interviewing. A Sourcing Sprint runs 2 to 4 weeks and ends with a shortlist.
+            A shortlist for one role, and a note on why each person is worth your team&apos;s time.
           </p>
         </Container>
       </section>
@@ -135,8 +133,7 @@ export default function SourcingSprintPage() {
         <Container>
           <h2 id="what-your-team-still-owns" className="text-3xl leading-tight sm:text-4xl">What your team still owns</h2>
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-stone-700">
-            <p>Interviews and offers. Your team takes it from interviews through offer.</p>
-            <p>The hiring decision, always. You run interviews and decide who gets the offer, unless we agree otherwise. You also keep the scorecards, process and market intel we build together.</p>
+            <p>Interviews, offers, and every hiring decision. You also keep the scorecards, process and market intel we build together.</p>
           </div>
         </Container>
       </section>

@@ -20,6 +20,12 @@ const STARTING_POINTS = [
     href: "/fractional-recruiting/healthcare",
     trackId: "starting_point_healthcare",
   },
+  {
+    label: "Teams with a solo recruiter or People lead",
+    line: "Your recruiter keeps the searches they own, and we take the one nobody can cover.",
+    href: "/resources/when-to-hire-a-fractional-recruiter",
+    trackId: "starting_point_solo_recruiter",
+  },
 ] as const;
 
 export function StartingPoint() {
@@ -29,7 +35,7 @@ export function StartingPoint() {
         <h2 id="starting-point" className="text-2xl leading-tight text-ink sm:text-3xl">
           Find your starting point
         </h2>
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        <div className="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
           {STARTING_POINTS.map((item) => (
             <Link
               key={item.href}

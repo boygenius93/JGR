@@ -39,7 +39,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too.",
+      "People who know hiring is slow and want a straight read on why. Founders, People leads, COOs, and teams that already have a recruiter.",
   },
   {
     question: "What happens on the call?",
@@ -81,8 +81,8 @@ export default function RecruitingAuditPage() {
         <Container>
           <h2 id="who-its-for" className="text-3xl leading-tight sm:text-4xl">Who it&apos;s for</h2>
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-stone-700">
-            <p>Teams that know hiring is slow but aren&apos;t sure why.</p>
-            <p>You don&apos;t have to hand us a search to get help fixing how hiring runs.</p>
+            <p>The funnel is slow, interviewers disagree, or the ATS is a mess, and nobody has had time to sort out which one it is.</p>
+            <p>You can get that read without handing us a search.</p>
           </div>
         </Container>
       </section>
@@ -98,9 +98,6 @@ export default function RecruitingAuditPage() {
               </li>
             ))}
           </ul>
-          <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
-            We review your current process, funnel, interviews and ATS to find what&apos;s slowing hiring down.
-          </p>
         </Container>
       </section>
 

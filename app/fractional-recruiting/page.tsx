@@ -63,7 +63,7 @@ export default function FractionalRecruitingPage() {
       <CTASection
         bookHref="/book?help=search"
         heading="Give the search an owner. Keep the hiring decision."
-        body="Bring the searches sitting on top of someone’s day job. In 30 minutes, we’ll talk through which ones we’d own, the bar we’d set with you, and how you’ll see the pipeline as it moves."
+        body="Bring the searches your team keeps putting off. In 30 minutes, we’ll talk through which ones we’d own, the bar we’d set with you, and how you’ll see the pipeline as it moves."
       />
     </>
   );

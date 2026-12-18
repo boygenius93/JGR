@@ -72,9 +72,9 @@ const FAQS: FAQItem[] = [
       "The hiring decision, always. You run the interviews and decide who gets the offer, unless we agree otherwise. You also keep the scorecards, process and market intel we build together.",
   },
   {
-    question: "We don't have a recruiter. Who runs this day to day?",
+    question: "Who runs this day to day?",
     answer:
-      "We do, with your founders and hiring managers. We work inside your applicant tracking system, or help you set one up if you don't have one.",
+      "We do, alongside your founders and hiring managers, and alongside your recruiter if you have one. We work in your applicant tracking system, or help you set one up. Your team makes the hiring decision.",
   },
   {
     question: "Can we bring you in for just one search or a short sprint?",
@@ -100,12 +100,19 @@ export default function SeriesASaasPage() {
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 60 people with no recruiter yet. Any function: sales, customer success, engineering, product, operations or finance.
+            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 75 people with no recruiter yet. That can be sales, customer success, engineering, product, operations or finance.
           </p>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
-            Seed or Series B? We run this same work for teams at other stages too.{" "}
+            Well-funded Seed ($5M+) or Series B? We run this same work for teams at other stages too.{" "}
             <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">{PRIMARY_CTA_LABEL}</Link>
             {" "}and tell us about the role.
+          </p>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+            Already have a recruiter and one search nobody can cover? Your recruiter keeps the searches they own, and we take that one.{" "}
+            <Link href="/resources/when-to-hire-a-fractional-recruiter" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See when to add a fractional recruiter
+            </Link>
+            .
           </p>
           <div className="mt-8">
             <Button href={PRIMARY_CTA_HREF} size="lg" trackId="series_a_hero_book_hiring_call">
