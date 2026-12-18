@@ -4,9 +4,14 @@ import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 
 const FAQS: FAQItem[] = [
   {
-    question: "We don't have a recruiter. Who runs this day to day?",
+    question: "Who runs this day to day?",
     answer:
-      "We do, with your founders and hiring managers. We work inside your applicant tracking system, or help you set one up if you don't have one. We agree up front on who owns each step, and your team makes the hiring decision.",
+      "We do, with your founders, hiring managers and recruiters. We work inside your applicant tracking system, or help you set one up if you don't have one. We agree up front on who owns each step, and your team makes the hiring decision.",
+  },
+  {
+    question: "We already have a recruiter. Can you still help?",
+    answer:
+      "Yes. Your recruiter keeps the searches they own, and we take the one nobody can cover. We agree on the handoff up front, we work in your system, and your team keeps the hiring decision.",
   },
   {
     question: "Can we bring you in for just one search or a short sprint?",
@@ -51,7 +56,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Who do you work with?",
     answer:
-      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too.",
+      "Most often, a founder or CEO, or a hiring manager, People lead or COO running a search on top of their day job. We recruit for healthcare and healthtech teams, and for teams whose recruiter has one search nobody can cover. Series A B2B SaaS teams of 15 to 75 people are where we do our best work, and we partner with growing teams at other stages too.",
   },
   {
     question: "What company stages do you work with?",

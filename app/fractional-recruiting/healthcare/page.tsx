@@ -77,7 +77,7 @@ export default function HealthcareRecruitingPage() {
             The hire holding up your next step, such as a care program launch or a health system rollout. JGR Talent (Just Genius Recruiting) runs that search alongside your team, across clinical care, operations, G&amp;A, engineering, product and go-to-market.
           </p>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-stone-600">
-            For founders, COOs, and People leaders at growing care delivery, digital health,
+            For founders, COOs, People leaders and in-house recruiters at growing care delivery, digital health,
             and healthcare technology companies, especially from early stage through growth.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">

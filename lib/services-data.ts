@@ -27,7 +27,7 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
     name: "Foundational",
     positioning: "Cover one or two priority searches. 90-day initial commitment.",
     bestFor:
-      "Give critical roles a dedicated recruiter, working directly with your founders and hiring managers.",
+      "Give critical roles a dedicated recruiter, working directly with your founders, hiring managers and in-house recruiter.",
     features: [
       "Recruiting strategy",
       "Role intake and calibration",

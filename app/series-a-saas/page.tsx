@@ -100,12 +100,19 @@ export default function SeriesASaasPage() {
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 60 people with no recruiter yet. Any function: sales, customer success, engineering, product, operations or finance.
+            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 75 people with no recruiter yet. Any function: sales, customer success, engineering, product, operations or finance.
           </p>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
-            Seed or Series B? We run this same work for teams at other stages too.{" "}
+            Well-funded Seed ($5M+) or Series B? We run this same work for teams at other stages too.{" "}
             <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">{PRIMARY_CTA_LABEL}</Link>
             {" "}and tell us about the role.
+          </p>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+            Already have a recruiter and one search nobody can cover? Your recruiter keeps the searches they own, and we take that one.{" "}
+            <Link href="/resources/when-to-hire-a-fractional-recruiter" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See when to add a fractional recruiter
+            </Link>
+            .
           </p>
           <div className="mt-8">
             <Button href={PRIMARY_CTA_HREF} size="lg" trackId="series_a_hero_book_hiring_call">

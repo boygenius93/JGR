@@ -105,7 +105,7 @@ export default function HowWeWorkPage() {
             <article className="rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Part-time recruiting partner</p>
               <h3 className="mt-3 text-2xl text-ink">Fractional Partnership</h3>
-              <p className="mt-3 leading-relaxed text-stone-700">For teams with several searches and a gap in coverage. We agree on the searches we&rsquo;ll own and work inside your process. Foundational and Growth begin with a 90-day commitment. You pay for the recruiting work itself, scoped up front.</p>
+              <p className="mt-3 leading-relaxed text-stone-700">For teams with several searches and a gap in coverage, including teams that already have a recruiter. We agree on the searches we&rsquo;ll own and work inside your process. Foundational and Growth begin with a 90-day commitment. You pay for the recruiting work itself, scoped up front.</p>
             </article>
           </div>
         </Container>

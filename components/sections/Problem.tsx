@@ -4,7 +4,7 @@ import { SectionHeader } from "@/components/SectionHeader";
 
 const PAIN_POINTS = [
   "Too many open roles",
-  "Nobody owns recruiting",
+  "One search nobody can cover",
   "Not enough sourcing capacity",
   "Difficult-to-find talent",
   "Hiring managers overwhelmed",

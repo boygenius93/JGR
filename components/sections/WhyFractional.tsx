@@ -41,7 +41,7 @@ export function WhyFractional() {
         <SectionHeader
           eyebrow="How we work"
           title="Hands-on recruiting that works with your team."
-          description="We work with your founders and hiring managers and agree on which searches we’ll own. Here’s how that compares to a pay-per-placement agency or a full-time hire."
+          description="We work with your founders, hiring managers and recruiters and agree on which searches we’ll own. Here’s how that compares to a pay-per-placement agency or a full-time hire."
         />
 
         <div className="mt-10 space-y-4 lg:hidden">

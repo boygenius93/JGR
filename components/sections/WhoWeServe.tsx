@@ -12,7 +12,7 @@ export function WhoWeServe() {
           eyebrow="Who we help"
           heading="h1"
           title="Recruiting that works alongside your team."
-          description="We work with founders, hiring managers, People leads and COOs who are carrying a search on top of their day job. Series A B2B SaaS teams of 15 to 60 people are where we do our best work. We partner with growing teams at other stages too."
+          description="We work with founders, hiring managers, People leads and COOs who are carrying a search on top of their day job, and with teams whose solo recruiter or People generalist has one search nobody can cover. Series A B2B SaaS teams of 15 to 75 people are where we do our best work. We partner with growing teams at other stages too."
         />
         <div className="mt-8">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="who_we_help_hero_book">
@@ -21,32 +21,41 @@ export function WhoWeServe() {
         </div>
 
         <h2 className="mt-14 text-2xl leading-tight text-ink sm:text-3xl">How we can help</h2>
-        <div className="mt-6 grid gap-6 lg:grid-cols-3">
-          <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
+        <div className="mt-6 grid gap-6 md:grid-cols-2">
+          <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">I&rsquo;m making a pivotal hire</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
               Maybe you&rsquo;re hiring your first sales leader or a technical lead. We can help define the role, agree on what good looks like, and run the parts of the search you want to hand off.
             </p>
-            <Link href="/series-a-saas" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/series-a-saas" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See how we help with a critical hire
             </Link>
           </article>
-          <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
+          <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">My team is at capacity</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
               Maybe a founder or hiring manager is running a critical search on top of their day job. We can own that search, while you see the pipeline and make the hiring decision.
             </p>
-            <Link href="/fractional-recruiting" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/fractional-recruiting" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See fractional recruiting
             </Link>
           </article>
-          <article className="rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
+          <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
             <h3 className="text-xl text-ink">We need to fix how we hire</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
               Maybe interview feedback is scattered and every manager uses a different scorecard. We can set up consistent interview stages and scorecards in your ATS while your team keeps running the searches.
             </p>
-            <Link href="/talent-projects#recruiting-ops-example" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+            <Link href="/talent-projects#recruiting-ops-example" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See a recruiting ops example
+            </Link>
+          </article>
+          <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
+            <h3 className="text-xl text-ink">We have a recruiter, and one search nobody can cover.</h3>
+            <p className="mt-3 leading-relaxed text-stone-600">
+              Your recruiter keeps the searches they own, and we take the one nobody can cover. We agree on the handoff up front, and the pipeline stays in your system.
+            </p>
+            <Link href="/resources/when-to-hire-a-fractional-recruiter" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              See when to add a fractional recruiter
             </Link>
           </article>
         </div>
@@ -56,7 +65,7 @@ export function WhoWeServe() {
           <article className="rounded-lg border border-stone-200 bg-ivory p-6">
             <h3 className="text-lg text-ink">Stage</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Series A B2B SaaS teams of 15 to 60 people are where we do our best work. We also partner with growing teams at other stages.
+              Series A B2B SaaS teams of 15 to 75 people are where we do our best work. We also partner with growing teams at other stages.
             </p>
           </article>
           <article className="rounded-lg border border-stone-200 bg-ivory p-6">

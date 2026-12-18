@@ -36,7 +36,7 @@ export function AboutFounders() {
             Meet the co-founders
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
-            We built JGR Talent (Just Genius Recruiting) to work alongside growing teams when a key search gets stuck. We partner with founders, hiring managers, People leaders and COOs who are carrying a search on top of their day job. We can own a critical search, build a shortlist for one role, or help a team get its hiring process in order. Series A B2B SaaS teams of 15 to 60 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout. We&rsquo;ve both recruited from inside growing companies, and we bring that same ownership to the teams we partner with.
+            We built JGR Talent (Just Genius Recruiting) to work alongside growing teams when a key search gets stuck. We partner with founders, hiring managers, People leaders and COOs who are carrying a search on top of their day job. We can own a critical search, build a shortlist for one role, or help a team get its hiring process in order. Series A B2B SaaS teams of 15 to 75 people are where we do our best work, and we partner with growing teams at other stages too. We recruit for healthcare and healthtech teams, from a clinical lead for a new care program to the people behind a health system rollout. We&rsquo;ve both recruited from inside growing companies, and we bring that same ownership to the teams we partner with.
           </p>
         </header>
 
