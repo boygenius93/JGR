@@ -5,6 +5,12 @@ import { TestimonialCard } from "@/components/TestimonialCard";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { TESTIMONIALS } from "@/lib/testimonials-data";
 
+const HOME_TESTIMONIALS = TESTIMONIALS.filter(
+  (testimonial) =>
+    testimonial.name !== "Sav Cole, MS, MBA, LMFT" &&
+    testimonial.name !== "Donesha Gipson",
+);
+
 export function Testimonials() {
   return (
     <section className="bg-ivory py-16 sm:py-24">
@@ -20,8 +26,8 @@ export function Testimonials() {
           title="What people who&rsquo;ve worked with Derek say."
           description="Feedback from hiring managers, recruiting leaders and colleagues Derek has worked with directly."
         />
-        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {TESTIMONIALS.map((testimonial) => (
+        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+          {HOME_TESTIMONIALS.map((testimonial) => (
             <TestimonialCard key={testimonial.name} testimonial={testimonial} />
           ))}
         </div>

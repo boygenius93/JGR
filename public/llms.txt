@@ -1,6 +1,6 @@
 # JGR Talent (Just Genius Recruiting)
 
-> JGR Talent (Just Genius Recruiting) is a fractional recruiting firm that runs recruiting alongside growing teams. JGR Talent works with Series A B2B SaaS teams of 15 to 75 people and with growing teams at other stages too, including well-funded Seed ($5M+) teams. We recruit for healthcare and healthtech teams across clinical care, operations and go-to-market. Tagline: "Hand off what's stuck. We run it alongside your team."
+> JGR Talent (Just Genius Recruiting) is a fractional recruiting firm that runs recruiting alongside growing teams. JGR Talent works with Series A B2B SaaS teams of 15 to 75 people and with growing teams at other stages too, including well-funded Seed teams. We recruit for healthcare and healthtech teams across clinical care, operations and go-to-market. Tagline: "Hand off what's stuck. We run it alongside your team."
 
 JGR Talent is co-founded by Derek Johnson (Co-Founder & Chief Executive Officer) and Simone King (Co-Founder & Chief Operating Officer). We agree up front on what we will own, what your team will decide, and how we will work together. Your team keeps the hiring decision.
 
@@ -10,7 +10,7 @@ How payment works: You pay for the recruiting work itself, scoped up front. The 
 
 - [Fractional Recruiting](https://www.jgrtalent.com/fractional-recruiting): Foundational and Growth fractional partnerships for one or more priority searches, starting with a 90-day commitment.
 - [Talent Projects](https://www.jgrtalent.com/talent-projects): fixed-scope projects, including a fixed-fee Sourcing Sprint for one role (2 to 4 weeks, ending with a shortlist), a Recruiting Audit with a 30/60/90-day plan, ATS setup, interview design and scorecards.
-- [Series A SaaS Teams](https://www.jgrtalent.com/series-a-saas): recruiting for Series A B2B SaaS teams, including teams with no recruiter yet and teams whose solo recruiter has one search nobody can cover, across sales, customer success, engineering, product, operations and finance. Well-funded Seed ($5M+) or Series B teams can use the same work.
+- [Series A SaaS Teams](https://www.jgrtalent.com/series-a-saas): recruiting for Series A B2B SaaS teams, including teams with no recruiter yet and teams whose solo recruiter has one search nobody can cover, across sales, customer success, engineering, product, operations and finance. Well-funded Seed or Series B teams can use the same work.
 - [Healthcare & Healthtech](https://www.jgrtalent.com/fractional-recruiting/healthcare): fractional recruiting for healthcare and healthtech teams across clinical care, operations, go-to-market, engineering and product.
 
 ## Company

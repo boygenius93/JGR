@@ -11,7 +11,7 @@ export function WhoWeServe() {
         <SectionHeader
           eyebrow="Who we help"
           heading="h1"
-          title="Recruiting that works alongside your team."
+          title="Who we work with, and how we help."
           description="Founders, hiring managers, People leads and COOs come to us with a search they can't get to. So do teams whose solo recruiter or People generalist is already at capacity. Much of that work is with Series A B2B SaaS companies of 15 to 75 people, and with growing teams at other stages when the role is clear."
         />
         <div className="mt-8">
@@ -50,9 +50,9 @@ export function WhoWeServe() {
             </Link>
           </article>
           <article className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
-            <h3 className="text-xl text-ink">We have a recruiter, and one search nobody can cover.</h3>
+            <h3 className="text-xl text-ink">We already have a recruiter.</h3>
             <p className="mt-3 leading-relaxed text-stone-600">
-              Your recruiter keeps the searches they own, and we take the one nobody can cover. We agree on the handoff up front, and the pipeline stays in your system.
+              When they are at capacity, we can take the search that still needs an owner. We agree on the handoff before outreach starts, and the work stays in your system.
             </p>
             <Link href="/resources/when-to-hire-a-fractional-recruiter" className="mt-auto inline-flex min-h-11 items-center pt-3 text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               See when to add a fractional recruiter
