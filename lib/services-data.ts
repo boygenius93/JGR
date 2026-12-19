@@ -1,9 +1,7 @@
 /**
  * Structured content for Fractional Recruiting partnerships and fixed-scope
  * Talent Projects. Pricing is intentionally not part of this data. Engagement
- * cost is scoped through conversation, not published on the site. See
- * lib/internal-pricing.ts for the private pricing architecture; that file
- * is never imported by anything client-rendered.
+ * cost is scoped through conversation, not published on the site.
  */
 
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
@@ -51,10 +49,10 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
     bestFor: "For companies actively scaling and hiring across multiple functions.",
     features: [
       "Everything in Foundational",
-      "Weekly hiring-manager and leadership syncs",
+      "Weekly pipeline updates and role calibration",
       "Talent-market mapping",
       "Interview process optimization",
-      "ATS ownership",
+      "Working inside your ATS on the searches you hand off",
       "Compensation-market insight",
       "Employer messaging and outreach strategy",
       "Offer support",
