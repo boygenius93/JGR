@@ -1,9 +1,7 @@
 /**
  * Structured content for Fractional Recruiting partnerships and fixed-scope
  * Talent Projects. Pricing is intentionally not part of this data. Engagement
- * cost is scoped through conversation, not published on the site. See
- * lib/internal-pricing.ts for the private pricing architecture; that file
- * is never imported by anything client-rendered.
+ * cost is scoped through conversation, not published on the site.
  */
 
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
