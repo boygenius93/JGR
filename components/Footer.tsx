@@ -36,6 +36,7 @@ export function Footer() {
       title: "Company",
       links: [
         { label: "About JGR Talent", href: "/about" },
+        { label: "Partners", href: "/partners" },
         { label: "Contact", href: "/contact" },
         ...(LINKEDIN_URL ? [{ label: "LinkedIn", href: LINKEDIN_URL, newTab: true }] : []),
       ],
