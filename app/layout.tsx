@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
+import { Suspense } from "react";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { AnalyticsListener } from "@/components/AnalyticsListener";
+import { AttributionTracker } from "@/components/AttributionTracker";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { SITE_NAME, SITE_URL, DESCRIPTION } from "@/lib/constants";
@@ -91,6 +93,9 @@ export default function RootLayout({
         <Navbar />
         <main id="main-content">{children}</main>
         <Footer />
+        <Suspense fallback={null}>
+          <AttributionTracker />
+        </Suspense>
         <AnalyticsListener />
         <Analytics />
       </body>
