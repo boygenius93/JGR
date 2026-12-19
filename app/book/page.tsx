@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { BOOKING_URL, SITE_URL } from "@/lib/constants";
+import { applyCalendlyPrefill } from "@/lib/booking-prefill";
 import { campaignTags } from "@/lib/campaign-tags";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -57,6 +58,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
   });
   const direct = new URL(BOOKING_URL);
   for (const [key, value] of tags) direct.searchParams.set(key, value);
+  applyCalendlyPrefill(direct, query.help);
   const calendar = new URL(direct);
   const contact = tags.size ? `/contact?${tags}` : "/contact";
   calendar.searchParams.set("embed_domain", new URL(SITE_URL).hostname);

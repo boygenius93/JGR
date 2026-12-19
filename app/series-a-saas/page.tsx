@@ -4,9 +4,13 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Tagline } from "@/components/Tagline";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
-import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { CONTACT_EMAIL, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
+
+// Primary calls on this page are for a Series A SaaS search.
+// The Seed or Series B sentence keeps an untagged /book link so stage is not guessed.
+const SERIES_A_BOOK_HREF = "/book?help=series-a-saas";
 
 export const metadata = buildPageMetadata({
   title: "Series A SaaS Recruiting, Stuck Searches",
@@ -103,7 +107,7 @@ export default function SeriesASaasPage() {
             {" "}and tell us about the role.
           </p>
           <div className="mt-8">
-            <Button href={PRIMARY_CTA_HREF} size="lg" trackId="series_a_hero_book_hiring_call">
+            <Button href={SERIES_A_BOOK_HREF} size="lg" trackId="series_a_hero_book_hiring_call">
               {PRIMARY_CTA_LABEL}
             </Button>
           </div>
@@ -235,7 +239,7 @@ export default function SeriesASaasPage() {
             Name the Series A role that has been sitting open. In 30 minutes, we&rsquo;ll talk through what the hire needs to own and how we&rsquo;d run the search with your founders and hiring managers.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
-            <Button href={PRIMARY_CTA_HREF} variant="inverse" size="lg" trackId="series_a_final_book_hiring_call">
+            <Button href={SERIES_A_BOOK_HREF} variant="inverse" size="lg" trackId="series_a_final_book_hiring_call">
               {PRIMARY_CTA_LABEL}
             </Button>
             <Button href={`mailto:${CONTACT_EMAIL}`} variant="inverse-outline" size="lg" trackId="series_a_final_email">
