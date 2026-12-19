@@ -49,10 +49,10 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
     bestFor: "For companies actively scaling and hiring across multiple functions.",
     features: [
       "Everything in Foundational",
-      "Weekly hiring-manager and leadership syncs",
+      "Weekly pipeline updates and role calibration",
       "Talent-market mapping",
       "Interview process optimization",
-      "ATS ownership",
+      "Working inside your ATS on the searches you hand off",
       "Compensation-market insight",
       "Employer messaging and outreach strategy",
       "Offer support",
