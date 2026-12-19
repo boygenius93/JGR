@@ -4,12 +4,9 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Tagline } from "@/components/Tagline";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
-import { OfferCards } from "@/components/OfferCards";
-import { TestimonialCard } from "@/components/TestimonialCard";
 import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
-import { TESTIMONIALS } from "@/lib/testimonials-data";
 
 export const metadata = buildPageMetadata({
   title: "Series A SaaS Recruiting, Stuck Searches",
@@ -27,59 +24,57 @@ const FAMILIAR = [
   "You're not sure whether the problem is the pipeline, the role or the process.",
 ];
 
-const STEPS = [
+const DELIVERABLES = [
   {
-    title: "Understand.",
-    body: "We learn your business, the hire and where the search is getting stuck.",
+    title: "Brief and scorecard",
+    body: "A calibrated one-page search brief and a screening scorecard before outreach starts.",
   },
   {
-    title: "Calibrate.",
-    body: "We agree on what the hire needs to own, what good looks like, compensation and how you'll interview. You get a one-page search brief and a screening scorecard.",
+    title: "Candidates and why they fit",
+    body: "Outbound-sourced candidates, with context on why each person fits.",
   },
   {
-    title: "Search.",
-    body: "We map the market, reach out to relevant candidates, including people who aren't looking, and screen them against the agreed bar.",
+    title: "A pipeline you can see",
+    body: "Weekly pipeline visibility while your team runs interviews and makes the call.",
+  },
+];
+
+const ENGAGEMENTS = [
+  {
+    title: "Sourcing Sprint",
+    body: "A fixed fee for one role, in 2 to 4 weeks. Built for the sales, customer success, engineering, product, or operations seat a founder is still sourcing around the rest of the week.",
+    href: "/talent-projects/sourcing-sprint",
+    label: "See how a Sourcing Sprint works",
   },
   {
-    title: "Present.",
-    body: "You get curated candidates with context: who we recommend and why they meet the bar. You see the pipeline as it moves.",
+    title: "Fractional Partnership",
+    body: "Foundational or Growth, with a 90-day initial commitment, when the priority SaaS searches need someone running them with your founder or your recruiter.",
+    href: "/fractional-recruiting",
+    label: "Read about fractional partnerships",
   },
   {
-    title: "Decide and close.",
-    body: "Your team runs the interviews and makes every hiring decision. If you want us through the offer, we agree on that up front.",
+    title: "Recruiting Audit",
+    body: "A fixed-scope look at why a SaaS search is slow, delivered as a 30/60/90-day plan your team can run.",
+    href: "/talent-projects/recruiting-audit",
+    label: "See the Recruiting Audit",
   },
 ];
 
 const FAQS: FAQItem[] = [
   {
-    question: "How does pricing work?",
+    question: "Can you work alongside our founders, or alongside a recruiter we already have?",
     answer:
-      "You pay for the recruiting work itself, scoped up front. The Sourcing Sprint and talent projects like the Recruiting Audit are a fixed fee. Fractional Partnerships are a monthly fee and start with a 90-day commitment. We agree on the scope and fee with you before work starts, and we'll walk you through it on the call.",
+      "Both. With no recruiter on the team, we run the search with the founder and the hiring manager. When a solo recruiter is already at capacity, they stay on the searches they are running and we take the open one. We work in your applicant tracking system, or help you set one up.",
   },
   {
-    question: "Do you charge per hire?",
+    question: "How do fixed and monthly scopes work?",
     answer:
-      "No. The fee covers the recruiting work we agree on, and it stays the same whether or not you make a hire.",
+      "You pay for the recruiting work itself, scoped up front. A Sourcing Sprint or a Recruiting Audit is a fixed fee for that piece of work. A Foundational or Growth partnership is a monthly fee with a 90-day initial commitment. Accepting an offer does not add a second charge.",
   },
   {
-    question: "How long does it take?",
+    question: "What does the timeline look like for one stuck search, and for an ongoing partnership?",
     answer:
-      "A Sourcing Sprint runs 2 to 4 weeks and ends with a shortlist. Foundational and Growth partnerships start with a 90-day commitment. Audit timelines are agreed when we scope the work.",
-  },
-  {
-    question: "What does our team still own?",
-    answer:
-      "The hiring decision, always. You run the interviews and decide who gets the offer, unless we agree otherwise. You also keep the scorecards, process and market intel we build together.",
-  },
-  {
-    question: "Who runs this day to day?",
-    answer:
-      "We do, alongside your founders and hiring managers, and alongside your recruiter if you have one. We work in your applicant tracking system, or help you set one up. Your team makes the hiring decision.",
-  },
-  {
-    question: "Can we bring you in for just one search or a short sprint?",
-    answer:
-      "Yes. The Sourcing Sprint covers one role over 2 to 4 weeks and ends with a shortlist. Your team takes it from interviews through offer.",
+      "One stuck search can be a Sourcing Sprint: a single role over 2 to 4 weeks, ending with a shortlist. An ongoing partnership begins with 90 days and covers the priority searches we name with you. If you want a Recruiting Audit first, we set that timeline when we scope the plan.",
   },
 ];
 
@@ -133,30 +128,25 @@ export default function SeriesASaasPage() {
         </Container>
       </section>
 
-      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="how-search-moves">
+      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-you-get-day-one">
         <Container>
-          <h2 id="how-search-moves" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
-            How JGR Talent gets a search moving
+          <h2 id="what-you-get-day-one" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
+            What you get from day one
           </h2>
-          <ol className="mt-8 max-w-3xl space-y-6">
-            {STEPS.map((step, index) => (
-              <li key={step.title} className="flex gap-4">
-                <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink text-sm font-semibold text-ivory">
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+            How a search moves once we start.
+          </p>
+          <ol className="mt-8 grid max-w-5xl gap-6 lg:grid-cols-3">
+            {DELIVERABLES.map((item, index) => (
+              <li key={item.title} className="rounded-lg border border-stone-200 bg-ivory p-6">
+                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink text-sm font-semibold text-ivory">
                   {index + 1}
                 </span>
-                <div>
-                  <h3 className="text-lg text-ink">{step.title}</h3>
-                  <p className="mt-1 leading-relaxed text-stone-600">{step.body}</p>
-                </div>
+                <h3 className="mt-4 text-lg text-ink">{item.title}</h3>
+                <p className="mt-2 leading-relaxed text-stone-600">{item.body}</p>
               </li>
             ))}
           </ol>
-          <p className="mt-8 max-w-3xl leading-relaxed text-stone-700">
-            If the search isn&rsquo;t moving, we&rsquo;ll show you what we&rsquo;re learning and agree on what to change.
-          </p>
-          <p className="mt-3 max-w-3xl leading-relaxed text-stone-700">
-            Your team keeps the hiring decision, and the scorecards, process and market intel stay with you afterward.
-          </p>
         </Container>
       </section>
 
@@ -191,18 +181,27 @@ export default function SeriesASaasPage() {
         </Container>
       </section>
 
-      <section className="border-t border-stone-200 bg-ivory py-14 sm:py-20" aria-labelledby="series-a-proof">
+      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="saas-engagements">
         <Container>
-          <h2 id="series-a-proof" className="text-3xl leading-tight sm:text-4xl">What people who&rsquo;ve worked with Derek say</h2>
+          <h2 id="saas-engagements" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
+            How a SaaS team can bring us in
+          </h2>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+            Match the engagement to the search in front of you.
+          </p>
           <div className="mt-8 grid gap-6 lg:grid-cols-3">
-            {TESTIMONIALS.slice(0, 3).map((testimonial) => (
-              <TestimonialCard key={testimonial.name} testimonial={testimonial} />
+            {ENGAGEMENTS.map((item) => (
+              <article key={item.title} className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6">
+                <h3 className="text-xl leading-snug text-ink">{item.title}</h3>
+                <p className="mt-3 flex-1 leading-relaxed text-stone-600">{item.body}</p>
+                <Link href={item.href} className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                  {item.label}
+                </Link>
+              </article>
             ))}
           </div>
         </Container>
       </section>
-
-      <OfferCards showSecondary={false} />
 
       {/*
         PROOF BLOCK: DISABLED. Enable only after Derek supplies approved client material.
@@ -212,12 +211,17 @@ export default function SeriesASaasPage() {
         [CLIENT LOGOS: optional, only with permission]
       */}
 
-      <section className="border-t border-stone-200 py-14 sm:py-20" aria-labelledby="series-a-faq">
+      <section className="py-14 sm:py-20" aria-labelledby="series-a-faq">
         <Container>
           <h2 id="series-a-faq" className="text-3xl leading-tight sm:text-4xl">Common questions</h2>
           <div className="mt-8 max-w-3xl">
             <FAQAccordion items={FAQS} />
           </div>
+          <p className="mt-6">
+            <Link href="/faq" className="inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+              Read the full FAQ
+            </Link>
+          </p>
         </Container>
       </section>
 
@@ -228,7 +232,7 @@ export default function SeriesASaasPage() {
             Bring us the role that&rsquo;s stuck.
           </h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-300">
-            Tell us about the search that keeps landing back on your calendar. In 30 minutes, we&rsquo;ll talk through what the hire needs to own, where the search is stuck, and how we&rsquo;d run it with you.
+            Name the Series A role that has been sitting open. In 30 minutes, we&rsquo;ll talk through what the hire needs to own and how we&rsquo;d run the search with your founders and hiring managers.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <Button href={PRIMARY_CTA_HREF} variant="inverse" size="lg" trackId="series_a_final_book_hiring_call">

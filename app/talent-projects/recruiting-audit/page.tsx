@@ -166,8 +166,8 @@ export default function RecruitingAuditPage() {
 
       <CTASection
         bookHref="/book?help=operations"
-        heading="Tell us what you’d like the audit to look at."
-        body="Bring one thing you’d like to fix: your ATS, interview stages, scorecards or a slow funnel. In 30 minutes, we’ll talk through what a project would cover and what your team keeps."
+        heading="See if an audit should come first."
+        body="Bring the part of hiring that feels slowest. In 30 minutes, we’ll look at where candidates are stalling and whether an audit is the right first step."
       />
     </>
   );

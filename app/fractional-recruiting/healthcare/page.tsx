@@ -3,7 +3,6 @@ import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { CTASection } from "@/components/CTASection";
-import { OfferCards } from "@/components/OfferCards";
 import { TestimonialCard } from "@/components/TestimonialCard";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
@@ -13,6 +12,27 @@ import { TESTIMONIALS } from "@/lib/testimonials-data";
 const HEALTHCARE_TESTIMONIALS = TESTIMONIALS.filter(
   (item) => item.company === "Cartwheel" || item.company === "Hazel Health",
 );
+
+const HEALTHCARE_ENGAGEMENTS = [
+  {
+    title: "Sourcing Sprint",
+    body: "One clinical, care-ops, or health-system role, on a fixed fee, finished in 2 to 4 weeks. Your clinical and operating leaders get a shortlist they can interview.",
+    href: "/talent-projects/sourcing-sprint",
+    label: "How the Sourcing Sprint works",
+  },
+  {
+    title: "Fractional Partnership",
+    body: "A Foundational or Growth Fractional Partnership, opened with a 90-day initial commitment, for clinical, care-ops, and health-system searches that need one owner across the slate.",
+    href: "/fractional-recruiting",
+    label: "See ongoing fractional recruiting",
+  },
+  {
+    title: "Recruiting Audit",
+    body: "A fixed-scope Recruiting Audit that closes with a 30/60/90-day plan for credentialing steps, interviewer handoffs, and care-ops capacity.",
+    href: "/talent-projects/recruiting-audit",
+    label: "See what the Recruiting Audit covers",
+  },
+];
 
 export const metadata = buildPageMetadata({
   title: "Healthcare & Healthtech Recruiting",
@@ -126,7 +146,27 @@ export default function HealthcareRecruitingPage() {
         </Container>
       </section>
 
-      <OfferCards heading="Three ways to work with JGR Talent" />
+      <section className="py-14 sm:py-20" aria-labelledby="healthcare-engagements">
+        <Container>
+          <h2 id="healthcare-engagements" className="max-w-3xl text-3xl leading-tight text-ink sm:text-4xl">
+            Engagements for clinical, care-ops, and health-system roles
+          </h2>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-700">
+            Choose the engagement that fits the hire a care team is waiting on.
+          </p>
+          <div className="mt-8 grid gap-6 lg:grid-cols-3">
+            {HEALTHCARE_ENGAGEMENTS.map((item) => (
+              <article key={item.title} className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6">
+                <h3 className="text-xl leading-snug text-ink">{item.title}</h3>
+                <p className="mt-3 flex-1 leading-relaxed text-stone-700">{item.body}</p>
+                <Link href={item.href} className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+                  {item.label}
+                </Link>
+              </article>
+            ))}
+          </div>
+        </Container>
+      </section>
 
       <section className="border-t border-stone-200 py-14 sm:py-20" aria-labelledby="who-youll-work-with">
         <Container>
@@ -157,7 +197,7 @@ export default function HealthcareRecruitingPage() {
       <section className="border-t border-stone-200 bg-ivory py-14 sm:py-20" aria-labelledby="healthcare-proof">
         <Container>
           <h2 id="healthcare-proof" className="text-3xl leading-tight sm:text-4xl">What people who&rsquo;ve worked with Derek say</h2>
-          <div className="mt-8 grid gap-6 lg:grid-cols-2">
+          <div className="mt-8 grid gap-6 sm:grid-cols-2">
             {HEALTHCARE_TESTIMONIALS.map((testimonial) => (
               <TestimonialCard key={testimonial.name} testimonial={testimonial} />
             ))}
