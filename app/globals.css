@@ -4,10 +4,10 @@
 
 :root {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
-  --motion-duration: 0.68s;
-  --motion-rise: 28px;
-  --motion-stagger: 95ms;
+  --ease-editorial: cubic-bezier(0.16, 1, 0.3, 1);
+  --motion-duration: 0.82s;
+  --motion-rise: 40px;
+  --motion-stagger: 115ms;
 }
 
 @layer base {
@@ -78,27 +78,37 @@
 */
 
 @keyframes hero-rise {
-  from { transform: translateY(18px); }
+  from { transform: translateY(28px); }
   to { transform: translateY(0); }
 }
 
 @keyframes hero-in {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(30px) scale(0.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.hero-rise,
+.hero-in {
+  transform-origin: center top;
 }
 
 .hero-rise {
-  animation: hero-rise 0.62s var(--ease-editorial) both;
+  animation: hero-rise 0.78s var(--ease-editorial) both;
 }
 
 .hero-in {
-  animation: hero-in 0.62s var(--ease-editorial) both;
+  animation: hero-in 0.78s var(--ease-editorial) both;
 }
 
-.hero-d1 { animation-delay: 80ms; }
-.hero-d2 { animation-delay: 150ms; }
-.hero-d3 { animation-delay: 220ms; }
-.hero-d4 { animation-delay: 290ms; }
+.hero-d1 { animation-delay: 100ms; }
+.hero-d2 { animation-delay: 190ms; }
+.hero-d3 { animation-delay: 280ms; }
+.hero-d4 { animation-delay: 370ms; }
+
+.reveal,
+.stagger > * {
+  transform-origin: center top;
+}
 
 @media (prefers-reduced-motion: no-preference) {
   .reveal.is-ready {
@@ -108,18 +118,18 @@
 
   .reveal.is-wait {
     opacity: 0;
-    transform: translateY(var(--motion-rise));
+    transform: translateY(var(--motion-rise)) scale(0.975);
   }
 
   .reveal.is-in {
     opacity: 1;
-    transform: none;
+    transform: translateY(0) scale(1);
   }
 
   .stagger.is-ready > * {
     transition:
-      opacity 0.62s var(--ease-editorial),
-      transform 0.62s var(--ease-editorial),
+      opacity 0.76s var(--ease-editorial),
+      transform 0.76s var(--ease-editorial),
       border-color 180ms var(--ease-editorial),
       box-shadow 180ms var(--ease-editorial),
       background-color 180ms var(--ease-editorial),
@@ -128,21 +138,30 @@
 
   .stagger.is-wait > * {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(34px) scale(0.97);
   }
 
   .stagger.is-in > * {
     opacity: 1;
-    transform: none;
+    transform: translateY(0) scale(1);
   }
 
   .stagger.is-in > :nth-child(2) { transition-delay: var(--motion-stagger); }
   .stagger.is-in > :nth-child(3) { transition-delay: calc(var(--motion-stagger) * 2); }
   .stagger.is-in > :nth-child(4) { transition-delay: calc(var(--motion-stagger) * 3); }
   .stagger.is-in > :nth-child(5) { transition-delay: calc(var(--motion-stagger) * 4); }
-  .stagger.is-in > :nth-child(n + 6) { transition-delay: 420ms; }
+  .stagger.is-in > :nth-child(n + 6) { transition-delay: 520ms; }
 
-  .stagger.is-in > :hover {
+  /* After the entrance, hover and press settle quickly instead of
+     waiting on the stagger delay. */
+  .stagger.is-settled > *,
+  .stagger.is-settled > :nth-child(n) {
+    transition-duration: 180ms;
+    transition-delay: 0ms;
+  }
+
+  .stagger.is-in > :hover,
+  .stagger.is-in > :active {
     transition-delay: 0ms;
   }
 }
@@ -170,7 +189,14 @@
   border-color: #4536d9;
 }
 
-@media (prefers-reduced-motion: no-preference) {
+.scroll-progress {
+  background-color: #4536d9;
+  transform: scaleX(0);
+  transform-origin: left;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) and (hover: hover) and (pointer: fine) {
   .btn-motion:hover {
     transform: translateY(-1px);
     box-shadow: 0 8px 18px -12px rgba(21, 22, 26, 0.4);
@@ -181,21 +207,11 @@
     box-shadow: 0 10px 22px -12px rgba(69, 54, 217, 0.55);
   }
 
-  .btn-motion:active {
-    transform: translateY(0);
-    box-shadow: none;
-  }
-
-  .btn-motion:disabled,
-  .btn-motion:disabled:hover {
-    transform: none;
-    box-shadow: none;
-  }
-
   .card-link:hover,
   .stagger.is-in > .card-link:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 2px 4px rgba(21, 22, 26, 0.05), 0 16px 36px -18px rgba(69, 54, 217, 0.38);
+    transform: translateY(-3px);
+    border-color: #4536d9;
+    box-shadow: 0 2px 4px rgba(21, 22, 26, 0.06), 0 18px 40px -16px rgba(69, 54, 217, 0.42);
   }
 
   .nudge-arrow [data-arrow] {
@@ -205,7 +221,22 @@
 
   .nudge-arrow:hover [data-arrow],
   .nudge-arrow:focus-visible [data-arrow] {
-    transform: translateX(3px);
+    transform: translateX(4px);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn-motion:active,
+  .card-link:active,
+  .stagger.is-in > .card-link:active {
+    transform: scale(0.98);
+  }
+
+  .btn-motion:disabled,
+  .btn-motion:disabled:hover,
+  .btn-motion:disabled:active {
+    transform: none;
+    box-shadow: none;
   }
 }
 
@@ -222,11 +253,17 @@
   .btn-motion:active,
   .card-link,
   .card-link:hover,
+  .card-link:active,
   .card-tint,
-  .nudge-arrow [data-arrow] {
+  .nudge-arrow [data-arrow],
+  .scroll-progress {
     animation: none !important;
     transition: none !important;
     opacity: 1 !important;
     transform: none !important;
+  }
+
+  .scroll-progress {
+    display: none !important;
   }
 }

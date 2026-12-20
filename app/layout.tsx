@@ -6,6 +6,7 @@ import { AnalyticsListener } from "@/components/AnalyticsListener";
 import { AttributionTracker } from "@/components/AttributionTracker";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
+import { ScrollProgress } from "@/components/ScrollProgress";
 import { SITE_NAME, SITE_URL, DESCRIPTION } from "@/lib/constants";
 import { ORGANIZATION_JSON_LD } from "@/lib/organization-json";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/metadata";
@@ -91,6 +92,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         <Navbar />
+        <ScrollProgress />
         <main id="main-content">{children}</main>
         <Footer />
         <Suspense fallback={null}>

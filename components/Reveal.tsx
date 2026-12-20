@@ -14,12 +14,24 @@ import { cn } from "@/lib/utils";
  */
 type Phase = "idle" | "wait" | "in";
 
+function settleDelayMs() {
+  const raw = getComputedStyle(document.documentElement).getPropertyValue("--motion-duration").trim();
+  const n = parseFloat(raw);
+  const duration = Number.isFinite(n) ? (raw.endsWith("ms") ? n : n * 1000) : 820;
+  // Longest stagger child (520ms) plus the section rise, then a small buffer
+  // so clearing the delay cannot interrupt an entrance that is still running.
+  return duration + 520 + 80;
+}
+
 function useReveal<T extends HTMLElement>() {
   const ref = useRef<T>(null);
   const [phase, setPhase] = useState<Phase>("idle");
   // Transitions turn on only after the hidden state has painted, so arming
   // an off-screen group does not fade it out before the visitor arrives.
   const [ready, setReady] = useState(false);
+  // Drops the entrance delay once the rise has finished, so a later hover
+  // or tap does not wait on the stagger.
+  const [settled, setSettled] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
@@ -28,13 +40,25 @@ function useReveal<T extends HTMLElement>() {
     let alive = true;
     let outerFrame = 0;
     let innerFrame = 0;
+    let settleTimer = 0;
+    let finished = false;
     const go = (next: Phase) => {
       if (alive) setPhase(next);
+    };
+    const markSettled = (delay: number) => {
+      if (delay <= 0) {
+        if (alive) setSettled(true);
+        return;
+      }
+      settleTimer = window.setTimeout(() => {
+        if (alive) setSettled(true);
+      }, delay);
     };
 
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce || typeof IntersectionObserver === "undefined") {
       go("in");
+      markSettled(0);
       return () => {
         alive = false;
       };
@@ -47,6 +71,7 @@ function useReveal<T extends HTMLElement>() {
     // cannot finish its entrance before the visitor scrolls it into view.
     if (rect.top < vh * 0.9 && rect.bottom > 0) {
       go("in");
+      markSettled(0);
       return () => {
         alive = false;
       };
@@ -61,9 +86,12 @@ function useReveal<T extends HTMLElement>() {
 
     let observer: IntersectionObserver;
     const finish = () => {
+      if (finished) return;
+      finished = true;
       go("in");
       observer.disconnect();
       window.removeEventListener("scroll", onScroll);
+      markSettled(settleDelayMs());
     };
     // A fast scroll can move a section from below the root to fully above it
     // without the intersection ratio crossing a threshold, so the observer
@@ -82,7 +110,7 @@ function useReveal<T extends HTMLElement>() {
         });
         if (shouldReveal) finish();
       },
-      { threshold: 0.01, rootMargin: "0px 0px -10% 0px" },
+      { threshold: 0.01, rootMargin: "0px 0px -12% 0px" },
     );
     observer.observe(el);
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -92,12 +120,13 @@ function useReveal<T extends HTMLElement>() {
       alive = false;
       cancelAnimationFrame(outerFrame);
       cancelAnimationFrame(innerFrame);
+      window.clearTimeout(settleTimer);
       observer.disconnect();
       window.removeEventListener("scroll", onScroll);
     };
   }, []);
 
-  return { ref, phase, ready };
+  return { ref, phase, ready, settled };
 }
 
 function phaseClass(phase: Phase) {
@@ -113,9 +142,9 @@ export function Reveal({
   children: ReactNode;
   className?: string;
 }) {
-  const { ref, phase, ready } = useReveal<HTMLDivElement>();
+  const { ref, phase, ready, settled } = useReveal<HTMLDivElement>();
   return (
-    <div ref={ref} className={cn("reveal", phaseClass(phase), ready && "is-ready", className)}>
+    <div ref={ref} className={cn("reveal", phaseClass(phase), ready && "is-ready", settled && "is-settled", className)}>
       {children}
     </div>
   );
@@ -132,8 +161,8 @@ export function Stagger({
   className?: string;
   as?: StaggerTag;
 }) {
-  const { ref, phase, ready } = useReveal<HTMLElement>();
-  const classes = cn("stagger", phaseClass(phase), ready && "is-ready", className);
+  const { ref, phase, ready, settled } = useReveal<HTMLElement>();
+  const classes = cn("stagger", phaseClass(phase), ready && "is-ready", settled && "is-settled", className);
 
   if (as === "ol") {
     return (
