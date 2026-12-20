@@ -4,6 +4,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { AnalyticsListener } from "@/components/AnalyticsListener";
 import { AttributionTracker } from "@/components/AttributionTracker";
+import { LinkedInInsightTag } from "@/components/LinkedInInsightTag";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollProgress } from "@/components/ScrollProgress";
@@ -100,6 +101,7 @@ export default function RootLayout({
         </Suspense>
         <AnalyticsListener />
         <Analytics />
+        <LinkedInInsightTag />
       </body>
     </html>
   );
