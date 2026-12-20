@@ -7,14 +7,12 @@ import { cn } from "@/lib/utils";
  * Scroll reveal that stays readable without JavaScript.
  *
  * Server HTML and the first client render are fully visible (`idle`).
- * After hydration, off-screen groups are armed (`is-wait`) and fade in once
- * as they near the viewport. Anything already on screen is marked shown
- * without first hiding it, so there is no blank flash. Reduced motion and a
- * missing IntersectionObserver skip straight to shown.
+ * After hydration, groups below the initial viewport are armed (`is-wait`)
+ * and fade in once they scroll into view. Anything already on screen is
+ * marked shown without first hiding it, so there is no blank flash.
+ * Reduced motion and a missing IntersectionObserver skip straight to shown.
  */
 type Phase = "idle" | "wait" | "in";
-
-const LOOKAHEAD = 0.15;
 
 function useReveal<T extends HTMLElement>() {
   const ref = useRef<T>(null);
@@ -44,8 +42,10 @@ function useReveal<T extends HTMLElement>() {
 
     const vh = window.innerHeight || document.documentElement.clientHeight || 1;
     const rect = el.getBoundingClientRect();
-    const lookahead = vh * LOOKAHEAD;
-    if (rect.top <= vh + lookahead && rect.bottom >= 0) {
+    // Only groups already inside the initial viewport start shown. Anything
+    // whose top is at 90% of the viewport or lower waits, so a section
+    // cannot finish its entrance before the visitor scrolls it into view.
+    if (rect.top < vh * 0.9 && rect.bottom > 0) {
       go("in");
       return () => {
         alive = false;
@@ -59,22 +59,41 @@ function useReveal<T extends HTMLElement>() {
       });
     });
 
-    const observer = new IntersectionObserver(
+    let observer: IntersectionObserver;
+    const finish = () => {
+      go("in");
+      observer.disconnect();
+      window.removeEventListener("scroll", onScroll);
+    };
+    // A fast scroll can move a section from below the root to fully above it
+    // without the intersection ratio crossing a threshold, so the observer
+    // never fires. The scroll listener catches that miss. The observer still
+    // reveals on the way in, and also reveals immediately when a callback
+    // reports the section is already above the viewport.
+    const onScroll = () => {
+      if (!alive) return;
+      if (el.getBoundingClientRect().top < 0) finish();
+    };
+    observer = new IntersectionObserver(
       (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          go("in");
-          observer.disconnect();
-        }
+        const shouldReveal = entries.some((entry) => {
+          if (entry.boundingClientRect.top < 0) return true;
+          return entry.isIntersecting;
+        });
+        if (shouldReveal) finish();
       },
-      { threshold: 0.01, rootMargin: "0px 0px 15% 0px" },
+      { threshold: 0.01, rootMargin: "0px 0px -10% 0px" },
     );
     observer.observe(el);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
 
     return () => {
       alive = false;
       cancelAnimationFrame(outerFrame);
       cancelAnimationFrame(innerFrame);
       observer.disconnect();
+      window.removeEventListener("scroll", onScroll);
     };
   }, []);
 

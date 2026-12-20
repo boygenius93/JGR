@@ -5,9 +5,9 @@
 :root {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
-  --motion-duration: 520ms;
-  --motion-rise: 16px;
-  --motion-stagger: 70ms;
+  --motion-duration: 0.68s;
+  --motion-rise: 28px;
+  --motion-stagger: 95ms;
 }
 
 @layer base {
@@ -78,27 +78,27 @@
 */
 
 @keyframes hero-rise {
-  from { transform: translateY(12px); }
+  from { transform: translateY(18px); }
   to { transform: translateY(0); }
 }
 
 @keyframes hero-in {
-  from { opacity: 0; transform: translateY(14px); }
+  from { opacity: 0; transform: translateY(20px); }
   to { opacity: 1; transform: translateY(0); }
 }
 
 .hero-rise {
-  animation: hero-rise 450ms var(--ease-editorial) both;
+  animation: hero-rise 0.62s var(--ease-editorial) both;
 }
 
 .hero-in {
-  animation: hero-in 450ms var(--ease-editorial) both;
+  animation: hero-in 0.62s var(--ease-editorial) both;
 }
 
-.hero-d1 { animation-delay: 40ms; }
-.hero-d2 { animation-delay: 70ms; }
-.hero-d3 { animation-delay: 100ms; }
-.hero-d4 { animation-delay: 130ms; }
+.hero-d1 { animation-delay: 80ms; }
+.hero-d2 { animation-delay: 150ms; }
+.hero-d3 { animation-delay: 220ms; }
+.hero-d4 { animation-delay: 290ms; }
 
 @media (prefers-reduced-motion: no-preference) {
   .reveal.is-ready {
@@ -118,8 +118,8 @@
 
   .stagger.is-ready > * {
     transition:
-      opacity 500ms var(--ease-editorial),
-      transform 500ms var(--ease-editorial),
+      opacity 0.62s var(--ease-editorial),
+      transform 0.62s var(--ease-editorial),
       border-color 180ms var(--ease-editorial),
       box-shadow 180ms var(--ease-editorial),
       background-color 180ms var(--ease-editorial),
@@ -128,7 +128,7 @@
 
   .stagger.is-wait > * {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(24px);
   }
 
   .stagger.is-in > * {
@@ -140,7 +140,7 @@
   .stagger.is-in > :nth-child(3) { transition-delay: calc(var(--motion-stagger) * 2); }
   .stagger.is-in > :nth-child(4) { transition-delay: calc(var(--motion-stagger) * 3); }
   .stagger.is-in > :nth-child(5) { transition-delay: calc(var(--motion-stagger) * 4); }
-  .stagger.is-in > :nth-child(n + 6) { transition-delay: 320ms; }
+  .stagger.is-in > :nth-child(n + 6) { transition-delay: 420ms; }
 
   .stagger.is-in > :hover {
     transition-delay: 0ms;
