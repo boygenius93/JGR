@@ -60,7 +60,7 @@ export default function JobsPage() {
                           {role.compensation && <><span aria-hidden="true"> · </span><span className="sr-only">. Pay: </span>{role.compensation}</>}
                         </p>
                       </div>
-                      <a href={role.applicationUrl} aria-label={`Apply for ${role.title}${role.employer ? ` at ${role.employer}` : ""}`} className="inline-flex min-h-11 shrink-0 items-center justify-center self-stretch rounded-md bg-accent px-5 py-3 font-semibold text-white hover:bg-accent-dim focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:self-center">
+                      <a href={role.applicationUrl} aria-label={`Apply for ${role.title}${role.employer ? ` at ${role.employer}` : ""}`} className="btn-motion inline-flex min-h-11 shrink-0 items-center justify-center self-stretch rounded-md bg-accent px-5 py-3 font-semibold text-white hover:bg-accent-dim focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent sm:self-center">
                         Apply <span aria-hidden="true" className="ml-2">↗</span>
                       </a>
                     </article>

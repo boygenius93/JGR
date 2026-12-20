@@ -50,7 +50,7 @@ const config: Config = {
         raised: "0 2px 4px rgba(21,22,26,0.06), 0 16px 40px -12px rgba(21,22,26,0.14)",
       },
       transitionTimingFunction: {
-        editorial: "cubic-bezier(0.22, 1, 0.36, 1)",
+        editorial: "cubic-bezier(0.16, 1, 0.3, 1)",
       },
     },
   },
