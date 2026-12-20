@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { campaignTags } from "@/lib/campaign-tags";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -61,13 +62,13 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
       <section className="border-b border-stone-200 bg-ivory py-14 sm:py-20">
         <Container className="grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)] lg:items-start">
           <div>
-            <p className="eyebrow">A free worksheet for founders</p>
-            <h1 className="mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">Define your first sales hire.</h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
+            <p className="eyebrow hero-in">A free worksheet for founders</p>
+            <h1 className="hero-rise hero-d1 mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">Define your first sales hire.</h1>
+            <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
               Before you write the job description, look at the last three deals you closed. Where did the deal need you personally? Use five questions to decide what your first account executive should own by day 90 and what candidates need to show in interviews.
             </p>
-            <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
-              <a className="inline-flex min-h-11 items-center rounded-md bg-accent px-5 text-sm font-semibold text-ivory hover:bg-accent-dim" href="/resources/jgr-assets/First-Sales-Hire-Worksheet.pdf" download>
+            <div className="hero-in hero-d3 mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+              <a className="btn-motion inline-flex min-h-11 items-center rounded-md bg-accent px-5 text-sm font-semibold text-ivory hover:bg-accent-dim" href="/resources/jgr-assets/First-Sales-Hire-Worksheet.pdf" download>
                 Download the fillable worksheet (PDF)
               </a>
               <Link href="#worksheet" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
@@ -76,7 +77,7 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
             </div>
             <p className="mt-4 text-sm leading-relaxed text-stone-600">Open the downloaded PDF in a reader to type and save your answers, or print a blank copy.</p>
           </div>
-          <aside className="rounded-lg border border-stone-200 bg-ivory-alt p-6">
+          <aside className="card-tint hero-rise hero-d4 rounded-lg border border-stone-200 bg-ivory-alt p-6">
             <p className="eyebrow">A useful test</p>
             <h2 className="mt-3 text-2xl leading-snug text-ink">By day 90, this person can take ___ off my calendar.</h2>
             <p className="mt-3 leading-relaxed text-stone-600">If you and your co-founder fill in that blank differently, start there.</p>
@@ -86,20 +87,23 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
 
       <section id="worksheet" className="scroll-mt-24 py-14 sm:py-20" aria-labelledby="questions">
         <Container>
-          <p className="eyebrow">The five questions</p>
-          <h2 id="questions" className="mt-4 max-w-2xl text-3xl leading-tight sm:text-4xl">Your first sales hire&rsquo;s mandate</h2>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">Bring three recent deals and work through these questions with your co-founder. Keep your notes in your own document.</p>
-          <ol className="mt-8 max-w-3xl space-y-4">
+          <Reveal>
+            <p className="eyebrow">The five questions</p>
+            <h2 id="questions" className="mt-4 max-w-2xl text-3xl leading-tight sm:text-4xl">Your first sales hire&rsquo;s mandate</h2>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">Bring three recent deals and work through these questions with your co-founder. Keep your notes in your own document.</p>
+          </Reveal>
+          <Stagger as="ol" className="mt-8 max-w-3xl space-y-4">
             {QUESTIONS.map((question, index) => (
-              <li key={question} className="flex gap-4 rounded-lg border border-stone-200 bg-ivory p-5">
+              <li key={question} className="card-tint flex gap-4 rounded-lg border border-stone-200 bg-ivory p-5">
                 <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-ink text-sm font-semibold text-ivory">{index + 1}</span>
                 <p className="leading-relaxed text-stone-700">{question}</p>
               </li>
             ))}
-          </ol>
+          </Stagger>
         </Container>
       </section>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="next">
         <Container>
           <div className="max-w-3xl rounded-lg border border-[#d8d2fa] bg-accent-soft p-6 sm:p-8">
@@ -115,6 +119,7 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
           </div>
         </Container>
       </section>
+      </Reveal>
     </>
   );
 }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -41,23 +42,23 @@ export default function HowWeWorkPage() {
       <section className="border-b border-stone-200 bg-ivory py-14 sm:py-20">
         <Container className="grid gap-8 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,0.8fr)] lg:items-start">
           <div>
-            <p className="eyebrow">JGR Talent (Just Genius Recruiting)</p>
-            <h1 className="mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
+            <p className="eyebrow hero-in">JGR Talent (Just Genius Recruiting)</p>
+            <h1 className="hero-rise hero-d1 mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
               What we take off your plate. What stays with your team.
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
+            <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
               When a priority hire needs more attention than your team can give it, we can run that search or take on several alongside your existing team.
             </p>
-            <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
+            <div className="hero-in hero-d3 mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center">
               <Link href="#saas-first-two-weeks" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                 See a two-week example
               </Link>
-              <a className="inline-flex min-h-11 items-center rounded-md bg-accent px-5 text-sm font-semibold text-ivory hover:bg-accent-dim" href="/resources/jgr-assets/How-We-Work.pdf" download>
+              <a className="btn-motion inline-flex min-h-11 items-center rounded-md bg-accent px-5 text-sm font-semibold text-ivory hover:bg-accent-dim" href="/resources/jgr-assets/How-We-Work.pdf" download>
                 Download the one-page overview (PDF)
               </a>
             </div>
           </div>
-          <aside className="rounded-lg border border-stone-200 bg-ivory-alt p-6">
+          <aside className="card-tint hero-rise hero-d4 rounded-lg border border-stone-200 bg-ivory-alt p-6">
             <p className="eyebrow">Start with the hire</p>
             <h2 className="mt-3 text-2xl leading-snug text-ink">What needs to come off your plate?</h2>
             <p className="mt-3 leading-relaxed text-stone-600">
@@ -69,98 +70,111 @@ export default function HowWeWorkPage() {
 
       <section className="bg-ivory-alt py-14 sm:py-20" aria-labelledby="difference">
         <Container>
-          <h2 id="difference" className="max-w-2xl text-3xl leading-tight text-ink sm:text-4xl">We take on the work behind the hire.</h2>
-          <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
+          <Reveal>
+            <h2 id="difference" className="max-w-2xl text-3xl leading-tight text-ink sm:text-4xl">We take on the work behind the hire.</h2>
+            <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">
             We start with what the hire needs to do. Then we agree with your team on what we&rsquo;ll own, what you&rsquo;ll decide, and how you&rsquo;ll know the search is progressing.
-          </p>
-          <div className="mt-8 grid gap-6 md:grid-cols-3">
-            <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
+            </p>
+          </Reveal>
+          <Stagger className="mt-8 grid gap-6 md:grid-cols-3">
+            <div className="card-tint rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
               <h3 className="text-lg text-ink">Define the role</h3>
               <p className="mt-2 leading-relaxed text-stone-700">Get clear on what the hire needs to own and what candidates should show in interviews.</p>
             </div>
-            <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
+            <div className="card-tint rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
               <h3 className="text-lg text-ink">Run the work</h3>
               <p className="mt-2 leading-relaxed text-stone-700">We can source, screen, coordinate interviews, and help close the offer.</p>
             </div>
-            <div className="rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
+            <div className="card-tint rounded-md border-t-[3px] border-accent bg-ivory px-5 pb-4 pt-5">
               <h3 className="text-lg text-ink">Keep your process</h3>
               <p className="mt-2 leading-relaxed text-stone-700">Your team makes the hiring decision and keeps the scorecard, process, and records you build together.</p>
             </div>
-          </div>
+          </Stagger>
         </Container>
       </section>
 
       <section id="offers" className="scroll-mt-24 py-14 sm:py-20" aria-labelledby="offers-title">
         <Container>
-          <p className="eyebrow">Two ways to work together</p>
-          <h2 id="offers-title" className="mt-4 max-w-2xl text-3xl leading-tight sm:text-4xl">A focused project or ongoing recruiting support.</h2>
-          <div className="mt-8 grid gap-6 lg:grid-cols-2">
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+          <Reveal>
+            <p className="eyebrow">Two ways to work together</p>
+            <h2 id="offers-title" className="mt-4 max-w-2xl text-3xl leading-tight sm:text-4xl">A focused project or ongoing recruiting support.</h2>
+          </Reveal>
+          <Stagger className="mt-8 grid gap-6 lg:grid-cols-2">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Defined project</p>
               <h3 className="mt-3 text-2xl text-ink">Talent Project</h3>
               <p className="mt-3 leading-relaxed text-stone-700">Need a shortlist for one role, help setting up your ATS, or a better interview process? We can take on a defined project without an ongoing commitment.</p>
               <p className="mt-3 leading-relaxed text-stone-700">A sourcing sprint ends when we present candidates. If you want us to run the search through offer, we scope that separately.</p>
               <Link href="/talent-projects" className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4">See Talent Projects</Link>
             </article>
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Part-time recruiting partner</p>
               <h3 className="mt-3 text-2xl text-ink">Fractional Partnership</h3>
               <p className="mt-3 leading-relaxed text-stone-700">For teams with several searches and a gap in coverage, including teams that already have a recruiter. We agree on the searches we&rsquo;ll own and work inside your process. Foundational and Growth begin with a 90-day commitment. You pay for the recruiting work itself, scoped up front.</p>
             </article>
-          </div>
+          </Stagger>
         </Container>
       </section>
 
       <section id="saas-first-two-weeks" className="scroll-mt-24 border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="saas-first-two-weeks-title">
         <Container>
-          <p className="eyebrow">Illustrative SaaS example</p>
-          <h2 id="saas-first-two-weeks-title" className="mt-4 max-w-3xl text-3xl leading-tight sm:text-4xl">The first two weeks of a platform engineering search</h2>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-stone-700">
-            A B2B SaaS team is preparing for a release, but its engineering lead is still the only person who can own the infrastructure migration. The team hands JGR Talent the platform engineer search. Engineering owns the technical interviews and the hiring decision.
-          </p>
-          <div className="mt-8 grid gap-6 lg:grid-cols-2">
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+          <Reveal>
+            <p className="eyebrow">Illustrative SaaS example</p>
+            <h2 id="saas-first-two-weeks-title" className="mt-4 max-w-3xl text-3xl leading-tight sm:text-4xl">The first two weeks of a platform engineering search</h2>
+            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-stone-700">
+            A B2B SaaS team is preparing for a release, but its engineering lead is still the only person who can own the infrastructure migration. The team hands JGR Talent the platform engineer search.             Engineering owns the technical interviews and the hiring decision.
+            </p>
+          </Reveal>
+          <Stagger className="mt-8 grid gap-6 lg:grid-cols-2">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Week 1</p>
               <h3 className="mt-3 text-xl text-ink">Define what the engineer needs to own</h3>
               <p className="mt-3 leading-relaxed text-stone-700">You bring the release milestone, the current job brief, and the engineering lead. Together we define what the new hire needs to take over in the first 90 days and separate production experience from preferences about specific tools.</p>
               <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> a one-page search brief and a screening scorecard built around evidence, such as how a candidate planned a migration or handled a risky rollout.</p>
             </article>
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Week 2</p>
               <h3 className="mt-3 text-xl text-ink">Start outreach and review the trade-offs</h3>
               <p className="mt-3 leading-relaxed text-stone-700">JGR Talent starts sourcing and screening. We review what candidates are responding to and where the brief might be too narrow. For example, if strong candidates have led similar migrations on a different stack, we decide together whether that tooling requirement can flex.</p>
               <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> a shared pipeline view and a short update on outreach, early screening signals, and any decisions that could improve the search.</p>
             </article>
-          </div>
-          <p className="mt-6 text-sm leading-relaxed text-stone-600">This example is hypothetical. Timing and deliverables depend on the scope we agree on.</p>
+          </Stagger>
+          <Reveal>
+            <p className="mt-6 text-sm leading-relaxed text-stone-600">This example is hypothetical. Timing and deliverables depend on the scope we agree on.</p>
+          </Reveal>
         </Container>
       </section>
 
       <section id="first-two-weeks" className="scroll-mt-24 py-14 sm:py-20" aria-labelledby="first-two-weeks-title">
         <Container>
-          <p className="eyebrow">Illustrative example</p>
-          <h2 id="first-two-weeks-title" className="mt-4 max-w-3xl text-3xl leading-tight sm:text-4xl">What the first two weeks could look like</h2>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-stone-700">
-            A virtual care company is opening a second market and needs a Care Operations Manager to own patient onboarding and staffing coordination. The People lead hands JGR Talent that search and keeps the final hiring decision.
-          </p>
-          <div className="mt-8 grid gap-6 lg:grid-cols-2">
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+          <Reveal>
+            <p className="eyebrow">Illustrative example</p>
+            <h2 id="first-two-weeks-title" className="mt-4 max-w-3xl text-3xl leading-tight sm:text-4xl">What the first two weeks could look like</h2>
+            <p className="mt-5 max-w-3xl text-lg leading-relaxed text-stone-700">
+            A virtual care company is opening a second market and needs a Care Operations Manager to own patient onboarding and staffing coordination.             The People lead hands JGR Talent that search and keeps the final hiring decision.
+            </p>
+          </Reveal>
+          <Stagger className="mt-8 grid gap-6 lg:grid-cols-2">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Week 1</p>
               <h3 className="mt-3 text-xl text-ink">Agree on the role and the handoff</h3>
               <p className="mt-3 leading-relaxed text-stone-700">You bring the hiring goal, your current job brief, and the people who need a say. We work with your hiring manager to define the first 90 days, separate must-haves from preferences, and agree on who owns screens, interviews, and feedback.</p>
               <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> a one-page search brief, a short screening scorecard, and a named owner for each step.</p>
             </article>
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Week 2</p>
               <h3 className="mt-3 text-xl text-ink">Start outreach and review what we&rsquo;re learning</h3>
               <p className="mt-3 leading-relaxed text-stone-700">JGR Talent starts sourcing in your recruiting tools and runs initial screens as candidates are ready. We review the pipeline together and use early feedback to decide whether to adjust the profile, compensation, or search strategy.</p>
               <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> a shared pipeline view and a short update on who we&rsquo;re reaching, what we&rsquo;re hearing, and what needs a decision.</p>
             </article>
-          </div>
-          <p className="mt-6 text-sm leading-relaxed text-stone-600">This example is hypothetical. Timing and deliverables depend on the scope we agree on.</p>
+          </Stagger>
+          <Reveal>
+            <p className="mt-6 text-sm leading-relaxed text-stone-600">This example is hypothetical. Timing and deliverables depend on the scope we agree on.</p>
+          </Reveal>
         </Container>
       </section>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="next">
         <Container>
           <div className="max-w-3xl rounded-lg border border-[#d8d2fa] bg-accent-soft p-6 sm:p-8">
@@ -173,6 +187,7 @@ export default function HowWeWorkPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
     </>
   );
 }

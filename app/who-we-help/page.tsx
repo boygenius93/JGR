@@ -1,7 +1,6 @@
 import { WhoWeServe } from "@/components/sections/WhoWeServe";
 import { TalentExpertise } from "@/components/sections/TalentExpertise";
 import { CTASection } from "@/components/CTASection";
-import { Reveal } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -22,12 +21,8 @@ export default function WhoWeHelpPage() {
         ]}
       />
       <WhoWeServe />
-      <Reveal>
-        <TalentExpertise />
-      </Reveal>
-      <Reveal>
-        <CTASection heading="Explore the ways JGR Talent can enable your team." />
-      </Reveal>
+      <TalentExpertise />
+      <CTASection heading="Explore the ways JGR Talent can enable your team." />
     </>
   );
 }

@@ -9,15 +9,15 @@ export function Hero() {
     <section className="relative overflow-hidden pb-6 pt-14 sm:pb-10 sm:pt-20">
       <HeroBackdrop />
       <Container className="relative">
-        <Tagline />
-        <h1 className="mt-6 max-w-4xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
+        <Tagline className="hero-in" />
+        <h1 className="hero-rise hero-d1 mt-6 max-w-4xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
           Recruiting that runs alongside your team.
         </h1>
-        <p className="mt-7 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
+        <p className="hero-in hero-d2 mt-7 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
           JGR Talent (Just Genius Recruiting) gives growing teams hands-on recruiting help for the roles that matter most. We agree up front on what we&rsquo;ll own, what your team will decide, and how we&rsquo;ll work together.
         </p>
 
-        <div className="mt-8 flex max-w-xl items-center gap-4">
+        <div className="hero-rise hero-d3 mt-8 flex max-w-xl items-center gap-4">
           <div className="flex shrink-0 -space-x-3">
             <Image src="/images/derek.jpg" alt="Derek Johnson" width={56} height={56} className="h-14 w-14 rounded-full border-2 border-ivory object-cover" />
             <Image src="/images/simone-king.jpg" alt="Simone King" width={56} height={56} className="h-14 w-14 rounded-full border-2 border-ivory object-cover object-[50%_20%]" />
@@ -27,7 +27,7 @@ export function Hero() {
           </p>
         </div>
 
-        <div className="mt-8 flex flex-col gap-4 sm:flex-row">
+        <div className="hero-in hero-d4 mt-8 flex flex-col gap-4 sm:flex-row">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="hero_book_hiring_call">
             {PRIMARY_CTA_LABEL}
           </Button>

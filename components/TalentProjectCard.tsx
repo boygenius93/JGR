@@ -4,7 +4,7 @@ import type { TalentProject } from "@/lib/services-data";
 
 export function TalentProjectCard({ project }: { project: TalentProject }) {
   return (
-    <div className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6">
+    <div className="card-tint flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6">
       <span className="text-xs font-semibold uppercase tracking-[0.14em] text-accent">
         {project.category}
       </span>

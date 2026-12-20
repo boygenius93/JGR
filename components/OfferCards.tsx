@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Reveal, Stagger } from "@/components/Reveal";
 
 const OFFERS = [
   {
@@ -37,10 +38,12 @@ export function OfferCards({
   return (
     <section id="offers" tabIndex={-1} className="scroll-mt-24 py-16 sm:py-24">
       <Container>
-        <h2 className="max-w-2xl text-3xl leading-[1.1] sm:text-4xl lg:text-[2.75rem]">{heading}</h2>
-        <div className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
+        <Reveal>
+          <h2 className="max-w-2xl text-3xl leading-[1.1] sm:text-4xl lg:text-[2.75rem]">{heading}</h2>
+        </Reveal>
+        <Stagger className="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-3">
           {OFFERS.map((offer) => (
-            <article key={offer.title} className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
+            <article key={offer.title} className="card-tint flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6 sm:p-7">
               <h3 className="text-xl leading-snug text-ink">{offer.title}</h3>
               <p className="mt-2 text-sm italic text-stone-600">{offer.meta}</p>
               <p className="mt-5 text-sm font-semibold text-ink">Who it&rsquo;s for</p>
@@ -57,7 +60,7 @@ export function OfferCards({
               </div>
             </article>
           ))}
-        </div>
+        </Stagger>
       </Container>
     </section>
   );

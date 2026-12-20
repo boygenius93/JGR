@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Container } from "@/components/Container";
 import { Button } from "@/components/Button";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
 const founders = [
@@ -31,18 +32,18 @@ export function AboutFounders() {
     <section id="about" className="py-16 sm:py-24" aria-labelledby="about-title">
       <Container>
         <header className="mx-auto max-w-3xl text-center">
-          <p className="eyebrow">About JGR Talent</p>
-          <h1 id="about-title" className="mt-4 text-4xl leading-[1.1] sm:text-5xl">
+          <p className="eyebrow hero-in">About JGR Talent</p>
+          <h1 id="about-title" className="hero-rise hero-d1 mt-4 text-4xl leading-[1.1] sm:text-5xl">
             Meet the co-founders
           </h1>
-          <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
+          <p className="hero-in hero-d2 mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">
             We built JGR Talent (Just Genius Recruiting) for the search that stalls while the rest of the company keeps moving. Founders, hiring managers, People leaders and COOs bring us that role. We can own the search, build a shortlist, or put the hiring process in order. The work covers B2B SaaS and healthcare, including clinical, operations and go-to-market hires. We&rsquo;ve both recruited from inside growing companies, and we bring that same ownership to the teams we partner with.
           </p>
         </header>
 
-        <div className="mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-2 lg:gap-8">
+        <Stagger className="mx-auto mt-12 grid max-w-5xl gap-6 md:grid-cols-2 lg:gap-8">
           {founders.map((founder) => (
-            <article key={founder.name} className="rounded-2xl border border-stone-200 bg-ivory px-6 py-8 sm:px-8">
+            <article key={founder.name} className="card-tint rounded-2xl border border-stone-200 bg-ivory px-6 py-8 sm:px-8">
               <div className="relative mx-auto aspect-square w-44 overflow-hidden rounded-full border border-stone-200 bg-ivory-alt sm:w-52">
                 <Image
                   src={founder.image}
@@ -61,11 +62,13 @@ export function AboutFounders() {
               </div>
             </article>
           ))}
-        </div>
+        </Stagger>
 
-        <div className="mt-10 text-center">
-          <Button href={PRIMARY_CTA_HREF} size="lg" trackId="about_book_hiring_call">{PRIMARY_CTA_LABEL}</Button>
-        </div>
+        <Reveal>
+          <div className="mt-10 text-center">
+            <Button href={PRIMARY_CTA_HREF} size="lg" trackId="about_book_hiring_call">{PRIMARY_CTA_LABEL}</Button>
+          </div>
+        </Reveal>
       </Container>
     </section>
   );

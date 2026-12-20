@@ -1,4 +1,5 @@
 import { Container } from "@/components/Container";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 
 const CATEGORIES = [
@@ -28,14 +29,16 @@ export function TalentExpertise() {
   return (
     <section className="bg-ivory-alt py-16 sm:py-24">
       <Container>
-        <SectionHeader
-          eyebrow="Talent expertise"
-          title="Recruiting across the teams that build and scale companies."
-          description="Go-to-market, engineering, product, operations, finance and clinical roles for growing SaaS, healthcare and healthtech teams."
-        />
+        <Reveal>
+          <SectionHeader
+            eyebrow="Talent expertise"
+            title="Recruiting across the teams that build and scale companies."
+            description="Go-to-market, engineering, product, operations, finance and clinical roles for growing SaaS, healthcare and healthtech teams."
+          />
+        </Reveal>
 
-        <div className="mt-10 rounded-lg border border-stone-200 bg-ivory p-7 sm:p-8">
-          <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-5">
+        <div className="card-tint mt-10 rounded-lg border border-stone-200 bg-ivory p-7 sm:p-8">
+          <Stagger className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-5">
             {CATEGORIES.map((category) => (
               <div key={category.title}>
                 <h3 className="text-xs font-semibold uppercase tracking-[0.1em] text-accent">
@@ -50,7 +53,7 @@ export function TalentExpertise() {
                 </div>
               </div>
             ))}
-          </div>
+          </Stagger>
         </div>
       </Container>
     </section>

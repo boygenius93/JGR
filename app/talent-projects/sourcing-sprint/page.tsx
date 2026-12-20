@@ -3,6 +3,7 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { CTASection } from "@/components/CTASection";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -78,15 +79,15 @@ export default function SourcingSprintPage() {
 
       <section className="border-b border-stone-200 bg-ivory pb-12 pt-12 sm:pb-16 sm:pt-16">
         <Container>
-          <p className="eyebrow">Talent Projects</p>
-          <h1 className="mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
+          <p className="eyebrow hero-in">Talent Projects</p>
+          <h1 className="hero-rise hero-d1 mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
             A Sourcing Sprint for one role.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
+          <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
             JGR Talent (Just Genius Recruiting) runs a Sourcing Sprint when your team needs candidates for one role and can run interviews and offers itself. We map the market, reach out to candidates and present a shortlist, with a note on why each person is worth interviewing. Your team takes it from interviews through offer.
           </p>
-          <p className="mt-4 italic text-stone-600">Fixed fee, one role, 2 to 4 weeks</p>
-          <div className="mt-8">
+          <p className="hero-in hero-d3 mt-4 italic text-stone-600">Fixed fee, one role, 2 to 4 weeks</p>
+          <div className="hero-in hero-d4 mt-8">
             <Button href="/book?help=sourcing" size="lg" trackId="sourcing_sprint_hero_book">
               {PRIMARY_CTA_LABEL}
             </Button>
@@ -94,6 +95,7 @@ export default function SourcingSprintPage() {
         </Container>
       </section>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="who-its-for">
         <Container>
           <h2 id="who-its-for" className="text-3xl leading-tight sm:text-4xl">Who it&apos;s for</h2>
@@ -103,11 +105,14 @@ export default function SourcingSprintPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-the-sprint-covers">
         <Container>
-          <h2 id="what-the-sprint-covers" className="text-3xl leading-tight sm:text-4xl">What the sprint covers</h2>
-          <ul className="mt-6 max-w-3xl space-y-3">
+          <Reveal>
+            <h2 id="what-the-sprint-covers" className="text-3xl leading-tight sm:text-4xl">What the sprint covers</h2>
+          </Reveal>
+          <Stagger as="ul" className="mt-6 max-w-3xl space-y-3">
             {COVERS.map((item) => (
               <li key={item.title} className="flex items-start gap-3 leading-relaxed text-stone-700">
                 <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
@@ -116,10 +121,11 @@ export default function SourcingSprintPage() {
                 </span>
               </li>
             ))}
-          </ul>
+          </Stagger>
         </Container>
       </section>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="what-you-get">
         <Container>
           <h2 id="what-you-get" className="text-3xl leading-tight sm:text-4xl">What you get</h2>
@@ -128,7 +134,9 @@ export default function SourcingSprintPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-your-team-still-owns">
         <Container>
           <h2 id="what-your-team-still-owns" className="text-3xl leading-tight sm:text-4xl">What your team still owns</h2>
@@ -137,7 +145,9 @@ export default function SourcingSprintPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="help-through-the-offer">
         <Container>
           <h2 id="help-through-the-offer" className="max-w-3xl text-3xl leading-tight sm:text-4xl">If you want help through the offer</h2>
@@ -153,7 +163,9 @@ export default function SourcingSprintPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="how-the-fee-works">
         <Container>
           <h2 id="how-the-fee-works" className="text-3xl leading-tight sm:text-4xl">How the fee works</h2>
@@ -162,7 +174,9 @@ export default function SourcingSprintPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="common-questions">
         <Container>
           <h2 id="common-questions" className="text-3xl leading-tight sm:text-4xl">Common questions</h2>
@@ -171,6 +185,7 @@ export default function SourcingSprintPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
       <CTASection
         bookHref="/book?help=sourcing"

@@ -4,6 +4,7 @@ import { Container } from "@/components/Container";
 import { PartnerBookingLinks } from "@/components/PartnerBookingLinks";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { PARTNER_BOOK_HREF } from "@/lib/partner-booking";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { buildPageMetadata } from "@/lib/metadata";
 import { cn } from "@/lib/utils";
 
@@ -67,7 +68,7 @@ function PdfDownloadLink({ tone, className }: { tone: "light" | "dark"; classNam
       download="JGR-Talent-Partner-Referral-One-Pager.pdf"
       data-track="partner_pdf_download"
       className={cn(
-        "inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-7 py-3.5 text-center text-base font-semibold leading-snug transition-colors duration-150",
+        "btn-motion inline-flex min-h-11 min-w-11 items-center justify-center rounded-md px-7 py-3.5 text-center text-base font-semibold leading-snug",
         tone === "dark"
           ? "border border-stone-500 bg-transparent text-ivory hover:border-ivory hover:bg-white/5"
           : "border border-stone-300 bg-transparent text-ink hover:border-ink hover:bg-stone-50",
@@ -94,13 +95,13 @@ export default function PartnersPage() {
 
       <section className="border-b border-stone-200 pb-16 pt-14 sm:pb-20 sm:pt-16" aria-labelledby="partners-title">
         <Container>
-          <p className="eyebrow">Partner referral guide</p>
-          <h1 id="partners-title" className="mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
+          <p className="eyebrow hero-in">Partner referral guide</p>
+          <h1 id="partners-title" className="hero-rise hero-d1 mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-6xl">
             {"Hand off what's stuck."}
           </h1>
-          <p className="mt-3 max-w-2xl text-2xl font-medium leading-snug text-ink sm:text-3xl">We run it alongside your team.</p>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">{INTRO}</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <p className="hero-in hero-d2 mt-3 max-w-2xl text-2xl font-medium leading-snug text-ink sm:text-3xl">We run it alongside your team.</p>
+          <p className="hero-in hero-d3 mt-6 max-w-2xl text-lg leading-relaxed text-stone-600">{INTRO}</p>
+          <div className="hero-in hero-d4 mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
             <Button href={PARTNER_BOOK_HREF} size="lg" className="w-full sm:w-auto" trackId="partners_hero_book_hiring_call">
               Book a Hiring Call
             </Button>
@@ -109,6 +110,7 @@ export default function PartnersPage() {
         </Container>
       </section>
 
+      <Reveal>
       <section className="bg-ivory-alt py-14 sm:py-20" aria-labelledby="who-we-help-best">
         <Container>
           <h2 id="who-we-help-best" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
@@ -117,15 +119,18 @@ export default function PartnersPage() {
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-stone-700">{WHO_WE_HELP}</p>
         </Container>
       </section>
+      </Reveal>
 
       <section className="py-14 sm:py-20" aria-labelledby="when-to-refer">
         <Container>
-          <h2 id="when-to-refer" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
-            When to refer a founder or People lead
-          </h2>
-          <ol className="mt-8 grid max-w-3xl gap-4">
+          <Reveal>
+            <h2 id="when-to-refer" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
+              When to refer a founder or People lead
+            </h2>
+          </Reveal>
+          <Stagger as="ol" className="mt-8 grid max-w-3xl gap-4">
             {TRIGGERS.map((item, index) => (
-              <li key={item.title} className="flex items-start gap-4 rounded-lg border border-stone-200 bg-ivory px-5 py-5">
+              <li key={item.title} className="card-tint flex items-start gap-4 rounded-lg border border-stone-200 bg-ivory px-5 py-5">
                 <span
                   aria-hidden="true"
                   className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-soft text-sm font-semibold text-accent"
@@ -137,10 +142,11 @@ export default function PartnersPage() {
                 </p>
               </li>
             ))}
-          </ol>
+          </Stagger>
         </Container>
       </section>
 
+      <Reveal>
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="how-we-work">
         <Container>
           <h2 id="how-we-work" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
@@ -152,7 +158,9 @@ export default function PartnersPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="how-pricing-works">
         <Container>
           <h2 id="how-pricing-works" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
@@ -164,8 +172,10 @@ export default function PartnersPage() {
           </blockquote>
         </Container>
       </section>
+      </Reveal>
 
       <section className="bg-ink py-16 text-ivory sm:py-20" aria-labelledby="making-an-intro">
+        <Reveal>
         <Container>
           <h2 id="making-an-intro" className="max-w-2xl text-3xl leading-tight text-ivory sm:text-4xl">
             Making an easy intro
@@ -191,6 +201,7 @@ export default function PartnersPage() {
             <PdfDownloadLink tone="dark" className="w-full sm:w-auto" />
           </div>
         </Container>
+        </Reveal>
       </section>
     </>
   );

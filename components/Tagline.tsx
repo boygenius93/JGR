@@ -4,16 +4,19 @@ import { cn } from "@/lib/utils";
 export function Tagline({
   tone = "light",
   align = "start",
+  className,
 }: {
   tone?: "light" | "dark";
   align?: "start" | "center";
+  className?: string;
 }) {
   return (
     <p
       className={cn(
         "flex flex-col gap-1 text-xs font-semibold uppercase tracking-[0.14em]",
         align === "center" ? "items-center text-center" : "items-start",
-        tone === "dark" ? "text-accent-soft" : "text-accent"
+        tone === "dark" ? "text-accent-soft" : "text-accent",
+        className,
       )}
     >
       <span>Hand off what&rsquo;s stuck.</span>

@@ -1,5 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Reveal } from "@/components/Reveal";
 import { Tagline } from "@/components/Tagline";
 import { CONTACT_EMAIL, PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
@@ -17,6 +18,7 @@ export function CTASection({
 }) {
   return (
     <section id="contact-cta" className="bg-ink py-20 sm:py-28">
+      <Reveal>
       <Container className="text-center">
         <Tagline tone="dark" align="center" />
         <h2 className="mx-auto mt-6 max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl lg:text-[2.75rem]">
@@ -34,6 +36,7 @@ export function CTASection({
           </Button>
         </div>
       </Container>
+      </Reveal>
     </section>
   );
 }

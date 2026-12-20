@@ -4,6 +4,7 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Tagline } from "@/components/Tagline";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { CONTACT_EMAIL, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -94,24 +95,24 @@ export default function SeriesASaasPage() {
       />
       <section className="border-b border-stone-200 bg-ivory pb-12 pt-12 sm:pb-16 sm:pt-16">
         <Container>
-          <Tagline />
-          <h1 className="mt-5 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
+          <Tagline className="hero-in" />
+          <h1 className="hero-rise hero-d1 mt-5 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl lg:text-[3.25rem]">
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
+          <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
             JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 75 people with no recruiter yet. That can be sales, customer success, engineering, product, operations or finance.
           </p>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+          <p className="hero-in hero-d2 mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
             Well-funded Seed or Series B, or already have a recruiter at capacity? We run this same work alongside your team.{" "}
             <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">{PRIMARY_CTA_LABEL}</Link>
             {" "}and tell us about the role.
           </p>
-          <div className="mt-8">
+          <div className="hero-in hero-d3 mt-8">
             <Button href={SERIES_A_BOOK_HREF} size="lg" trackId="series_a_hero_book_hiring_call">
               {PRIMARY_CTA_LABEL}
             </Button>
           </div>
-          <p className="mt-4 max-w-xl text-sm leading-relaxed text-stone-600">
+          <p className="hero-in hero-d4 mt-4 max-w-xl text-sm leading-relaxed text-stone-600">
             You keep the hiring decision, and the scorecards and process stay with your team.
           </p>
         </Container>
@@ -119,30 +120,36 @@ export default function SeriesASaasPage() {
 
       <section className="py-14 sm:py-20" aria-labelledby="sound-familiar">
         <Container>
-          <h2 id="sound-familiar" className="text-3xl leading-tight sm:text-4xl">Sound familiar?</h2>
-          <ul className="mt-8 grid max-w-3xl gap-3">
+          <Reveal>
+            <h2 id="sound-familiar" className="text-3xl leading-tight sm:text-4xl">Sound familiar?</h2>
+          </Reveal>
+          <Stagger as="ul" className="mt-8 grid max-w-3xl gap-3">
             {FAMILIAR.map((item) => (
-              <li key={item} className="flex items-start gap-3 rounded-md border border-stone-200 bg-ivory px-5 py-4 text-stone-700">
+              <li key={item} className="card-tint flex items-start gap-3 rounded-md border border-stone-200 bg-ivory px-5 py-4 text-stone-700">
                 <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
                 <span>{item}</span>
               </li>
             ))}
-          </ul>
-          <p className="mt-8 text-lg text-ink">If one of these sounds like your team, we can help.</p>
+          </Stagger>
+          <Reveal>
+            <p className="mt-8 text-lg text-ink">If one of these sounds like your team, we can help.</p>
+          </Reveal>
         </Container>
       </section>
 
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-you-get-day-one">
         <Container>
-          <h2 id="what-you-get-day-one" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
-            What you get from day one
-          </h2>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
-            How a search moves once we start.
-          </p>
-          <ol className="mt-8 grid max-w-5xl gap-6 lg:grid-cols-3">
+          <Reveal>
+            <h2 id="what-you-get-day-one" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
+              What you get from day one
+            </h2>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+              How a search moves once we start.
+            </p>
+          </Reveal>
+          <Stagger as="ol" className="mt-8 grid max-w-5xl gap-6 lg:grid-cols-3">
             {DELIVERABLES.map((item, index) => (
-              <li key={item.title} className="rounded-lg border border-stone-200 bg-ivory p-6">
+              <li key={item.title} className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
                 <span className="flex h-8 w-8 items-center justify-center rounded-full bg-ink text-sm font-semibold text-ivory">
                   {index + 1}
                 </span>
@@ -150,14 +157,16 @@ export default function SeriesASaasPage() {
                 <p className="mt-2 leading-relaxed text-stone-600">{item.body}</p>
               </li>
             ))}
-          </ol>
+          </Stagger>
         </Container>
       </section>
 
       <section className="py-14 sm:py-20" aria-labelledby="who-youll-work-with">
         <Container>
-          <h2 id="who-youll-work-with" className="text-3xl leading-tight sm:text-4xl">Who you&rsquo;ll work with</h2>
-          <div className="mt-8 grid max-w-3xl gap-6 sm:grid-cols-2">
+          <Reveal>
+            <h2 id="who-youll-work-with" className="text-3xl leading-tight sm:text-4xl">Who you&rsquo;ll work with</h2>
+          </Reveal>
+          <Stagger className="mt-8 grid max-w-3xl gap-6 sm:grid-cols-2">
             <article className="flex gap-4">
               <Image src="/images/derek.jpg" alt="" width={72} height={72} className="h-[72px] w-[72px] shrink-0 rounded-full object-cover" />
               <div>
@@ -176,26 +185,30 @@ export default function SeriesASaasPage() {
                 </p>
               </div>
             </article>
-          </div>
+          </Stagger>
+          <Reveal>
           <p className="mt-6">
             <Link href="/about" className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
               Read more about Derek and Simone
             </Link>
           </p>
+          </Reveal>
         </Container>
       </section>
 
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="saas-engagements">
         <Container>
-          <h2 id="saas-engagements" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
-            How a SaaS team can bring us in
-          </h2>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
-            Match the engagement to the search in front of you.
-          </p>
-          <div className="mt-8 grid gap-6 lg:grid-cols-3">
+          <Reveal>
+            <h2 id="saas-engagements" className="max-w-2xl text-3xl leading-tight sm:text-4xl">
+              How a SaaS team can bring us in
+            </h2>
+            <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
+              Match the engagement to the search in front of you.
+            </p>
+          </Reveal>
+          <Stagger className="mt-8 grid gap-6 lg:grid-cols-3">
             {ENGAGEMENTS.map((item) => (
-              <article key={item.title} className="flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6">
+              <article key={item.title} className="card-tint flex h-full flex-col rounded-lg border border-stone-200 bg-ivory p-6">
                 <h3 className="text-xl leading-snug text-ink">{item.title}</h3>
                 <p className="mt-3 flex-1 leading-relaxed text-stone-600">{item.body}</p>
                 <Link href={item.href} className="mt-5 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
@@ -203,7 +216,7 @@ export default function SeriesASaasPage() {
                 </Link>
               </article>
             ))}
-          </div>
+          </Stagger>
         </Container>
       </section>
 
@@ -215,6 +228,7 @@ export default function SeriesASaasPage() {
         [CLIENT LOGOS: optional, only with permission]
       */}
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="series-a-faq">
         <Container>
           <h2 id="series-a-faq" className="text-3xl leading-tight sm:text-4xl">Common questions</h2>
@@ -228,8 +242,10 @@ export default function SeriesASaasPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
       <section className="bg-ink py-16 text-ivory sm:py-20">
+        <Reveal>
         <Container>
           <Tagline tone="dark" />
           <h2 className="mt-6 max-w-2xl text-3xl leading-[1.1] text-ivory sm:text-4xl">
@@ -247,6 +263,7 @@ export default function SeriesASaasPage() {
             </Button>
           </div>
         </Container>
+        </Reveal>
       </section>
     </>
   );

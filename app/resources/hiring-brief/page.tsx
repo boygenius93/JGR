@@ -5,6 +5,7 @@ import { HiringBriefSignup } from "@/components/HiringBriefSignup";
 import { SectionJumpLink } from "@/components/SectionJumpLink";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { BRIEF_PATH } from "@/lib/hiring-brief";
 
 export const metadata = buildPageMetadata({
@@ -32,22 +33,22 @@ export default function HiringBriefPage() {
       <section aria-labelledby="hiring-brief-title" className="overflow-hidden bg-ink text-ivory">
         <Container className="grid items-center gap-9 py-11 sm:gap-12 sm:py-16 lg:grid-cols-[minmax(0,1.14fr)_minmax(0,0.86fr)] lg:gap-14 lg:py-20">
           <div className="min-w-0">
-            <p className="flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.15em] text-accent-soft">
+            <p className="hero-in flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.15em] text-accent-soft">
               <span aria-hidden="true" className="h-0.5 w-7 shrink-0 bg-[#a99fff]" />
               An editorial newsletter from JGR Talent
             </p>
-            <h1 id="hiring-brief-title" className="mt-5 text-5xl leading-none tracking-[-0.072em] text-ivory sm:text-7xl lg:text-[5.25rem] xl:text-[6.25rem]">The Hiring <span className="lg:block">Brief</span></h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-100 sm:text-xl">
+            <h1 id="hiring-brief-title" className="hero-rise hero-d1 mt-5 text-5xl leading-none tracking-[-0.072em] text-ivory sm:text-7xl lg:text-[5.25rem] xl:text-[6.25rem]">The Hiring <span className="lg:block">Brief</span></h1>
+            <p className="hero-in hero-d2 mt-5 max-w-xl text-lg leading-relaxed text-stone-100 sm:text-xl">
               One hiring decision and one practical tool every other week, for leaders building teams in SaaS.
             </p>
-            <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <SectionJumpLink href="#subscribe" trackId="brief_hero_subscribe" className="inline-flex min-h-12 items-center justify-center rounded-md bg-ivory px-5 py-3 text-sm font-bold text-ink transition-colors hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
+            <div className="hero-in hero-d3 mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <SectionJumpLink href="#subscribe" trackId="brief_hero_subscribe" className="btn-motion inline-flex min-h-12 items-center justify-center rounded-md bg-ivory px-5 py-3 text-sm font-bold text-ink hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
                 Get the first issue <span aria-hidden="true" className="ml-2">↓</span>
               </SectionJumpLink>
               <span className="text-sm text-stone-300">Launching January 2027</span>
             </div>
           </div>
-          <div className="relative isolate min-w-0 overflow-hidden rounded-xl border border-white/20 bg-[#3b2bc2] bg-gradient-to-br from-[#4939df] to-[#271d66] p-5 shadow-raised sm:p-8 lg:p-9">
+          <div className="hero-rise hero-d4 relative isolate min-w-0 overflow-hidden rounded-xl border border-white/20 bg-[#3b2bc2] bg-gradient-to-br from-[#4939df] to-[#271d66] p-5 shadow-raised sm:p-8 lg:p-9">
             <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 -right-24 -z-10 h-80 w-80 rounded-full border-[30px] border-[#7466fc]/40 before:absolute before:inset-4 before:rounded-full before:border before:border-white/20 after:absolute after:-inset-12 after:rounded-full after:border after:border-white/15" />
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/25 pb-3 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-accent-soft">
               <span>Inside the Brief</span><span>Sample topic</span>
@@ -57,8 +58,8 @@ export default function HiringBriefPage() {
               Your first sales hire: build the sales motion or run it?
             </p>
             <p className="mt-4 max-w-[30ch] text-sm leading-relaxed text-[#f0edff]">Those are two different jobs. The right brief starts with knowing which one you need.</p>
-            <Link href="/resources/first-sales-hire" className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-              See the First Sales Hire Worksheet <span aria-hidden="true" className="ml-1">→</span>
+            <Link href="/resources/first-sales-hire" className="nudge-arrow mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+              See the First Sales Hire Worksheet <span aria-hidden="true" data-arrow className="ml-1">→</span>
             </Link>
           </div>
         </Container>
@@ -66,11 +67,13 @@ export default function HiringBriefPage() {
 
       <section aria-labelledby="brief-inside-title" className="border-b border-stone-200 bg-ivory">
         <Container className="py-11 sm:py-16">
-          <p className="eyebrow">The format</p>
-          <h2 id="brief-inside-title" className="mt-2 text-3xl leading-tight tracking-tight text-ink sm:text-4xl">What lands in your inbox</h2>
-          <dl className="mt-7 grid gap-4 sm:grid-cols-3 sm:gap-5">
+          <Reveal>
+            <p className="eyebrow">The format</p>
+            <h2 id="brief-inside-title" className="mt-2 text-3xl leading-tight tracking-tight text-ink sm:text-4xl">What lands in your inbox</h2>
+          </Reveal>
+          <Stagger as="dl" className="mt-7 grid gap-4 sm:grid-cols-3 sm:gap-5">
             {columns.map((card, index) => (
-              <div key={card.label} className="min-w-0 rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
+              <div key={card.label} className="card-tint min-w-0 rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6">
                 <dt className="text-xs font-bold uppercase tracking-[0.13em] text-accent"><span aria-hidden="true">0{index + 1} / </span>{card.label}</dt>
                 <dd className="mt-2">
                   <p className="text-lg font-bold leading-snug tracking-tight text-ink">{card.title}</p>
@@ -78,10 +81,11 @@ export default function HiringBriefPage() {
                 </dd>
               </div>
             ))}
-          </dl>
+          </Stagger>
         </Container>
       </section>
 
+      <Reveal>
       <Container className="py-10 sm:py-14">
         <HiringBriefSignup />
         <aside aria-labelledby="brief-editors-title" className="mt-8 flex flex-col gap-4 border-t border-stone-200 pt-6 sm:flex-row sm:items-center">
@@ -95,6 +99,7 @@ export default function HiringBriefPage() {
           </div>
         </aside>
       </Container>
+      </Reveal>
     </div>
   );
 }

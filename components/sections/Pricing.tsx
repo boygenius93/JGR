@@ -1,5 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { PricingCard } from "@/components/PricingCard";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
@@ -10,13 +11,15 @@ export function Pricing() {
     <div id="pricing" className="scroll-mt-28">
       <section id="partnerships" className="scroll-mt-28 py-16 sm:py-24">
         <Container>
-          <SectionHeader title="Choose the partnership that fits your hiring." />
+          <Reveal>
+            <SectionHeader title="Choose the partnership that fits your hiring." />
+          </Reveal>
 
-          <div className="mt-12 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">
+          <Stagger className="mt-12 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">
             {FRACTIONAL_PLANS.map((plan) => (
               <PricingCard key={plan.name} {...plan} />
             ))}
-          </div>
+          </Stagger>
 
           <div className="mt-8 max-w-2xl space-y-4 text-sm leading-relaxed text-stone-500">
             <p>
