@@ -1,4 +1,5 @@
 import { Container } from "@/components/Container";
+import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 
@@ -103,10 +104,10 @@ export function FAQ() {
     <section className="py-16 sm:py-24">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }} />
       <Container>
-        <SectionHeader eyebrow="FAQ" heading="h1" title="Common questions." />
-        <div className="mt-12 max-w-3xl">
+        <SectionHeader eyebrow="FAQ" heading="h1" title="Common questions." entrance />
+        <Reveal className="mt-12 max-w-3xl">
           <FAQAccordion items={FAQS} />
-        </div>
+        </Reveal>
       </Container>
     </section>
   );

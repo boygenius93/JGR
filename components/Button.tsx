@@ -6,7 +6,7 @@ type ButtonVariant = "primary" | "secondary" | "ghost" | "inverse" | "inverse-ou
 type ButtonSize = "md" | "lg";
 
 const base =
-  "inline-flex items-center justify-center gap-2 rounded-md font-semibold transition-colors duration-150 focus-visible:outline-2 disabled:cursor-not-allowed disabled:opacity-60";
+  "btn-motion inline-flex items-center justify-center gap-2 rounded-md font-semibold focus-visible:outline-2 disabled:cursor-not-allowed disabled:opacity-60";
 
 const variants: Record<ButtonVariant, string> = {
   primary: "bg-accent text-ivory hover:bg-accent-dim",

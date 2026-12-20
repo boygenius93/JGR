@@ -6,7 +6,6 @@ import { OfferCards } from "@/components/OfferCards";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { CTASection } from "@/components/CTASection";
-import { Reveal } from "@/components/Reveal";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export async function generateMetadata(
@@ -40,22 +39,14 @@ export default function HomePage() {
     <>
       <Hero />
       <StartingPoint />
-      <Reveal>
-        <Problem />
-      </Reveal>
-      <Reveal>
-        <HowItWorks />
-      </Reveal>
+      <Problem />
+      <HowItWorks />
       <OfferCards />
-      <Reveal>
-        <Testimonials />
-      </Reveal>
-      <Reveal>
-        <CTASection
-          heading="Tell us about the hire that matters most right now."
-          body="Bring one role or one hiring problem. In 30 minutes, you’ll talk with Derek or Simone about what your team keeps, what we could run alongside you, and whether outside help makes sense at all."
-        />
-      </Reveal>
+      <Testimonials />
+      <CTASection
+        heading="Tell us about the hire that matters most right now."
+        body="Bring one role or one hiring problem. In 30 minutes, you’ll talk with Derek or Simone about what your team keeps, what we could run alongside you, and whether outside help makes sense at all."
+      />
     </>
   );
 }

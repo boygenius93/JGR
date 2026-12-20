@@ -78,14 +78,14 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
     <section className="py-10 sm:py-16 lg:py-20" aria-labelledby="booking-title">
       <Container className="grid gap-y-8 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:gap-x-12 lg:gap-y-7">
         <header className="lg:col-start-1 lg:row-start-1">
-          <p className="eyebrow">Book a hiring call</p>
-          <h1 id="booking-title" className="mt-4 max-w-md text-4xl leading-[1.08] sm:text-5xl xl:text-6xl">
+          <p className="eyebrow hero-in">Book a hiring call</p>
+          <h1 id="booking-title" className="hero-rise hero-d1 mt-4 max-w-md text-4xl leading-[1.08] sm:text-5xl xl:text-6xl">
             {copy.heading}
           </h1>
-          <p className="mt-5 max-w-md text-base leading-relaxed text-stone-600 sm:text-lg">
+          <p className="hero-in hero-d2 mt-5 max-w-md text-base leading-relaxed text-stone-600 sm:text-lg">
             {copy.detail}
           </p>
-          <p className="mt-4 max-w-md text-base leading-relaxed text-stone-600">
+          <p className="hero-in hero-d3 mt-4 max-w-md text-base leading-relaxed text-stone-600">
             You&rsquo;ll talk with Derek or Simone. We&rsquo;ll tell you honestly if outside help makes sense. If it does, you&rsquo;ll get a written scope and fee after the call.
           </p>
         </header>
@@ -108,7 +108,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
           />
         </section>
 
-        <div className="self-start lg:col-start-1 lg:row-start-2">
+        <div className="hero-in hero-d4 self-start lg:col-start-1 lg:row-start-2">
           <div className="flex max-w-md items-center gap-4 rounded-2xl border border-stone-200 bg-ivory p-4">
             <Image src="/images/derek.jpg" alt="" width={56} height={56} className="h-14 w-14 shrink-0 rounded-full object-cover" />
             <div>

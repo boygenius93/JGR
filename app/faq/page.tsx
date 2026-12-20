@@ -1,6 +1,5 @@
 import { FAQ } from "@/components/sections/FAQ";
 import { CTASection } from "@/components/CTASection";
-import { Reveal } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 
@@ -21,12 +20,10 @@ export default function FAQPage() {
         ]}
       />
       <FAQ />
-      <Reveal>
-        <CTASection
-          heading="Have a question about your hire?"
-          body="Bring it to a 30-minute call. We’ll talk through one role or bottleneck and tell you honestly whether outside help makes sense."
-        />
-      </Reveal>
+      <CTASection
+        heading="Have a question about your hire?"
+        body="Bring it to a 30-minute call. We’ll talk through one role or bottleneck and tell you honestly whether outside help makes sense."
+      />
     </>
   );
 }

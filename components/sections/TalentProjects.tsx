@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TalentProjectCard } from "@/components/TalentProjectCard";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
@@ -18,33 +19,39 @@ export function TalentProjects() {
           heading="h1"
           title="Fix one part of how your team hires."
           description="We agree on the work and what you’ll get before we start, with no ongoing commitment. You don’t have to hand us a search to get help fixing how hiring runs."
+          entrance
         />
-        <div className="mt-8">
+        <div className="hero-in hero-d3 mt-8">
           <Button href="/book?help=operations" size="lg" trackId="talent_projects_hero_book">
             {PRIMARY_CTA_LABEL}
           </Button>
         </div>
 
-        <h2 className="mt-16 text-2xl leading-tight sm:text-3xl">Start with the search or the bottleneck</h2>
-        <div className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
+        <Reveal>
+          <h2 className="mt-16 text-2xl leading-tight sm:text-3xl">Start with the search or the bottleneck</h2>
+        </Reveal>
+        <Stagger className="mt-8 grid grid-cols-1 gap-5 lg:grid-cols-2">
           {featured.map((project) => (
             <div key={project.id} id={project.id} className="scroll-mt-28">
               <TalentProjectCard project={project} />
             </div>
           ))}
-        </div>
+        </Stagger>
 
-        <h2 className="mt-16 text-2xl leading-tight sm:text-3xl">Other talent projects</h2>
-        <p className="mt-4 max-w-2xl leading-relaxed text-stone-600">
-          We can set up or clean up your ATS, build interview stages and scorecards, or help hiring managers use them consistently. Your team keeps the tools and templates we build.
-        </p>
-        <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
+        <Reveal>
+          <h2 className="mt-16 text-2xl leading-tight sm:text-3xl">Other talent projects</h2>
+          <p className="mt-4 max-w-2xl leading-relaxed text-stone-600">
+            We can set up or clean up your ATS, build interview stages and scorecards, or help hiring managers use them consistently. Your team keeps the tools and templates we build.
+          </p>
+        </Reveal>
+        <Stagger className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
           {others.map((project) => (
             <TalentProjectCard key={project.id} project={project} />
           ))}
-        </div>
+        </Stagger>
 
-        <section id="recruiting-ops-example" aria-labelledby="recruiting-ops-example-title" className="mt-16 scroll-mt-24 rounded-xl border border-stone-200 bg-ivory-alt p-6 sm:p-8">
+        <Reveal>
+        <section id="recruiting-ops-example" aria-labelledby="recruiting-ops-example-title" className="card-tint mt-16 scroll-mt-24 rounded-xl border border-stone-200 bg-ivory-alt p-6 sm:p-8">
           <p className="eyebrow">Recruiting ops example</p>
           <h2 id="recruiting-ops-example-title" className="mt-3 text-2xl leading-tight">Same role. Three different interviews.</h2>
           <p className="mt-3 max-w-2xl leading-relaxed text-stone-700">Imagine a SaaS team hiring customer success managers. Each interviewer asks different questions, feedback lives in Slack, and the hiring manager has to chase it down before every debrief.</p>
@@ -54,7 +61,9 @@ export function TalentProjects() {
             {PRIMARY_CTA_LABEL}
           </Button>
         </section>
+        </Reveal>
 
+        <Reveal>
         <div className="mt-16 max-w-2xl">
           <p className="leading-relaxed text-stone-600">
             Some projects solve a single problem. Others uncover a larger recruiting need. When ongoing support makes sense, a project can lead into a fractional partnership.
@@ -63,6 +72,7 @@ export function TalentProjects() {
             {PRIMARY_CTA_LABEL}
           </Button>
         </div>
+        </Reveal>
       </Container>
     </section>
   );

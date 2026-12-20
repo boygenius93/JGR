@@ -5,7 +5,7 @@ import { CTASection } from "@/components/CTASection";
 import { FractionalRecruiting } from "@/components/sections/FractionalRecruiting";
 import { WhyFractional } from "@/components/sections/WhyFractional";
 import { Pricing } from "@/components/sections/Pricing";
-import { Reveal } from "@/components/Reveal";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -29,11 +29,13 @@ export default function FractionalRecruitingPage() {
       <FractionalRecruiting />
       <section id="one-search-or-ongoing" aria-labelledby="one-search-or-ongoing-title" className="scroll-mt-24 border-b border-stone-200 py-12 sm:py-16">
         <Container>
-          <h2 id="one-search-or-ongoing-title" className="text-2xl leading-tight text-ink sm:text-3xl">
-            One search or ongoing recruiting support?
-          </h2>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2">
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+          <Reveal>
+            <h2 id="one-search-or-ongoing-title" className="text-2xl leading-tight text-ink sm:text-3xl">
+              One search or ongoing recruiting support?
+            </h2>
+          </Reveal>
+          <Stagger className="mt-6 grid gap-4 sm:grid-cols-2">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <h3 className="text-lg">One role, a shortlist</h3>
               <p className="mt-2 text-sm leading-relaxed text-stone-700">
                 If you only need a shortlist, choose a Sourcing Sprint. We show why each candidate is worth interviewing, and your team keeps interviews and offers.
@@ -42,7 +44,7 @@ export default function FractionalRecruitingPage() {
                 {PRIMARY_CTA_LABEL}
               </Button>
             </article>
-            <article className="rounded-lg border border-stone-200 bg-ivory p-6">
+            <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <h3 className="text-lg">Ongoing fractional support</h3>
               <p className="mt-2 text-sm leading-relaxed text-stone-700">
                 If your team needs recurring recruiting capacity, we agree on which searches we&rsquo;ll own. Foundational and Growth start with a 90-day commitment.
@@ -51,15 +53,11 @@ export default function FractionalRecruitingPage() {
                 Compare partnerships
               </Link>
             </article>
-          </div>
+          </Stagger>
         </Container>
       </section>
-      <Reveal>
-        <WhyFractional />
-      </Reveal>
-      <Reveal>
-        <Pricing />
-      </Reveal>
+      <WhyFractional />
+      <Pricing />
       <CTASection
         bookHref="/book?help=search"
         heading="Give the search an owner. Keep the hiring decision."

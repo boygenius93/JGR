@@ -49,14 +49,8 @@ const config: Config = {
         card: "0 1px 2px rgba(21,22,26,0.04), 0 8px 24px -8px rgba(21,22,26,0.08)",
         raised: "0 2px 4px rgba(21,22,26,0.06), 0 16px 40px -12px rgba(21,22,26,0.14)",
       },
-      keyframes: {
-        "fade-up": {
-          "0%": { opacity: "0", transform: "translateY(12px)" },
-          "100%": { opacity: "1", transform: "translateY(0)" },
-        },
-      },
-      animation: {
-        "fade-up": "fade-up 0.6s ease-out both",
+      transitionTimingFunction: {
+        editorial: "cubic-bezier(0.22, 1, 0.36, 1)",
       },
     },
   },

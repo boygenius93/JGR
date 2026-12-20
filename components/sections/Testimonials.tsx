@@ -1,5 +1,6 @@
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { TestimonialCard } from "@/components/TestimonialCard";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
@@ -22,15 +23,17 @@ export function Testimonials() {
           [CLIENT QUOTE: needs Derek's approved proof]
           [CLIENT LOGOS: optional, only with permission]
         */}
-        <SectionHeader
-          title="What people who&rsquo;ve worked with Derek say."
-          description="Feedback from hiring managers, recruiting leaders and colleagues Derek has worked with directly."
-        />
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <Reveal>
+          <SectionHeader
+            title="What people who&rsquo;ve worked with Derek say."
+            description="Feedback from hiring managers, recruiting leaders and colleagues Derek has worked with directly."
+          />
+        </Reveal>
+        <Stagger className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
           {HOME_TESTIMONIALS.map((testimonial) => (
             <TestimonialCard key={testimonial.name} testimonial={testimonial} />
           ))}
-        </div>
+        </Stagger>
         <div className="mt-10">
           <Button href={PRIMARY_CTA_HREF} size="lg" trackId="testimonials_book_hiring_call">
             {PRIMARY_CTA_LABEL}

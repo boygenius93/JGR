@@ -32,7 +32,7 @@ export function PricingCard({
         "relative flex h-full flex-col rounded-lg p-8",
         featured
           ? "border-2 border-ink bg-ink text-ivory shadow-raised"
-          : "border border-stone-200 bg-ivory text-ink"
+          : "card-tint border border-stone-200 bg-ivory text-ink"
       )}
     >
       {badge ? (

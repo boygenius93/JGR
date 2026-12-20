@@ -1,4 +1,5 @@
 import { Container } from "@/components/Container";
+import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 
 const ROWS = [
@@ -37,6 +38,7 @@ const ROWS = [
 export function WhyFractional() {
   return (
     <section className="bg-ivory-alt py-16 sm:py-24">
+      <Reveal>
       <Container>
         <SectionHeader
           eyebrow="How we work"
@@ -102,6 +104,7 @@ export function WhyFractional() {
           </div>
         </div>
       </Container>
+      </Reveal>
     </section>
   );
 }

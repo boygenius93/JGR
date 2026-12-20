@@ -3,6 +3,7 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { CTASection } from "@/components/CTASection";
 import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
+import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -61,15 +62,15 @@ export default function RecruitingAuditPage() {
 
       <section className="border-b border-stone-200 bg-ivory pb-12 pt-12 sm:pb-16 sm:pt-16">
         <Container>
-          <p className="eyebrow">Talent Projects</p>
-          <h1 className="mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
+          <p className="eyebrow hero-in">Talent Projects</p>
+          <h1 className="hero-rise hero-d1 mt-4 max-w-3xl text-4xl leading-[1.08] text-ink sm:text-5xl">
             A Recruiting Audit to find what&apos;s slowing hiring down.
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
+          <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
             JGR Talent (Just Genius Recruiting) runs a Recruiting Audit for teams that know hiring is slow but aren&apos;t sure why. We review your current process, funnel, interviews and ATS to find what&apos;s slowing hiring down. You get a practical 30/60/90-day plan to fix it.
           </p>
-          <p className="mt-4 italic text-stone-600">A fixed-scope talent project</p>
-          <div className="mt-8">
+          <p className="hero-in hero-d3 mt-4 italic text-stone-600">A fixed-scope talent project</p>
+          <div className="hero-in hero-d4 mt-8">
             <Button href="/book?help=operations" size="lg" trackId="recruiting_audit_hero_book">
               {PRIMARY_CTA_LABEL}
             </Button>
@@ -77,6 +78,7 @@ export default function RecruitingAuditPage() {
         </Container>
       </section>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="who-its-for">
         <Container>
           <h2 id="who-its-for" className="text-3xl leading-tight sm:text-4xl">Who it&apos;s for</h2>
@@ -86,21 +88,25 @@ export default function RecruitingAuditPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-the-audit-covers">
         <Container>
-          <h2 id="what-the-audit-covers" className="text-3xl leading-tight sm:text-4xl">What the audit covers</h2>
-          <ul className="mt-6 max-w-3xl space-y-3">
+          <Reveal>
+            <h2 id="what-the-audit-covers" className="text-3xl leading-tight sm:text-4xl">What the audit covers</h2>
+          </Reveal>
+          <Stagger as="ul" className="mt-6 max-w-3xl space-y-3">
             {COVERS.map((item) => (
               <li key={item} className="flex items-start gap-3 leading-relaxed text-stone-700">
                 <span className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" aria-hidden="true" />
                 <strong className="text-ink">{item}</strong>
               </li>
             ))}
-          </ul>
+          </Stagger>
         </Container>
       </section>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="what-you-get">
         <Container>
           <h2 id="what-you-get" className="text-3xl leading-tight sm:text-4xl">What you get</h2>
@@ -109,14 +115,18 @@ export default function RecruitingAuditPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-your-team-still-owns">
         <Container>
           <h2 id="what-your-team-still-owns" className="text-3xl leading-tight sm:text-4xl">What your team still owns</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">Every hiring decision.</p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="timeline">
         <Container>
           <h2 id="timeline" className="text-3xl leading-tight sm:text-4xl">Timeline</h2>
@@ -125,7 +135,9 @@ export default function RecruitingAuditPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="bigger-need">
         <Container>
           <h2 id="bigger-need" className="max-w-3xl text-3xl leading-tight sm:text-4xl">If the audit points to a bigger need</h2>
@@ -145,7 +157,9 @@ export default function RecruitingAuditPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="py-14 sm:py-20" aria-labelledby="how-the-fee-works">
         <Container>
           <h2 id="how-the-fee-works" className="text-3xl leading-tight sm:text-4xl">How the fee works</h2>
@@ -154,7 +168,9 @@ export default function RecruitingAuditPage() {
           </p>
         </Container>
       </section>
+      </Reveal>
 
+      <Reveal>
       <section className="border-t border-stone-200 py-14 sm:py-20" aria-labelledby="common-questions">
         <Container>
           <h2 id="common-questions" className="text-3xl leading-tight sm:text-4xl">Common questions</h2>
@@ -163,6 +179,7 @@ export default function RecruitingAuditPage() {
           </div>
         </Container>
       </section>
+      </Reveal>
 
       <CTASection
         bookHref="/book?help=operations"

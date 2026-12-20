@@ -4,6 +4,10 @@
 
 :root {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-duration: 520ms;
+  --motion-rise: 16px;
+  --motion-stagger: 70ms;
 }
 
 @layer base {
@@ -62,5 +66,167 @@
 
   .sr-only-focusable {
     @apply sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-[4.75rem] focus:z-[60] focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-ivory;
+  }
+}
+
+/*
+  Editorial motion.
+  Hero entrance is CSS-only so it starts on first paint. The headline uses
+  transform only (opacity stays 1) so it is never invisible waiting on JS.
+  Scroll reveals stay visible until a client effect arms off-screen items,
+  so disabled JS and a slow hydration cannot leave copy at opacity 0.
+*/
+
+@keyframes hero-rise {
+  from { transform: translateY(12px); }
+  to { transform: translateY(0); }
+}
+
+@keyframes hero-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hero-rise {
+  animation: hero-rise 450ms var(--ease-editorial) both;
+}
+
+.hero-in {
+  animation: hero-in 450ms var(--ease-editorial) both;
+}
+
+.hero-d1 { animation-delay: 40ms; }
+.hero-d2 { animation-delay: 70ms; }
+.hero-d3 { animation-delay: 100ms; }
+.hero-d4 { animation-delay: 130ms; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal.is-ready {
+    transition: opacity var(--motion-duration) var(--ease-editorial),
+      transform var(--motion-duration) var(--ease-editorial);
+  }
+
+  .reveal.is-wait {
+    opacity: 0;
+    transform: translateY(var(--motion-rise));
+  }
+
+  .reveal.is-in {
+    opacity: 1;
+    transform: none;
+  }
+
+  .stagger.is-ready > * {
+    transition:
+      opacity 500ms var(--ease-editorial),
+      transform 500ms var(--ease-editorial),
+      border-color 180ms var(--ease-editorial),
+      box-shadow 180ms var(--ease-editorial),
+      background-color 180ms var(--ease-editorial),
+      color 180ms var(--ease-editorial);
+  }
+
+  .stagger.is-wait > * {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  .stagger.is-in > * {
+    opacity: 1;
+    transform: none;
+  }
+
+  .stagger.is-in > :nth-child(2) { transition-delay: var(--motion-stagger); }
+  .stagger.is-in > :nth-child(3) { transition-delay: calc(var(--motion-stagger) * 2); }
+  .stagger.is-in > :nth-child(4) { transition-delay: calc(var(--motion-stagger) * 3); }
+  .stagger.is-in > :nth-child(5) { transition-delay: calc(var(--motion-stagger) * 4); }
+  .stagger.is-in > :nth-child(n + 6) { transition-delay: 320ms; }
+
+  .stagger.is-in > :hover {
+    transition-delay: 0ms;
+  }
+}
+
+.btn-motion {
+  transition:
+    color 180ms var(--ease-editorial),
+    background-color 180ms var(--ease-editorial),
+    border-color 180ms var(--ease-editorial),
+    box-shadow 180ms var(--ease-editorial),
+    transform 180ms var(--ease-editorial);
+}
+
+.card-tint,
+.card-link {
+  transition:
+    border-color 180ms var(--ease-editorial),
+    box-shadow 180ms var(--ease-editorial),
+    transform 180ms var(--ease-editorial),
+    background-color 180ms var(--ease-editorial);
+}
+
+.card-tint:hover,
+.card-link:hover {
+  border-color: #4536d9;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .btn-motion:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px -12px rgba(21, 22, 26, 0.4);
+  }
+
+  .btn-motion.bg-accent:hover,
+  .btn-motion.bg-ink:hover {
+    box-shadow: 0 10px 22px -12px rgba(69, 54, 217, 0.55);
+  }
+
+  .btn-motion:active {
+    transform: translateY(0);
+    box-shadow: none;
+  }
+
+  .btn-motion:disabled,
+  .btn-motion:disabled:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .card-link:hover,
+  .stagger.is-in > .card-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 4px rgba(21, 22, 26, 0.05), 0 16px 36px -18px rgba(69, 54, 217, 0.38);
+  }
+
+  .nudge-arrow [data-arrow] {
+    display: inline-block;
+    transition: transform 180ms var(--ease-editorial);
+  }
+
+  .nudge-arrow:hover [data-arrow],
+  .nudge-arrow:focus-visible [data-arrow] {
+    transform: translateX(3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-in,
+  .hero-rise,
+  .reveal,
+  .reveal.is-wait,
+  .reveal.is-in,
+  .stagger > *,
+  .stagger.is-wait > *,
+  .btn-motion,
+  .btn-motion:hover,
+  .btn-motion:active,
+  .card-link,
+  .card-link:hover,
+  .card-tint,
+  .nudge-arrow [data-arrow] {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
   }
 }

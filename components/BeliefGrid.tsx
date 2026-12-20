@@ -1,4 +1,5 @@
 import type { UnAgencyBelief } from "@/lib/positioning-data";
+import { Stagger } from "@/components/Reveal";
 import { cn } from "@/lib/utils";
 
 export function BeliefGrid({
@@ -11,7 +12,7 @@ export function BeliefGrid({
   className?: string;
 }) {
   return (
-    <div className={cn("grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2", className)}>
+    <Stagger className={cn("grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2", className)}>
       {beliefs.map((belief) => (
         <div
           key={belief.title}
@@ -25,6 +26,6 @@ export function BeliefGrid({
           </p>
         </div>
       ))}
-    </div>
+    </Stagger>
   );
 }
