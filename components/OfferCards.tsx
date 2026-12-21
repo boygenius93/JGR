@@ -6,9 +6,9 @@ import { Reveal, Stagger } from "@/components/Reveal";
 const OFFERS = [
   {
     title: "Sourcing Sprint",
-    meta: "Fixed fee, one role, 2 to 4 weeks",
+    meta: "Fixed fee, one role, 2 weeks",
     who: "Teams that need candidates for one role and can run interviews and offers themselves.",
-    what: "We calibrate the candidate profile, map the market, reach out to candidates and present a shortlist, with a note on why each person is worth interviewing. Your team takes it from interviews through offer.",
+    what: "We calibrate the candidate profile, map the market, reach out to candidates and present a calibrated slate, with a note on why each person is worth interviewing. Your team takes it from interviews through offer. If you want the first phone screens included, live recruiter screening can be added.",
     bookHref: "/book?help=sourcing",
     secondary: { label: "See the Sourcing Sprint", href: "/talent-projects#sourcing-sprint" },
   },

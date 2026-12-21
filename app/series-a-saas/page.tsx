@@ -47,7 +47,7 @@ const DELIVERABLES = [
 const ENGAGEMENTS = [
   {
     title: "Sourcing Sprint",
-    body: "A fixed fee for one role, in 2 to 4 weeks. Built for the sales, customer success, engineering, product, or operations seat a founder is still sourcing around the rest of the week.",
+    body: "A fixed fee for one role, in 2 weeks. Built for the sales, customer success, engineering, product, or operations seat a founder is still sourcing around the rest of the week.",
     href: "/talent-projects/sourcing-sprint",
     label: "See how a Sourcing Sprint works",
   },
@@ -79,7 +79,7 @@ const FAQS: FAQItem[] = [
   {
     question: "What does the timeline look like for one stuck search, and for an ongoing partnership?",
     answer:
-      "One stuck search can be a Sourcing Sprint: a single role over 2 to 4 weeks, ending with a shortlist. An ongoing partnership begins with 90 days and covers the priority searches we name with you. If you want a Recruiting Audit first, we set that timeline when we scope the plan.",
+      "One stuck search can be a Sourcing Sprint: one role over 2 weeks, ending with a calibrated candidate slate. An ongoing partnership begins with 90 days and covers the priority searches we name with you. If you want a Recruiting Audit first, we set that timeline when we scope the plan.",
   },
 ];
 

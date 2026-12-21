@@ -9,7 +9,7 @@ How payment works: You pay for the recruiting work itself, scoped up front. The 
 ## Services
 
 - [Fractional Recruiting](https://www.jgrtalent.com/fractional-recruiting): Foundational and Growth fractional partnerships for one or more priority searches, starting with a 90-day commitment.
-- [Talent Projects](https://www.jgrtalent.com/talent-projects): fixed-scope projects, including a fixed-fee Sourcing Sprint for one role (2 to 4 weeks, ending with a shortlist), a Recruiting Audit with a 30/60/90-day plan, ATS setup, interview design and scorecards.
+- [Talent Projects](https://www.jgrtalent.com/talent-projects): fixed-scope projects, including a fixed-fee Sourcing Sprint for one role (2 weeks, ending with a calibrated candidate slate; optional live recruiter screening for initial phone screens), a Recruiting Audit with a 30/60/90-day plan, ATS setup, interview design and scorecards.
 - [Series A SaaS Teams](https://www.jgrtalent.com/series-a-saas): recruiting for Series A B2B SaaS teams, including teams with no recruiter yet and teams whose solo recruiter has one search nobody can cover, across sales, customer success, engineering, product, operations and finance. Well-funded Seed or Series B teams can use the same work.
 - [Healthcare & Healthtech](https://www.jgrtalent.com/fractional-recruiting/healthcare): fractional recruiting for healthcare and healthtech teams across clinical care, operations, go-to-market, engineering and product.
 

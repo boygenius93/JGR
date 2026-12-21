@@ -88,14 +88,14 @@ export const TALENT_PROJECTS: TalentProject[] = [
     category: "Sourcing",
     name: "Sourcing Sprint",
     description:
-      "We map the market, reach out to candidates and present a shortlist. Your team takes it from interviews through offer.",
+      "We map the market, reach out to candidates and present a calibrated slate. Your team takes it from interviews through offer. Live recruiter screening is an optional add-on for the initial phone screens.",
     deliverables: [
       "Candidate profile calibration",
       "Talent-market mapping",
       "Passive candidate outreach",
       "Candidate presentation",
     ],
-    kicker: "Fixed fee, one role, 2 to 4 weeks",
+    kicker: "Fixed fee, one role, 2 weeks",
     ctaLabel: PRIMARY_CTA_LABEL,
     ctaHref: "/book?help=sourcing",
     secondary: {
