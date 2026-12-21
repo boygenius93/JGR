@@ -14,7 +14,7 @@ export function Positioning() {
           We can take a critical search off a founder&rsquo;s calendar and run it with your hiring managers. We agree up front on what we&rsquo;ll own, what your team will decide, and how we&rsquo;ll work together.
         </p>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-300">
-          At check-ins, you see who we recommend, why they meet the bar we set together, and what needs your decision. If the search isn&rsquo;t moving, we&rsquo;ll show you what we&rsquo;re learning and agree on what to change.
+          Each week, a pipeline update lands in your ATS: who we recommend, why they meet the bar we set together, and what needs your decision. If the search isn&rsquo;t moving, that update shows what we&rsquo;re learning. When we need to agree on a change, calibrate, or review finalists, we get on a live sync.
         </p>
 
         <BeliefGrid beliefs={UN_AGENCY_BELIEFS} dark className="mt-16" />

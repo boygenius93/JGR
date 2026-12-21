@@ -40,7 +40,7 @@ const DELIVERABLES = [
   },
   {
     title: "A pipeline you can see",
-    body: "Weekly pipeline visibility while your team runs interviews and makes the call.",
+    body: "Async weekly pipeline updates in your ATS, with live check-ins whenever calibration or hiring decisions need a conversation.",
   },
 ];
 

@@ -12,7 +12,10 @@ export function Pricing() {
       <section id="partnerships" className="scroll-mt-28 py-16 sm:py-24">
         <Container>
           <Reveal>
-            <SectionHeader title="Choose the partnership that fits your hiring." />
+            <SectionHeader
+              title="Choose the partnership that fits your hiring."
+              description="Weekly pipeline updates run asynchronously inside your ATS with a concise summary of movement, slates, and blockers, and live syncs stay available whenever we need to calibrate on a role, review finalists, or unblock a decision."
+            />
           </Reveal>
 
           <Stagger className="mt-12 grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">

@@ -35,7 +35,8 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
       "Candidate presentation",
       "Interview coordination",
       "Candidate communication",
-      "Weekly pipeline reporting",
+      "Async weekly pipeline updates in your ATS",
+      "Live syncs when calibration or a decision needs a conversation",
       "Hiring-manager partnership",
     ],
     ctaLabel: PRIMARY_CTA_LABEL,
@@ -49,7 +50,7 @@ export const FRACTIONAL_PLANS: FractionalPlan[] = [
     bestFor: "For companies actively scaling and hiring across multiple functions.",
     features: [
       "Everything in Foundational",
-      "Weekly pipeline updates and role calibration",
+      "Ongoing role calibration",
       "Talent-market mapping",
       "Interview process optimization",
       "Working inside your ATS on the searches you hand off",

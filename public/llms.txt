@@ -2,7 +2,7 @@
 
 > JGR Talent (Just Genius Recruiting) is a fractional recruiting firm that runs recruiting alongside growing teams. JGR Talent works with Series A B2B SaaS teams of 15 to 75 people and with growing teams at other stages too, including well-funded Seed teams. We recruit for healthcare and healthtech teams across clinical care, operations and go-to-market. Tagline: "Hand off what's stuck. We run it alongside your team."
 
-JGR Talent is co-founded by Derek Johnson (Co-Founder & Chief Executive Officer) and Simone King (Co-Founder & Chief Operating Officer). We agree up front on what we will own, what your team will decide, and how we will work together. Your team keeps the hiring decision.
+JGR Talent is co-founded by Derek Johnson (Co-Founder & Chief Executive Officer) and Simone King (Co-Founder & Chief Operating Officer). We agree up front on what we will own, what your team will decide, and how we will work together. Weekly pipeline updates run asynchronously inside your ATS with a concise summary of movement, slates, and blockers, and live syncs stay available whenever we need to calibrate on a role, review finalists, or unblock a decision. Your team keeps the hiring decision.
 
 How payment works: You pay for the recruiting work itself, scoped up front. The fee covers the recruiting work we agree on, and it stays the same whether or not you make a hire.
 
@@ -18,7 +18,7 @@ How payment works: You pay for the recruiting work itself, scoped up front. The 
 - [About the co-founders](https://www.jgrtalent.com/about): Derek Johnson and Simone King.
 - [Partner referral guide](https://www.jgrtalent.com/partners): for VC talent partners, fractional COOs, CFOs, and HR leads, and startup advisors introducing a founder or People lead when a key search is stuck.
 - [Who We Help](https://www.jgrtalent.com/who-we-help): the teams and roles we recruit for.
-- [FAQ](https://www.jgrtalent.com/faq): direct answers on fractional recruiting, pricing approach, engagement length and what your team still owns.
+- [FAQ](https://www.jgrtalent.com/faq): direct answers on fractional recruiting, pricing approach, engagement length, weekly pipeline updates and what your team still owns.
 - [Book a Hiring Call](https://www.jgrtalent.com/book): a 30-minute call with Derek or Simone.
 - [Contact](https://www.jgrtalent.com/contact)
 

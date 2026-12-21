@@ -16,7 +16,7 @@ const OFFERS = [
     title: "Fractional Partnership: Foundational or Growth",
     meta: "90-day initial commitment",
     who: "Teams with one or more priority searches that need someone to own recruiting. Foundational covers one or two priority searches. Growth covers several searches across teams.",
-    what: "We run the agreed searches with your hiring managers, from role intake and sourcing through screening and interview coordination. Growth adds weekly pipeline updates and role calibration, talent-market mapping and hiring planning.",
+    what: "We run the agreed searches with your hiring managers, from role intake and sourcing through screening and interview coordination. Weekly updates land in your ATS, with a live sync when calibration or a hiring decision needs a conversation. Growth also adds ongoing role calibration, talent-market mapping and hiring planning.",
     bookHref: "/book?help=search",
     secondary: { label: "Compare Foundational and Growth", href: "/fractional-recruiting#partnerships" },
   },

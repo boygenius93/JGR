@@ -40,6 +40,11 @@ const FAQS: FAQItem[] = [
       "The hiring decision, always. You run interviews and decide who gets the offer, unless we agree otherwise. You also keep the scorecards, process and market intel we build together.",
   },
   {
+    question: "How do weekly pipeline updates work?",
+    answer:
+      "Weekly pipeline updates run asynchronously inside your ATS with a concise summary of movement, slates, and blockers, and live syncs stay available whenever we need to calibrate on a role, review finalists, or unblock a decision.",
+  },
+  {
     question: "What is fractional recruiting?",
     answer:
       "Part-time recruiting for the searches we agree to own. We work with your founders, hiring managers and recruiters. No new full-time seat required.",

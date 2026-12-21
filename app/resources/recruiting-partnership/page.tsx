@@ -111,6 +111,7 @@ export default function HowWeWorkPage() {
               <p className="eyebrow">Part-time recruiting partner</p>
               <h3 className="mt-3 text-2xl text-ink">Fractional Partnership</h3>
               <p className="mt-3 leading-relaxed text-stone-700">For teams with several searches and a gap in coverage, including teams that already have a recruiter. We agree on the searches we&rsquo;ll own and work inside your process. Foundational and Growth begin with a 90-day commitment. You pay for the recruiting work itself, scoped up front.</p>
+              <p className="mt-3 leading-relaxed text-stone-700">Weekly pipeline updates run asynchronously inside your ATS with a concise summary of movement, slates, and blockers, and live syncs stay available whenever we need to calibrate on a role, review finalists, or unblock a decision.</p>
             </article>
           </Stagger>
         </Container>
@@ -136,7 +137,7 @@ export default function HowWeWorkPage() {
               <p className="eyebrow">Week 2</p>
               <h3 className="mt-3 text-xl text-ink">Start outreach and review the trade-offs</h3>
               <p className="mt-3 leading-relaxed text-stone-700">JGR Talent starts sourcing and screening. We review what candidates are responding to and where the brief might be too narrow. For example, if strong candidates have led similar migrations on a different stack, we decide together whether that tooling requirement can flex.</p>
-              <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> a shared pipeline view and a short update on outreach, early screening signals, and any decisions that could improve the search.</p>
+              <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> an async update in your ATS on outreach, early screening signals, and any decisions that could improve the search.</p>
             </article>
           </Stagger>
           <Reveal>
@@ -164,8 +165,8 @@ export default function HowWeWorkPage() {
             <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <p className="eyebrow">Week 2</p>
               <h3 className="mt-3 text-xl text-ink">Start outreach and review what we&rsquo;re learning</h3>
-              <p className="mt-3 leading-relaxed text-stone-700">JGR Talent starts sourcing in your recruiting tools and runs initial screens as candidates are ready. We review the pipeline together and use early feedback to decide whether to adjust the profile, compensation, or search strategy.</p>
-              <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> a shared pipeline view and a short update on who we&rsquo;re reaching, what we&rsquo;re hearing, and what needs a decision.</p>
+              <p className="mt-3 leading-relaxed text-stone-700">JGR Talent starts sourcing in your recruiting tools and runs initial screens as candidates are ready. The weekly update lands in your ATS. When early feedback says the profile, compensation, or search strategy should change, we get on a live sync and decide together.</p>
+              <p className="mt-3 leading-relaxed text-stone-700"><strong>What you get:</strong> an async update in your ATS on who we&rsquo;re reaching, what we&rsquo;re hearing, and what needs a decision.</p>
             </article>
           </Stagger>
           <Reveal>
