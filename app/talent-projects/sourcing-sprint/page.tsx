@@ -11,7 +11,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Sourcing Sprint: A Shortlist for One Role",
   description:
-    "A fixed-fee Sourcing Sprint from JGR Talent: we map the market, reach out to candidates for one role and present a shortlist in 2 to 4 weeks. Your team runs interviews and offers.",
+    "A fixed-fee Sourcing Sprint from JGR Talent: one role in 2 weeks, ending with a calibrated candidate slate. Optional live recruiter screening covers initial phone screens. Your team runs interviews and offers.",
   path: "/talent-projects/sourcing-sprint",
 });
 
@@ -30,7 +30,7 @@ const COVERS = [
   },
   {
     title: "Candidate presentation.",
-    body: "You get a shortlist and a reason each person is worth the interview.",
+    body: "You get a calibrated slate and a reason each person is worth the interview.",
   },
 ];
 
@@ -38,11 +38,16 @@ const FAQS: FAQItem[] = [
   {
     question: "Can we bring you in for just one search or a short sprint?",
     answer:
-      "Yes. The Sourcing Sprint covers one role over 2 to 4 weeks and ends with a shortlist; your team runs interviews and offers. If you want us to run one search through offer support, we can scope that separately as a defined project.",
+      "Yes. The Sourcing Sprint covers one role over 2 weeks and ends with a calibrated candidate slate. Your team runs interviews and offers. If you want us to run one search through offer support, we can scope that separately as a defined project.",
   },
   {
     question: "How long does a Sourcing Sprint take?",
-    answer: "A Sourcing Sprint runs 2 to 4 weeks and ends with a shortlist.",
+    answer: "A Sourcing Sprint runs 2 weeks. You get a calibrated candidate slate for that role, and your team runs interviews and offers.",
+  },
+  {
+    question: "Can you run the initial phone screens?",
+    answer:
+      "Yes. Live recruiter screening is an optional add-on for teams that want those screens included with the slate. Later interviews and the hiring decision stay with your team.",
   },
   {
     question: "Do you charge per hire?",
@@ -84,9 +89,12 @@ export default function SourcingSprintPage() {
             A Sourcing Sprint for one role.
           </h1>
           <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-700">
-            JGR Talent (Just Genius Recruiting) runs a Sourcing Sprint when your team needs candidates for one role and can run interviews and offers itself. We map the market, reach out to candidates and present a shortlist, with a note on why each person is worth interviewing. Your team takes it from interviews through offer.
+            JGR Talent (Just Genius Recruiting) runs a Sourcing Sprint when your team needs candidates for one role and can run interviews and offers itself. Over 2 weeks we map the market, reach out to candidates and present a calibrated slate, with a note on why each person is worth interviewing. Your team takes it from interviews through offer.
           </p>
-          <p className="hero-in hero-d3 mt-4 italic text-stone-600">Fixed fee, one role, 2 to 4 weeks</p>
+          <p className="hero-in hero-d2 mt-4 max-w-2xl text-lg leading-relaxed text-stone-700">
+            Live recruiter screening is available as an add-on if you want JGR Talent to handle the initial phone screens in addition to the slate.
+          </p>
+          <p className="hero-in hero-d3 mt-4 italic text-stone-600">Fixed fee, one role, 2 weeks</p>
           <div className="hero-in hero-d4 mt-8">
             <Button href="/book?help=sourcing" size="lg" trackId="sourcing_sprint_hero_book">
               {PRIMARY_CTA_LABEL}
@@ -130,7 +138,7 @@ export default function SourcingSprintPage() {
         <Container>
           <h2 id="what-you-get" className="text-3xl leading-tight sm:text-4xl">What you get</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
-            A shortlist for one role, and a note on why each person is worth your team&apos;s time.
+            A calibrated candidate slate for one role, and a note on why each person is worth your team&apos;s time.
           </p>
         </Container>
       </section>
@@ -190,7 +198,7 @@ export default function SourcingSprintPage() {
       <CTASection
         bookHref="/book?help=sourcing"
         heading="Tell us who you need to find."
-        body="Bring one role and what makes someone worth interviewing. In 30 minutes, we’ll talk through the market, the shortlist and what your team runs from there."
+        body="Bring one role and what makes someone worth interviewing. In 30 minutes, we’ll talk through the market, the slate and what your team runs from there."
       />
     </>
   );

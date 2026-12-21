@@ -6,9 +6,9 @@ import { Reveal, Stagger } from "@/components/Reveal";
 const OFFERS = [
   {
     title: "Sourcing Sprint",
-    meta: "Fixed fee, one role, 2 to 4 weeks",
+    meta: "Fixed fee, one role, 2 weeks",
     who: "Teams that need candidates for one role and can run interviews and offers themselves.",
-    what: "We calibrate the candidate profile, map the market, reach out to candidates and present a shortlist, with a note on why each person is worth interviewing. Your team takes it from interviews through offer.",
+    what: "We calibrate the candidate profile, map the market, reach out to candidates and present a calibrated slate, with a note on why each person is worth interviewing. Your team takes it from interviews through offer. If you want the first phone screens included, live recruiter screening can be added.",
     bookHref: "/book?help=sourcing",
     secondary: { label: "See the Sourcing Sprint", href: "/talent-projects#sourcing-sprint" },
   },
@@ -16,7 +16,7 @@ const OFFERS = [
     title: "Fractional Partnership: Foundational or Growth",
     meta: "90-day initial commitment",
     who: "Teams with one or more priority searches that need someone to own recruiting. Foundational covers one or two priority searches. Growth covers several searches across teams.",
-    what: "We run the agreed searches with your hiring managers, from role intake and sourcing through screening and interview coordination. Growth adds weekly pipeline updates and role calibration, talent-market mapping and hiring planning.",
+    what: "We run the agreed searches with your hiring managers, from role intake and sourcing through screening and interview coordination. Weekly updates land in your ATS, with a live sync when calibration or a hiring decision needs a conversation. Growth also adds ongoing role calibration, talent-market mapping and hiring planning.",
     bookHref: "/book?help=search",
     secondary: { label: "Compare Foundational and Growth", href: "/fractional-recruiting#partnerships" },
   },

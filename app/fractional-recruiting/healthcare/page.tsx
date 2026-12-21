@@ -17,7 +17,7 @@ const HEALTHCARE_TESTIMONIALS = TESTIMONIALS.filter(
 const HEALTHCARE_ENGAGEMENTS = [
   {
     title: "Sourcing Sprint",
-    body: "One clinical, care-ops, or health-system role, on a fixed fee, finished in 2 to 4 weeks. Your clinical and operating leaders get a shortlist they can interview.",
+    body: "One clinical, care-ops, or health-system role, on a fixed fee, finished in 2 weeks. Your clinical and operating leaders get a calibrated slate they can interview.",
     href: "/talent-projects/sourcing-sprint",
     label: "How the Sourcing Sprint works",
   },

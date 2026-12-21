@@ -17,7 +17,7 @@ const FAQS: FAQItem[] = [
   {
     question: "Can we bring you in for just one search or a short sprint?",
     answer:
-      "Yes. The Sourcing Sprint covers one role over 2 to 4 weeks and ends with a shortlist; your team runs interviews and offers. If you want us to run one search through offer support, we can scope that separately as a defined project.",
+      "Yes. The Sourcing Sprint covers one role over 2 weeks and ends with a calibrated candidate slate. Your team runs interviews and offers. Live recruiter screening can be added when you want the initial phone screens included. If you want us to run one search through offer support, we can scope that separately as a defined project.",
   },
   {
     question: "How does pricing work?",
@@ -32,12 +32,17 @@ const FAQS: FAQItem[] = [
   {
     question: "How long are engagements?",
     answer:
-      "A Sourcing Sprint runs 2 to 4 weeks. Foundational and Growth fractional partnerships start with a 90-day commitment. Talent project timelines are agreed when we scope the work.",
+      "A Sourcing Sprint runs 2 weeks. Foundational and Growth fractional partnerships start with a 90-day commitment. Talent project timelines are agreed when we scope the work.",
   },
   {
     question: "What does our team still own?",
     answer:
       "The hiring decision, always. You run interviews and decide who gets the offer, unless we agree otherwise. You also keep the scorecards, process and market intel we build together.",
+  },
+  {
+    question: "How do weekly pipeline updates work?",
+    answer:
+      "Weekly pipeline updates run asynchronously inside your ATS with a concise summary of movement, slates, and blockers, and live syncs stay available whenever we need to calibrate on a role, review finalists, or unblock a decision.",
   },
   {
     question: "What is fractional recruiting?",

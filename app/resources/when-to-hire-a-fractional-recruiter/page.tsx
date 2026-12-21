@@ -37,7 +37,7 @@ const CHECKLIST = [
   "Which approved role is at risk, and what business milestone depends on it?",
   "Where does the work stop today: sourcing, screens, scheduling, or decision-making?",
   "Which searches should your current recruiter keep, and why?",
-  "What exactly should a partner own, and what will you review together each week?",
+  "What exactly should a partner own, and how will weekly pipeline updates show up in your ATS?",
   "When does the extra coverage end or come back in-house?",
 ];
 
@@ -149,9 +149,9 @@ export default function FractionalRecruiterGuide() {
               {CHECKLIST.map((question) => <li key={question}>{question}</li>)}
             </ol>
             <p className="mt-4">
-              In the first review, look at what&rsquo;s reaching the hiring manager, why
-              candidates are being screened out, and where the timeline is slipping. That
-              tells you whether to adjust the role, the search, or your interview process.
+              In the first pipeline update, look at what&rsquo;s reaching the hiring manager, why
+              candidates are being screened out, and where the timeline is slipping. A live
+              sync is there when you need to adjust the role, the search, or your interview process.
             </p>
           </section>
           </Reveal>

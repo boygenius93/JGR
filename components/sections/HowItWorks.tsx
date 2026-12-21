@@ -53,7 +53,7 @@ export function HowItWorks() {
             We can take a critical search off a founder&rsquo;s calendar and run it with your hiring managers. Before we start, we name what we&rsquo;ll run and what stays with you.
           </p>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
-            At check-ins, you see who we recommend, why they meet the bar we set together, and what needs your decision. If the search isn&rsquo;t moving, we&rsquo;ll show you what we&rsquo;re learning and agree on what to change.
+            Each week, a pipeline update lands in your ATS: who we recommend, why they meet the bar we set together, and what needs your decision. If the search isn&rsquo;t moving, that update shows what we&rsquo;re learning. When we need to agree on a change, calibrate, or review finalists, we get on a live sync.
           </p>
         </Reveal>
 
