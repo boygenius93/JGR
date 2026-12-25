@@ -5,8 +5,17 @@ import { track } from "@vercel/analytics";
 import { UTM_KEYS, effectiveUtms, isCalendlyUrl, type UtmParams } from "@/lib/attribution";
 import { captureInquirySource } from "@/lib/inquiry-source";
 
-// Set GA4_MEASUREMENT_ID only after the GA4 tag is installed. Example: "G-XXXXXXXXXX"
-const GA4_MEASUREMENT_ID: string | null = null;
+const GA4_MEASUREMENT_ID_PATTERN = /^G-[A-Z0-9]+$/i;
+
+/**
+ * GA4 measurement ID from the public env var. Blank, malformed, or
+ * placeholder values stay gated so booked-call events do not fire.
+ */
+function ga4MeasurementId(): string | null {
+  const raw = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID?.trim();
+  if (!raw || !GA4_MEASUREMENT_ID_PATTERN.test(raw)) return null;
+  return raw;
+}
 
 // Set only when Google Ads launches. Example: "AW-XXXXXXXXX/AbCdEfGhIj"
 const GOOGLE_ADS_BOOKED_CALL_SEND_TO: string | null = null;
@@ -82,7 +91,7 @@ function trackLinkedInBookedCall() {
 }
 
 function trackGa4BookedCall(source: string) {
-  if (!GA4_MEASUREMENT_ID || typeof window.gtag !== "function") return;
+  if (!ga4MeasurementId() || typeof window.gtag !== "function") return;
   try {
     window.gtag("event", "generate_lead", {
       lead_source: source,

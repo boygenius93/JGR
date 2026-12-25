@@ -6,9 +6,12 @@ import { getTalentIntakeConfig } from "@/lib/talent-network";
 
 export const metadata = buildPageMetadata({
   title: "Privacy Policy",
-  description: "How JGR Talent (Just Genius Recruiting) collects, uses and protects your information.",
+  description:
+    "How Just Genius Recruitment Solutions d/b/a JGR Talent collects, uses, and protects your information.",
   path: "/privacy",
 });
+
+const linkClass = "text-accent hover:text-accent-dim";
 
 export default function PrivacyPage() {
   return (
@@ -22,13 +25,14 @@ export default function PrivacyPage() {
       <Container>
         <div className="max-w-3xl">
           <h1 className="text-3xl leading-[1.1] text-ink sm:text-4xl">Privacy Policy</h1>
-          <p className="mt-4 text-sm text-stone-500">Effective Date: August 29, 2026</p>
+          <p className="mt-4 text-sm text-stone-500">Effective Date: December 24, 2026</p>
 
           <div className="mt-10 space-y-10 text-stone-600">
             <p>
-              {SITE_NAME} (Just Genius Recruiting) (&ldquo;JGR Talent,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or
-              &ldquo;our&rdquo;) respects your privacy. This Privacy Policy explains how we
-              collect, use, and protect information when you visit our website, contact us,
+              Just Genius Recruitment Solutions d/b/a JGR Talent (&ldquo;JGR Talent,&rdquo;
+              &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects your privacy.
+              The JGR Talent DBA filing is pending completion. This Privacy Policy explains how
+              we collect, use, and protect information when you visit our website, contact us,
               or otherwise interact with JGR Talent.
             </p>
 
@@ -46,6 +50,11 @@ export default function PrivacyPage() {
                 automatically process limited technical information necessary to operate,
                 secure, and deliver the website, such as your IP address, browser or device
                 information, and request or server log information.
+              </p>
+              <p className="mt-4">
+                We also use third-party analytics and measurement providers to understand how
+                the website is used. Those providers are described in Cookies, Analytics, and
+                Advertising Technologies below.
               </p>
               <p className="mt-4">
                 If you choose to book a call through our website, this is handled through
@@ -78,7 +87,7 @@ export default function PrivacyPage() {
                 <p className="mt-4">
                   We limit access to people handling recruiting for JGR Talent, and we ask before forwarding your résumé to
                   a client. You can ask us to stop contacting you or to update or delete your information at{" "}
-                  <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-dim">{CONTACT_EMAIL}</a>.
+                  <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>{CONTACT_EMAIL}</a>.
                 </p>
               </Section>
             )}
@@ -113,7 +122,8 @@ export default function PrivacyPage() {
               </p>
               <p className="mt-4">
                 These providers may process information on our behalf as necessary to provide
-                their services.
+                their services. This includes third-party analytics and measurement providers
+                described in Cookies, Analytics, and Advertising Technologies below.
               </p>
               <p className="mt-4">
                 We may also disclose information when required by law, to protect our rights
@@ -122,8 +132,102 @@ export default function PrivacyPage() {
               </p>
             </Section>
 
+            <Section title="Cookies, Analytics, and Advertising Technologies">
+              <p>
+                We use the following technologies to operate the website, measure traffic, and
+                understand which pages and campaigns lead to inquiries or booked calls.
+              </p>
+              <p className="mt-4">
+                <strong className="font-semibold text-ink">Vercel Analytics.</strong> We use
+                Vercel Analytics (@vercel/analytics) for aggregate, privacy-focused website
+                analytics and interaction measurement, such as page views, clicks on booking
+                links, and booking completions.
+              </p>
+              <p className="mt-4">
+                <strong className="font-semibold text-ink">Google Analytics 4 (GA4).</strong>{" "}
+                When enabled, we use Google Analytics 4 to measure visits, traffic sources,
+                pages viewed, and conversion events. GA4 uses cookies or similar technologies.
+                We do not send names, emails, or other personal details in custom events.
+                Google&rsquo;s handling of this information is described in{" "}
+                <a
+                  href="https://policies.google.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  Google&rsquo;s Privacy Policy
+                </a>
+                . You can opt out of Google Analytics with the{" "}
+                <a
+                  href="https://tools.google.com/dlpage/gaoptout"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  Google Analytics Opt-out Browser Add-on
+                </a>
+                .
+              </p>
+              <p className="mt-4">
+                <strong className="font-semibold text-ink">LinkedIn Insight Tag.</strong> We
+                use the LinkedIn Insight Tag, a third-party measurement and advertising tag
+                provided by LinkedIn, to measure website visits, campaign conversions such as
+                booked calls, and aggregated audience insights or retargeting.
+                LinkedIn&rsquo;s handling of this information is described in{" "}
+                <a
+                  href="https://www.linkedin.com/legal/privacy-policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  LinkedIn&rsquo;s Privacy Policy
+                </a>
+                . You can manage LinkedIn advertising and cookie settings through{" "}
+                <a
+                  href="https://www.linkedin.com/psettings/guest-controls"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  LinkedIn&rsquo;s guest controls
+                </a>
+                .
+              </p>
+              <p className="mt-4">
+                <strong className="font-semibold text-ink">Browser session storage.</strong>{" "}
+                During a visit, the website may store temporary entries in your
+                browser&rsquo;s sessionStorage under the keys jgr-utm and jgr-inquiry-source.
+                These entries stay in the current tab session and do not use cookies. They
+                carry campaign UTM parameters (utm_source, utm_medium, utm_campaign,
+                utm_content, utm_term), the landing page path, and the referring domain host
+                for up to 30 minutes so inquiry attribution can be passed to /book, inquiry
+                forms, and Calendly.
+              </p>
+              <p className="mt-4">
+                If we launch additional advertising tools in the future, we will update this
+                policy.
+              </p>
+            </Section>
+
             <Section title="We Do Not Sell Your Information">
-              <p>We do not sell your personal information.</p>
+              <p>
+                JGR Talent does not sell personal information for monetary consideration.
+              </p>
+              <p className="mt-4">
+                Certain third-party analytics or advertising technologies, such as the
+                LinkedIn Insight Tag and Google Analytics, may be considered
+                &ldquo;sharing,&rdquo; targeted advertising, or cross-context behavioral
+                advertising under some state privacy laws.
+              </p>
+              <p className="mt-4">
+                You can manage or limit these technologies through your browser settings, the
+                opt-out links in Cookies, Analytics, and Advertising Technologies above, or by
+                emailing{" "}
+                <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
+                  {CONTACT_EMAIL}
+                </a>
+                .
+              </p>
             </Section>
 
             <Section title="Data Security">
@@ -167,6 +271,16 @@ export default function PrivacyPage() {
               <p className="mt-4">
                 We will evaluate and respond to applicable privacy requests in accordance with
                 relevant legal requirements.
+              </p>
+              <p className="mt-4">
+                You can also manage cookies and similar technologies through your browser
+                settings. The Google Analytics and LinkedIn opt-out links in Cookies,
+                Analytics, and Advertising Technologies above describe additional controls.
+                For privacy requests or opt-out questions, email{" "}
+                <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
+                  {CONTACT_EMAIL}
+                </a>
+                .
               </p>
             </Section>
 
@@ -212,9 +326,9 @@ export default function PrivacyPage() {
                 privacy-related request, please contact:
               </p>
               <p className="mt-4 text-ink">
-                {SITE_NAME}
+                Just Genius Recruitment Solutions d/b/a {SITE_NAME}
                 <br />
-                <a href={`mailto:${CONTACT_EMAIL}`} className="text-accent hover:text-accent-dim">
+                <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
                   {CONTACT_EMAIL}
                 </a>
               </p>
