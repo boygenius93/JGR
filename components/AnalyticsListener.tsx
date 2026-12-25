@@ -5,6 +5,22 @@ import { track } from "@vercel/analytics";
 import { UTM_KEYS, effectiveUtms, isCalendlyUrl, type UtmParams } from "@/lib/attribution";
 import { captureInquirySource } from "@/lib/inquiry-source";
 
+// Set GA4_MEASUREMENT_ID only after the GA4 tag is installed. Example: "G-XXXXXXXXXX"
+const GA4_MEASUREMENT_ID: string | null = null;
+
+// Set only when Google Ads launches. Example: "AW-XXXXXXXXX/AbCdEfGhIj"
+const GOOGLE_ADS_BOOKED_CALL_SEND_TO: string | null = null;
+
+const BOOKING_DEDUPE_MS = 5000;
+let lastBookingAt = 0;
+
+declare global {
+  interface Window {
+    lintrk?: (action: "track", data: { conversion_id: number }) => void;
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 function trackSafe(name: string, properties?: Record<string, string>) {
   try {
     track(name, properties);
@@ -31,6 +47,63 @@ function contextProps(help: string): Record<string, string> {
   if (source.landingPage) props.landing_page = source.landingPage;
   if (source.referrerHost) props.referrer_host = source.referrerHost;
   return { ...props, ...utmProps(effectiveUtms()) };
+}
+
+/** utm_source, then referrer host, then direct. Never a full referrer URL. */
+function bookingSource(): string {
+  const utmSource = effectiveUtms().utm_source;
+  if (utmSource) return utmSource;
+  const referrerHost = captureInquirySource().referrerHost;
+  if (referrerHost) return referrerHost;
+  return "direct";
+}
+
+/**
+ * LinkedIn Campaign Manager conversion ID. Unset, blank, or non-numeric
+ * values stay gated so lintrk does not fire until a real ID is supplied.
+ */
+function linkedInBookedCallConversionId(): number | null {
+  const raw = process.env.NEXT_PUBLIC_LINKEDIN_BOOKED_CALL_CONVERSION_ID;
+  if (!raw) return null;
+  const trimmed = raw.trim();
+  if (!/^[1-9]\d*$/.test(trimmed)) return null;
+  const parsed = Number(trimmed);
+  return Number.isSafeInteger(parsed) ? parsed : null;
+}
+
+function trackLinkedInBookedCall() {
+  const conversionId = linkedInBookedCallConversionId();
+  if (!conversionId || typeof window.lintrk !== "function") return;
+  try {
+    window.lintrk("track", { conversion_id: conversionId });
+  } catch {
+    // Conversion pixels must never block a booking.
+  }
+}
+
+function trackGa4BookedCall(source: string) {
+  if (!GA4_MEASUREMENT_ID || typeof window.gtag !== "function") return;
+  try {
+    window.gtag("event", "generate_lead", {
+      lead_source: source,
+      method: "calendly",
+      page_path: window.location.pathname,
+    });
+    window.gtag("event", "booked_discovery_call", {
+      lead_source: source,
+      method: "calendly",
+      page_path: window.location.pathname,
+    });
+  } catch {
+    // Conversion pixels must never block a booking.
+  }
+}
+
+function trackGoogleAdsBookedCall() {
+  // Leave gated until Google Ads launches and a conversion action exists.
+  // if (GOOGLE_ADS_BOOKED_CALL_SEND_TO && typeof window.gtag === "function") {
+  //   window.gtag("event", "conversion", { send_to: GOOGLE_ADS_BOOKED_CALL_SEND_TO });
+  // }
 }
 
 function ctaLocation(target: Element, anchor: HTMLElement, fallback: string): string {
@@ -100,8 +173,24 @@ export function AnalyticsListener() {
       if (event.origin !== "https://calendly.com") return;
       const data = event.data as { event?: string } | null;
       if (!data || data.event !== "calendly.event_scheduled") return;
+
+      // Guard against a duplicate postMessage for the same booking.
+      const now = Date.now();
+      if (now - lastBookingAt < BOOKING_DEDUPE_MS) return;
+      lastBookingAt = now;
+
       const help = new URLSearchParams(window.location.search).get("help") || "general";
-      trackSafe("booking_completed", contextProps(help));
+      const completed = contextProps(help);
+      const source = bookingSource();
+
+      // Keep booking_completed for historical Vercel reporting.
+      trackSafe("booking_completed", completed);
+      // Cross-channel name. Drop this call if reporting should keep one Vercel event.
+      trackSafe("booked_call", { source, ...completed });
+
+      trackLinkedInBookedCall();
+      trackGa4BookedCall(source);
+      trackGoogleAdsBookedCall();
     }
 
     document.addEventListener("click", handleClick);

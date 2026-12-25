@@ -40,6 +40,7 @@ npm run build       # production build
 | `RESEND_FROM_EMAIL` | No | Verified sending address in Resend (e.g. `JGR Talent <hello@jgrtalent.com>`). Falls back to Resend's shared test sender, which works for development but should be replaced with a verified domain before launch. |
 | `NEXT_PUBLIC_BOOKING_URL` | No | Calendly (or similar) link. When set, primary CTAs deep-link to it instead of scrolling to the on-page contact form. |
 | `NEXT_PUBLIC_SITE_URL` | No (defaults to a placeholder) | Canonical URL used in metadata, sitemap, and Open Graph tags. Set this to the real production domain. |
+| `NEXT_PUBLIC_LINKEDIN_BOOKED_CALL_CONVERSION_ID` | No | Numeric LinkedIn Campaign Manager conversion ID for a completed Calendly booking. Leave unset until the conversion exists. The Insight Tag stays loaded either way. |
 
 See `.env.example` for the full list with inline comments.
 
@@ -62,7 +63,10 @@ See `.env.example` for the full list with inline comments.
   click listener that fires a Vercel Analytics custom event for any element
   carrying `data-track="event_name"` — see `Button`'s `trackId` prop. This
   keeps conversion tracking (form started/submitted, booking click, email
-  click) out of individual component logic.
+  click) out of individual component logic. The same component listens once
+  for Calendly `calendly.event_scheduled` and records `booking_completed`
+  plus `booked_call`. LinkedIn, GA4, and Google Ads booking conversions stay
+  gated until their IDs exist.
 - **Design tokens** (charcoal/ivory/indigo palette, type scale) live in
   `tailwind.config.ts` and `app/globals.css`. Reusable UI primitives are in
   `components/` (Button, Container, SectionHeader, cards, FAQ accordion);
