@@ -6,8 +6,10 @@ const LINKEDIN_PARTNER_ID = "10346298";
 const LINKEDIN_INSIGHT_PIXEL = `https://px.ads.linkedin.com/collect/?pid=${LINKEDIN_PARTNER_ID}&fmt=gif`;
 
 /**
- * Site-wide LinkedIn Insight Tag. URL conversions are configured in
- * Campaign Manager, so this only loads the partner tag.
+ * Site-wide LinkedIn Insight Tag. This loads partner ID 10346298.
+ * Event-specific booked-call conversions fire from AnalyticsListener
+ * only after NEXT_PUBLIC_LINKEDIN_BOOKED_CALL_CONVERSION_ID is a
+ * positive integer from Campaign Manager.
  * Inline init and loader stay in one afterInteractive script so the
  * partner id is registered once and insight.min.js is not injected twice.
  */
