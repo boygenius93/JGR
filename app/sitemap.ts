@@ -23,28 +23,28 @@ const PUBLIC_ROUTES = [
   "/privacy",
 ];
 
-// W3C content-change dates, not the build time. 2026-12-16 is the date this
-// branch replaces the company graph rendered on every listed URL. Inner pages
-// also gain breadcrumb markup, and title or description edits use that date.
+// W3C content-change dates in America/New_York, not the build time.
+// Each lastmod is the latest substantive copy or page-content commit for that
+// route. Site-wide schema, tracking tags, and motion-only edits do not bump it.
 const LAST_MODIFIED: Record<string, string> = {
-  "/": "2026-12-16",
-  "/series-a-saas": "2026-12-16",
-  "/fractional-recruiting": "2026-12-16",
-  "/fractional-recruiting/healthcare": "2026-12-16",
-  "/talent-projects": "2026-12-16",
-  "/talent-projects/sourcing-sprint": "2026-12-16",
-  "/talent-projects/recruiting-audit": "2026-12-16",
-  "/who-we-help": "2026-12-16",
-  "/about": "2026-12-16",
+  "/": "2026-12-20",
+  "/series-a-saas": "2026-12-20",
+  "/fractional-recruiting": "2026-12-20",
+  "/fractional-recruiting/healthcare": "2026-12-20",
+  "/talent-projects": "2026-12-20",
+  "/talent-projects/sourcing-sprint": "2026-12-20",
+  "/talent-projects/recruiting-audit": "2026-12-18",
+  "/who-we-help": "2026-12-18",
+  "/about": "2026-12-18",
   "/partners": "2026-12-19",
-  "/faq": "2026-12-16",
-  "/contact": "2026-12-16",
-  "/book": "2026-12-16",
-  "/resources/recruiting-partnership": "2026-12-16",
+  "/faq": "2026-12-20",
+  "/contact": "2026-12-18",
+  "/book": "2026-12-18",
+  "/resources/recruiting-partnership": "2026-12-20",
   "/resources/first-sales-hire": "2026-12-16",
-  "/resources/when-to-hire-a-fractional-recruiter": "2026-12-16",
+  "/resources/when-to-hire-a-fractional-recruiter": "2026-12-20",
   [BRIEF_PATH]: "2026-12-16",
-  "/privacy": "2026-12-16",
+  "/privacy": "2026-12-24",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
