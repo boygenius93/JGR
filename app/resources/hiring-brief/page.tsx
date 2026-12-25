@@ -6,7 +6,7 @@ import { SectionJumpLink } from "@/components/SectionJumpLink";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { buildPageMetadata } from "@/lib/metadata";
 import { Reveal, Stagger } from "@/components/Reveal";
-import { BRIEF_PATH } from "@/lib/hiring-brief";
+import { BRIEF_PATH, HIRING_BRIEF_ISSUES, ISSUE_1 } from "@/lib/hiring-brief";
 
 export const metadata = buildPageMetadata({
   title: "The Hiring Brief: SaaS Hiring Newsletter",
@@ -42,24 +42,27 @@ export default function HiringBriefPage() {
               One hiring decision and one practical tool every other week, for leaders building teams in SaaS.
             </p>
             <div className="hero-in hero-d3 mt-7 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <SectionJumpLink href="#subscribe" trackId="brief_hero_subscribe" className="btn-motion inline-flex min-h-12 items-center justify-center rounded-md bg-ivory px-5 py-3 text-sm font-bold text-ink hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
-                Get the first issue <span aria-hidden="true" className="ml-2">↓</span>
+              <Link href={ISSUE_1.path} data-track="brief_hero_read_issue_1" className="btn-motion inline-flex min-h-12 items-center justify-center rounded-md bg-ivory px-5 py-3 text-sm font-bold text-ink hover:bg-accent-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
+                Read Issue 1
+              </Link>
+              <SectionJumpLink href="#subscribe" trackId="brief_hero_subscribe" className="inline-flex min-h-11 items-center text-sm font-semibold text-ivory underline decoration-white/60 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent-soft">
+                Subscribe for future issues <span aria-hidden="true" className="ml-2">↓</span>
               </SectionJumpLink>
-              <span className="text-sm text-stone-300">Launching January 2027</span>
+              <span className="text-sm text-stone-300">Issue 1 · {ISSUE_1.displayDate}</span>
             </div>
           </div>
           <div className="hero-rise hero-d4 relative isolate min-w-0 overflow-hidden rounded-xl border border-white/20 bg-[#3b2bc2] bg-gradient-to-br from-[#4939df] to-[#271d66] p-5 shadow-raised sm:p-8 lg:p-9">
             <div aria-hidden="true" className="pointer-events-none absolute -bottom-32 -right-24 -z-10 h-80 w-80 rounded-full border-[30px] border-[#7466fc]/40 before:absolute before:inset-4 before:rounded-full before:border before:border-white/20 after:absolute after:-inset-12 after:rounded-full after:border after:border-white/15" />
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/25 pb-3 text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-accent-soft">
-              <span>Inside the Brief</span><span>Sample topic</span>
+              <span>Inside the Brief</span><span>Issue {ISSUE_1.issueNumber}</span>
             </div>
             <p className="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-[#ded8ff] sm:mt-7">The hiring decision</p>
             <p className="mt-2 max-w-sm text-2xl font-bold leading-tight tracking-[-0.045em] text-ivory sm:text-3xl lg:text-4xl">
-              Your first sales hire: build the sales motion or run it?
+              {ISSUE_1.title}
             </p>
-            <p className="mt-4 max-w-[30ch] text-sm leading-relaxed text-[#f0edff]">Those are two different jobs. The right brief starts with knowing which one you need.</p>
-            <Link href="/resources/first-sales-hire" className="nudge-arrow mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-              See the First Sales Hire Worksheet <span aria-hidden="true" data-arrow className="ml-1">→</span>
+            <p className="mt-4 max-w-[30ch] text-sm leading-relaxed text-[#f0edff]">{ISSUE_1.subtitle}</p>
+            <Link href={ISSUE_1.path} data-track="brief_hero_issue_1_card" className="nudge-arrow mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-white underline decoration-white/60 underline-offset-4 hover:decoration-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+              Read Issue 1 <span aria-hidden="true" data-arrow className="ml-1">→</span>
             </Link>
           </div>
         </Container>
@@ -80,6 +83,35 @@ export default function HiringBriefPage() {
                   <p className="mt-2 text-sm leading-relaxed text-stone-700">{card.detail}</p>
                 </dd>
               </div>
+            ))}
+          </Stagger>
+        </Container>
+      </section>
+
+      <section aria-labelledby="brief-issues-title" className="border-b border-stone-200 bg-ivory">
+        <Container className="py-11 sm:py-16">
+          <Reveal>
+            <p className="eyebrow">Issues</p>
+            <h2 id="brief-issues-title" className="mt-2 text-3xl leading-tight tracking-tight text-ink sm:text-4xl">Read the latest issue</h2>
+          </Reveal>
+          <Stagger as="ul" className="mt-7 space-y-4">
+            {HIRING_BRIEF_ISSUES.map((issue) => (
+              <li key={issue.slug}>
+                <Link
+                  href={issue.path}
+                  data-track={`brief_issue_${issue.issueNumber}`}
+                  className="card-link block rounded-lg border border-stone-200 bg-ivory p-5 sm:p-6"
+                >
+                  <p className="text-xs font-bold uppercase tracking-[0.13em] text-accent">
+                    Issue {issue.issueNumber} · {issue.displayDate}
+                  </p>
+                  <p className="mt-2 text-xl font-bold leading-snug tracking-tight text-ink sm:text-2xl">{issue.title}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-stone-700">{issue.subtitle}</p>
+                  <p className="nudge-arrow mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-accent">
+                    Read Issue {issue.issueNumber} <span aria-hidden="true" data-arrow className="ml-1">→</span>
+                  </p>
+                </Link>
+              </li>
             ))}
           </Stagger>
         </Container>
