@@ -1,6 +1,8 @@
+import { Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/Container";
+import { HiringBriefPollThanks } from "@/components/HiringBriefPollThanks";
 import { HiringBriefSignup } from "@/components/HiringBriefSignup";
 import { SectionJumpLink } from "@/components/SectionJumpLink";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
@@ -30,6 +32,9 @@ export default function HiringBriefPage() {
           { name: "The Hiring Brief", path: BRIEF_PATH },
         ]}
       />
+      <Suspense fallback={null}>
+        <HiringBriefPollThanks />
+      </Suspense>
       <section aria-labelledby="hiring-brief-title" className="overflow-hidden bg-ink text-ivory">
         <Container className="grid items-center gap-9 py-11 sm:gap-12 sm:py-16 lg:grid-cols-[minmax(0,1.14fr)_minmax(0,0.86fr)] lg:gap-14 lg:py-20">
           <div className="min-w-0">

@@ -178,6 +178,25 @@ export default function HiringBriefIssueOnePage() {
           </Reveal>
 
           <Reveal>
+            <div className="space-y-3 text-sm leading-relaxed text-stone-600">
+              <p>
+                P.S. If one role is stuck and nobody on your team has time to cover it, you can book a hiring call with us at{" "}
+                <Link
+                  href="/book"
+                  className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim"
+                  data-track="brief_issue1_ps_book"
+                >
+                  jgrtalent.com/book
+                </Link>
+                .
+              </p>
+              <p>
+                If you would rather start smaller, a Sourcing Sprint is a fixed fee for one role, in 2 weeks, and it can be a first step before a Fractional Partnership.
+              </p>
+            </div>
+          </Reveal>
+
+          <Reveal>
             <aside
               aria-labelledby="issue-next-title"
               className="rounded-lg border border-stone-200 bg-ivory-alt p-5 sm:p-6"
