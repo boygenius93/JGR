@@ -100,10 +100,10 @@ export default function SeriesASaasPage() {
             Stuck on a critical hire? We&rsquo;ll get the search moving.
           </h1>
           <p className="hero-in hero-d2 mt-6 max-w-2xl text-lg leading-relaxed text-stone-600 sm:text-xl">
-            JGR Talent (Just Genius Recruiting) runs recruiting for U.S. Series A B2B SaaS teams of 15 to 75 people with no recruiter yet. That can be sales, customer success, engineering, product, operations or finance.
+            JGR Talent (Just Genius Recruiting) runs recruiting alongside U.S. B2B SaaS teams, especially Series A startups of 15 to 75 people hiring across sales, customer success, engineering, product, operations, and finance.
           </p>
           <p className="hero-in hero-d2 mt-4 max-w-2xl text-lg leading-relaxed text-stone-600">
-            Well-funded Seed or Series B, or already have a recruiter at capacity? We run this same work alongside your team.{" "}
+            Building at Seed, scaling into Series B, or working with a solo recruiter at capacity? We run this same work alongside your team.{" "}
             <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">{PRIMARY_CTA_LABEL}</Link>
             {" "}and tell us about the role.
           </p>
@@ -252,7 +252,7 @@ export default function SeriesASaasPage() {
             Bring us the role that&rsquo;s stuck.
           </h2>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-stone-300">
-            Name the Series A role that has been sitting open. In 30 minutes, we&rsquo;ll talk through what the hire needs to own and how we&rsquo;d run the search with your founders and hiring managers.
+            Name the role that has been sitting open. In 30 minutes, we&rsquo;ll talk through what the hire needs to own and how we&rsquo;d run the search alongside your team, whether you&rsquo;re Seed, Series A, or scaling past it.
           </p>
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
             <Button href={SERIES_A_BOOK_HREF} variant="inverse" size="lg" trackId="series_a_final_book_hiring_call">
