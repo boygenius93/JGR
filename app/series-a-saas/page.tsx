@@ -7,6 +7,7 @@ import { FAQAccordion, type FAQItem } from "@/components/FAQAccordion";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { CONTACT_EMAIL, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefInlineCta } from "@/components/HiringBriefInlineCta";
 import { buildPageMetadata } from "@/lib/metadata";
 
 // Primary calls on this page are for a Series A SaaS search.
@@ -265,6 +266,8 @@ export default function SeriesASaasPage() {
         </Container>
         </Reveal>
       </section>
+
+      <HiringBriefInlineCta content="series_a_saas" />
     </>
   );
 }
