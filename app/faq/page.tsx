@@ -1,6 +1,7 @@
 import { FAQ } from "@/components/sections/FAQ";
 import { CTASection } from "@/components/CTASection";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefInlineCta } from "@/components/HiringBriefInlineCta";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
@@ -24,6 +25,7 @@ export default function FAQPage() {
         heading="Have a question about your hire?"
         body="Bring it to a 30-minute call. We’ll talk through one role or bottleneck and tell you honestly whether outside help makes sense."
       />
+      <HiringBriefInlineCta content="faq" />
     </>
   );
 }

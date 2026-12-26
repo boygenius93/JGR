@@ -6,6 +6,7 @@ import { CTASection } from "@/components/CTASection";
 import { TestimonialCard } from "@/components/TestimonialCard";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefInlineCta } from "@/components/HiringBriefInlineCta";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 import { TESTIMONIALS } from "@/lib/testimonials-data";
@@ -221,6 +222,7 @@ export default function HealthcareRecruitingPage() {
         heading="Tell us about the hire holding up your next step."
         body="Bring the role standing between your team and a care program launch, a new market or a health system rollout. In 30 minutes, we’ll talk through what the hire needs to own and how we’d run the search with your clinical and operating leaders."
       />
+      <HiringBriefInlineCta content="fractional_recruiting_healthcare" />
     </>
   );
 }
