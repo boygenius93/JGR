@@ -44,7 +44,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/first-sales-hire": "2026-12-16",
   "/resources/when-to-hire-a-fractional-recruiter": "2026-12-20",
   [BRIEF_PATH]: "2026-12-16",
-  "/privacy": "2026-12-24",
+  "/privacy": "2026-12-27",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
