@@ -25,7 +25,7 @@ export default function PrivacyPage() {
       <Container>
         <div className="max-w-3xl">
           <h1 className="text-3xl leading-[1.1] text-ink sm:text-4xl">Privacy Policy</h1>
-          <p className="mt-4 text-sm text-stone-500">Effective Date: December 24, 2026</p>
+          <p className="mt-4 text-sm text-stone-500">Effective Date: December 27, 2026</p>
 
           <div className="mt-10 space-y-10 text-stone-600">
             <p>
@@ -194,6 +194,13 @@ export default function PrivacyPage() {
                 .
               </p>
               <p className="mt-4">
+                <strong className="font-semibold text-ink">Apollo website visitor tracking.</strong>{" "}
+                We use Apollo.io to understand which companies visit our website, including
+                pages viewed and visit frequency, for business development. Apollo may use
+                cookies or similar technologies and matches visits to companies rather than
+                to named individuals.
+              </p>
+              <p className="mt-4">
                 <strong className="font-semibold text-ink">Browser session storage.</strong>{" "}
                 During a visit, the website may store temporary entries in your
                 browser&rsquo;s sessionStorage under the keys jgr-utm and jgr-inquiry-source.
@@ -215,7 +222,8 @@ export default function PrivacyPage() {
               </p>
               <p className="mt-4">
                 Certain third-party analytics or advertising technologies, such as the
-                LinkedIn Insight Tag and Google Analytics, may be considered
+                LinkedIn Insight Tag, Google Analytics, and Apollo website visitor tracking,
+                may be considered
                 &ldquo;sharing,&rdquo; targeted advertising, or cross-context behavioral
                 advertising under some state privacy laws.
               </p>
