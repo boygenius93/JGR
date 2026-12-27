@@ -8,6 +8,7 @@ import { Pricing } from "@/components/sections/Pricing";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefInlineCta } from "@/components/HiringBriefInlineCta";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
@@ -63,6 +64,7 @@ export default function FractionalRecruitingPage() {
         heading="Give the search an owner. Keep the hiring decision."
         body="Bring the searches your team keeps putting off. In 30 minutes, we’ll talk through which ones we’d own, the bar we’d set with you, and how you’ll see the pipeline as it moves."
       />
+      <HiringBriefInlineCta content="fractional_recruiting" />
     </>
   );
 }
