@@ -7,7 +7,7 @@ import { getTalentIntakeConfig } from "@/lib/talent-network";
 export const metadata = buildPageMetadata({
   title: "Privacy Policy",
   description:
-    "How Just Genius Recruitment Solutions d/b/a JGR Talent collects, uses, and protects your information.",
+    "How Just Genius Recruiting Solutions d/b/a JGR Talent collects, uses, and protects your information.",
   path: "/privacy",
 });
 
@@ -29,7 +29,7 @@ export default function PrivacyPage() {
 
           <div className="mt-10 space-y-10 text-stone-600">
             <p>
-              Just Genius Recruitment Solutions d/b/a JGR Talent (&ldquo;JGR Talent,&rdquo;
+              Just Genius Recruiting Solutions d/b/a JGR Talent (&ldquo;JGR Talent,&rdquo;
               &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects your privacy.
               The JGR Talent DBA filing is pending completion. This Privacy Policy explains how
               we collect, use, and protect information when you visit our website, contact us,
@@ -326,7 +326,7 @@ export default function PrivacyPage() {
                 privacy-related request, please contact:
               </p>
               <p className="mt-4 text-ink">
-                Just Genius Recruitment Solutions d/b/a {SITE_NAME}
+                Just Genius Recruiting Solutions d/b/a {SITE_NAME}
                 <br />
                 <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
                   {CONTACT_EMAIL}
