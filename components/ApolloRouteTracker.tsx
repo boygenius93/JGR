@@ -2,6 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
+import { currentPrivacyChoices } from "@/lib/privacy-consent";
 
 const PRODUCTION_HOSTS = new Set(["www.jgrtalent.com", "jgrtalent.com"]);
 
@@ -60,6 +61,7 @@ export function ApolloRouteTracker() {
 
   useEffect(() => {
     if (!isProductionHost()) return;
+    if (!currentPrivacyChoices().advertising) return;
 
     let cancelled = false;
     let intervalId = 0;

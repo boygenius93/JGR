@@ -46,7 +46,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/when-to-hire-a-fractional-recruiter": "2026-12-20",
   [BRIEF_PATH]: "2027-01-20",
   ...Object.fromEntries(HIRING_BRIEF_ISSUES.map((issue) => [issue.path, issue.publishedDate])),
-  "/privacy": "2026-12-27",
+  "/privacy": "2026-12-28",
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
