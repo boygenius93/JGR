@@ -4,10 +4,9 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
 import { AnalyticsListener } from "@/components/AnalyticsListener";
 import { ApolloRouteTracker } from "@/components/ApolloRouteTracker";
-import { ApolloWebsiteTracker } from "@/components/ApolloWebsiteTracker";
 import { AttributionTracker } from "@/components/AttributionTracker";
-import { GoogleAnalyticsTag } from "@/components/GoogleAnalyticsTag";
-import { LinkedInInsightTag } from "@/components/LinkedInInsightTag";
+import { ConsentTrackers } from "@/components/ConsentTrackers";
+import { PrivacyConsent } from "@/components/PrivacyConsent";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollProgress } from "@/components/ScrollProgress";
@@ -87,9 +86,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={plusJakarta.variable}>
-      <head>
-        <ApolloWebsiteTracker />
-      </head>
       <body>
         <script
           type="application/ld+json"
@@ -110,8 +106,8 @@ export default function RootLayout({
         </Suspense>
         <AnalyticsListener />
         <Analytics />
-        <LinkedInInsightTag />
-        <GoogleAnalyticsTag />
+        <ConsentTrackers />
+        <PrivacyConsent />
       </body>
     </html>
   );
