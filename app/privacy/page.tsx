@@ -25,7 +25,7 @@ export default function PrivacyPage() {
       <Container>
         <div className="max-w-3xl">
           <h1 className="text-3xl leading-[1.1] text-ink sm:text-4xl">Privacy Policy</h1>
-          <p className="mt-4 text-sm text-stone-500">Effective Date: December 27, 2026</p>
+          <p className="mt-4 text-sm text-stone-500">Effective Date: December 28, 2026</p>
 
           <div className="mt-10 space-y-10 text-stone-600">
             <p>
@@ -145,7 +145,7 @@ export default function PrivacyPage() {
               </p>
               <p className="mt-4">
                 <strong className="font-semibold text-ink">Google Analytics 4 (GA4).</strong>{" "}
-                When enabled, we use Google Analytics 4 to measure visits, traffic sources,
+                We use Google Analytics 4 to measure visits, traffic sources,
                 pages viewed, and conversion events. GA4 uses cookies or similar technologies.
                 We do not send names, emails, or other personal details in custom events.
                 Google&rsquo;s handling of this information is described in{" "}
@@ -201,6 +201,20 @@ export default function PrivacyPage() {
                 to named individuals.
               </p>
               <p className="mt-4">
+                <strong className="font-semibold text-ink">Calendly.</strong> When the
+                scheduler loads, Calendly may set its own cookies. Those cookies are
+                governed by{" "}
+                <a
+                  href="https://calendly.com/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={linkClass}
+                >
+                  Calendly&rsquo;s privacy policy
+                </a>
+                .
+              </p>
+              <p className="mt-4">
                 <strong className="font-semibold text-ink">Browser session storage.</strong>{" "}
                 During a visit, the website may store temporary entries in your
                 browser&rsquo;s sessionStorage under the keys jgr-utm and jgr-inquiry-source.
@@ -216,6 +230,31 @@ export default function PrivacyPage() {
               </p>
             </Section>
 
+            <Section title="Your Privacy Choices">
+              <p>
+                Every page includes a Your Privacy Choices link in the footer. That panel
+                lets you turn Google Analytics on or off, and turn LinkedIn Insight Tag and
+                Apollo website visitor tracking on or off. We store your choice in your
+                browser for about 12 months.
+              </p>
+              <p className="mt-4">
+                We honor Global Privacy Control. If your browser sends a Global Privacy
+                Control signal, we treat that as an opt-out of sharing and targeted
+                advertising. LinkedIn Insight Tag and Apollo stay off, and Google Analytics
+                advertising signals stay off.
+              </p>
+              <p className="mt-4">
+                If you visit from the European Union, the European Economic Area, the
+                United Kingdom, or Switzerland, we ask before Google Analytics, LinkedIn
+                Insight Tag, and Apollo load. You can accept, reject, or open Your Privacy
+                Choices.
+              </p>
+              <p className="mt-4">
+                Vercel Analytics stays on for every visitor. It is cookieless and is used
+                for aggregate site measurement, including booking events.
+              </p>
+            </Section>
+
             <Section title="We Do Not Sell Your Information">
               <p>
                 JGR Talent does not sell personal information for monetary consideration.
@@ -228,9 +267,10 @@ export default function PrivacyPage() {
                 advertising under some state privacy laws.
               </p>
               <p className="mt-4">
-                You can manage or limit these technologies through your browser settings, the
-                opt-out links in Cookies, Analytics, and Advertising Technologies above, or by
-                emailing{" "}
+                You can opt out of sharing and targeted advertising with Your Privacy
+                Choices in the site footer, or by sending a Global Privacy Control signal
+                from your browser. You can also use the opt-out links in Cookies, Analytics,
+                and Advertising Technologies above, or email{" "}
                 <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
                   {CONTACT_EMAIL}
                 </a>
@@ -281,10 +321,11 @@ export default function PrivacyPage() {
                 relevant legal requirements.
               </p>
               <p className="mt-4">
-                You can also manage cookies and similar technologies through your browser
-                settings. The Google Analytics and LinkedIn opt-out links in Cookies,
-                Analytics, and Advertising Technologies above describe additional controls.
-                For privacy requests or opt-out questions, email{" "}
+                Use Your Privacy Choices in the footer to manage Google Analytics, LinkedIn,
+                and Apollo. You can also manage cookies and similar technologies through
+                your browser settings. The Google Analytics and LinkedIn opt-out links in
+                Cookies, Analytics, and Advertising Technologies above describe additional
+                controls. For privacy requests or opt-out questions, email{" "}
                 <a href={`mailto:${CONTACT_EMAIL}`} className={linkClass}>
                   {CONTACT_EMAIL}
                 </a>

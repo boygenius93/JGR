@@ -1,4 +1,7 @@
-import Script from "next/script";
+import {
+  gaConsentState,
+  type EffectivePrivacyChoices,
+} from "@/lib/privacy-consent";
 
 const GA4_MEASUREMENT_ID_PATTERN = /^G-[A-Z0-9]+$/i;
 
@@ -6,38 +9,53 @@ const GA4_MEASUREMENT_ID_PATTERN = /^G-[A-Z0-9]+$/i;
  * GA4 measurement ID from the public env var. Blank, malformed, or
  * placeholder values stay gated so no Google Analytics scripts load.
  */
-function ga4MeasurementId(): string | null {
+export function ga4MeasurementId(): string | null {
   const raw = process.env.NEXT_PUBLIC_GA4_MEASUREMENT_ID?.trim();
   if (!raw || !GA4_MEASUREMENT_ID_PATTERN.test(raw)) return null;
   return raw;
 }
 
+function ensureGtag() {
+  window.dataLayer = window.dataLayer || [];
+  if (typeof window.gtag !== "function") {
+    window.gtag = function gtag() {
+      // gtag.js expects the Arguments object, not a rest array.
+      window.dataLayer?.push(arguments);
+    };
+  }
+}
+
 /**
- * Site-wide Google Analytics 4 tag. Loads only when
- * NEXT_PUBLIC_GA4_MEASUREMENT_ID is a valid G- measurement ID.
- * Booked-call events fire from AnalyticsListener after gtag is available.
+ * Load GA4 only after the visitor's analytics choice is known.
+ * Consent Mode v2 defaults are set before gtag.js is requested.
  */
-export function GoogleAnalyticsTag() {
+export function loadGoogleAnalytics(choices: EffectivePrivacyChoices) {
   const measurementId = ga4MeasurementId();
-  if (!measurementId) return null;
+  if (!measurementId) return;
 
-  const initScript = `
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-window.gtag = gtag;
-gtag('js', new Date());
-gtag('config', '${measurementId}');
-`;
+  ensureGtag();
+  const consent = gaConsentState(choices);
 
-  return (
-    <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${measurementId}`}
-        strategy="afterInteractive"
-      />
-      <Script id="ga4-init" strategy="afterInteractive">
-        {initScript}
-      </Script>
-    </>
-  );
+  if (!choices.analytics) {
+    if (window.__jgrGaLoaded) {
+      window.gtag?.("consent", "update", consent);
+    }
+    return;
+  }
+
+  if (window.__jgrGaLoaded) {
+    window.gtag?.("consent", "update", consent);
+    return;
+  }
+
+  window.gtag?.("consent", "default", consent);
+  window.gtag?.("js", new Date());
+  window.gtag?.("config", measurementId);
+
+  const script = document.createElement("script");
+  script.src = `https://www.googletagmanager.com/gtag/js?id=${measurementId}`;
+  script.async = true;
+  script.dataset.jgrGa = "true";
+  document.head.appendChild(script);
+  window.__jgrGaLoaded = true;
 }
