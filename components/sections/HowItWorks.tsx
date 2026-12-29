@@ -35,6 +35,7 @@ const STEPS = [
 ];
 
 const RESOURCES = [
+  { href: "/resources/how-to-audit-your-recruiting-process", label: "How to audit your recruiting process" },
   { href: "/resources/recruiting-partnership", label: "How we run a critical search" },
   { href: "/resources/first-sales-hire", label: "Define your first sales hire" },
   { href: "/talent-projects#recruiting-ops-example", label: "See how we fix an inconsistent interview process" },

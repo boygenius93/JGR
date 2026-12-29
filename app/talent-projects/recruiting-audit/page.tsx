@@ -9,7 +9,7 @@ import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { buildPageMetadata } from "@/lib/metadata";
 
 export const metadata = buildPageMetadata({
-  title: "Recruiting Audit: Find What's Slowing Hiring",
+  title: "Recruiting Audit: Find What's Slowing Your Hiring",
   description:
     "A fixed-scope Recruiting Audit from JGR Talent. We review your current process, funnel, interviews and ATS to find what's slowing hiring down, and give you a practical 30/60/90-day plan.",
   path: "/talent-projects/recruiting-audit",
@@ -23,6 +23,20 @@ const COVERS = [
 ];
 
 const FAQS: FAQItem[] = [
+  {
+    question: "Can we audit our recruiting process ourselves first?",
+    answer:
+      "Yes. Walk through funnel, role clarity, interviews, follow-up and tools with your own team. If you want a written checklist for that pass, start with How to audit your recruiting process.",
+    answerContent: (
+      <>
+        Yes. Walk through funnel, role clarity, interviews, follow-up and tools with your own team. If you want a written checklist for that pass, start with{" "}
+        <Link href="/resources/how-to-audit-your-recruiting-process" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
+          How to audit your recruiting process
+        </Link>
+        .
+      </>
+    ),
+  },
   {
     question: "What's the difference between a Fractional Partnership and a Talent Project?",
     answer:
@@ -49,9 +63,23 @@ const FAQS: FAQItem[] = [
   },
 ];
 
+const FAQ_JSON_LD = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: FAQS.map((item) => ({
+    "@type": "Question",
+    name: item.question,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: item.answer,
+    },
+  })),
+};
+
 export default function RecruitingAuditPage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSON_LD) }} />
       <BreadcrumbJsonLd
         items={[
           { name: "Home", path: "/" },
@@ -90,7 +118,25 @@ export default function RecruitingAuditPage() {
       </section>
       </Reveal>
 
-      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-the-audit-covers">
+      <Reveal>
+      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="signs-its-time">
+        <Container>
+          <h2 id="signs-its-time" className="text-3xl leading-tight sm:text-4xl">Signs it&apos;s time for an audit</h2>
+          <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-stone-700">
+            <p>A few patterns show up when hiring is slower than the team expected. You do not need a full diagnosis to notice them.</p>
+            <ul className="list-disc space-y-2 pl-6">
+              <li>A role has been open longer than you planned.</li>
+              <li>Interviewers disagree on what good looks like.</li>
+              <li>Strong candidates drop late in the process.</li>
+              <li>Nobody owns the ATS, so updates and next steps live in inboxes and chat.</li>
+            </ul>
+            <p>If more than one of those sounds familiar, an audit is a useful next look at the process.</p>
+          </div>
+        </Container>
+      </section>
+      </Reveal>
+
+      <section className="py-14 sm:py-20" aria-labelledby="what-the-audit-covers">
         <Container>
           <Reveal>
             <h2 id="what-the-audit-covers" className="text-3xl leading-tight sm:text-4xl">What the audit covers</h2>
@@ -107,7 +153,7 @@ export default function RecruitingAuditPage() {
       </section>
 
       <Reveal>
-      <section className="py-14 sm:py-20" aria-labelledby="what-you-get">
+      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-you-get">
         <Container>
           <h2 id="what-you-get" className="text-3xl leading-tight sm:text-4xl">What you get</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
@@ -118,7 +164,7 @@ export default function RecruitingAuditPage() {
       </Reveal>
 
       <Reveal>
-      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="what-your-team-still-owns">
+      <section className="py-14 sm:py-20" aria-labelledby="what-your-team-still-owns">
         <Container>
           <h2 id="what-your-team-still-owns" className="text-3xl leading-tight sm:text-4xl">What your team still owns</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">Every hiring decision.</p>
@@ -127,7 +173,7 @@ export default function RecruitingAuditPage() {
       </Reveal>
 
       <Reveal>
-      <section className="py-14 sm:py-20" aria-labelledby="timeline">
+      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="timeline">
         <Container>
           <h2 id="timeline" className="text-3xl leading-tight sm:text-4xl">Timeline</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
@@ -138,7 +184,7 @@ export default function RecruitingAuditPage() {
       </Reveal>
 
       <Reveal>
-      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="bigger-need">
+      <section className="py-14 sm:py-20" aria-labelledby="bigger-need">
         <Container>
           <h2 id="bigger-need" className="max-w-3xl text-3xl leading-tight sm:text-4xl">If the audit points to a bigger need</h2>
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-stone-700">
@@ -160,7 +206,7 @@ export default function RecruitingAuditPage() {
       </Reveal>
 
       <Reveal>
-      <section className="py-14 sm:py-20" aria-labelledby="how-the-fee-works">
+      <section className="border-y border-stone-200 bg-ivory-alt py-14 sm:py-20" aria-labelledby="how-the-fee-works">
         <Container>
           <h2 id="how-the-fee-works" className="text-3xl leading-tight sm:text-4xl">How the fee works</h2>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-stone-700">
