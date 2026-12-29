@@ -39,6 +39,22 @@ export function TalentProjects() {
         </Stagger>
 
         <Reveal>
+          <article className="card-tint mt-8 rounded-lg border border-stone-200 bg-ivory p-6 sm:p-8">
+            <p className="eyebrow">Hiring guide</p>
+            <h2 className="mt-3 text-2xl leading-tight text-ink">Want to look at the process first?</h2>
+            <p className="mt-3 max-w-2xl leading-relaxed text-stone-700">
+              Use a short self-audit of funnel, interviews, offers and the ATS with your own team, then decide whether a project should come next.
+            </p>
+            <Link
+              href="/resources/how-to-audit-your-recruiting-process"
+              className="mt-4 inline-flex min-h-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim"
+            >
+              How to audit your recruiting process
+            </Link>
+          </article>
+        </Reveal>
+
+        <Reveal>
           <h2 className="mt-16 text-2xl leading-tight sm:text-3xl">Other talent projects</h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-stone-600">
             We can set up or clean up your ATS, build interview stages and scorecards, or help hiring managers use them consistently. Your team keeps the tools and templates we build.

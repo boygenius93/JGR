@@ -1,11 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { cn } from "@/lib/utils";
 
 export interface FAQItem {
   question: string;
   answer: string;
+  answerContent?: ReactNode;
 }
 
 export function FAQAccordion({ items }: { items: FAQItem[] }) {
@@ -52,7 +53,7 @@ export function FAQAccordion({ items }: { items: FAQItem[] }) {
               style={{ display: "grid" }}
             >
               <div className="overflow-hidden">
-                <p className="max-w-2xl text-stone-600">{item.answer}</p>
+                <div className="max-w-2xl text-stone-600">{item.answerContent ?? item.answer}</div>
               </div>
             </div>
           </div>
