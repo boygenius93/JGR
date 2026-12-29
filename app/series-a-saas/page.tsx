@@ -108,11 +108,6 @@ export default function SeriesASaasPage() {
             <Link href="/book" className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">{PRIMARY_CTA_LABEL}</Link>
             {" "}and tell us about the role.
           </p>
-          <div className="hero-in hero-d3 mt-8">
-            <Button href={SERIES_A_BOOK_HREF} size="lg" trackId="series_a_hero_book_hiring_call">
-              {PRIMARY_CTA_LABEL}
-            </Button>
-          </div>
           <p className="hero-in hero-d4 mt-4 max-w-xl text-sm leading-relaxed text-stone-600">
             You keep the hiring decision, and the scorecards and process stay with your team.
           </p>

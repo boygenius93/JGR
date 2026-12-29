@@ -1,8 +1,6 @@
 import Image from "next/image";
 import { Container } from "@/components/Container";
-import { Button } from "@/components/Button";
-import { Reveal, Stagger } from "@/components/Reveal";
-import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
+import { Stagger } from "@/components/Reveal";
 
 const founders = [
   {
@@ -63,12 +61,6 @@ export function AboutFounders() {
             </article>
           ))}
         </Stagger>
-
-        <Reveal>
-          <div className="mt-10 text-center">
-            <Button href={PRIMARY_CTA_HREF} size="lg" trackId="about_book_hiring_call">{PRIMARY_CTA_LABEL}</Button>
-          </div>
-        </Reveal>
       </Container>
     </section>
   );
