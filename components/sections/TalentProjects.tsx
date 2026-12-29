@@ -73,9 +73,6 @@ export function TalentProjects() {
           <p className="mt-3 max-w-2xl leading-relaxed text-stone-700">Imagine a SaaS team hiring customer success managers. Each interviewer asks different questions, feedback lives in Slack, and the hiring manager has to chase it down before every debrief.</p>
           <p className="mt-3 max-w-2xl leading-relaxed text-stone-700"><strong>What JGR Talent would build:</strong> one interview plan that spells out what each person assesses, a shared scorecard in the ATS, and a short walkthrough with hiring managers. <strong>What your team keeps:</strong> the setup, templates, and every hiring decision. JGR Talent doesn’t need to take over the search.</p>
           <p className="mt-3 max-w-2xl leading-relaxed text-stone-700"><strong>How we&rsquo;d test it:</strong> have the interviewers score the same sample answer, compare where they disagree, and tighten the criteria before the next interview.</p>
-          <Button href="/book?help=operations" className="mt-5" trackId="recruiting_ops_example_book">
-            {PRIMARY_CTA_LABEL}
-          </Button>
         </section>
         </Reveal>
 

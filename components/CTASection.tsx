@@ -11,10 +11,12 @@ export function CTASection({
   bookHref = PRIMARY_CTA_HREF,
   heading,
   body = SHARED_BODY,
+  showBookButton = true,
 }: {
   bookHref?: string;
   heading: string;
   body?: string;
+  showBookButton?: boolean;
 }) {
   return (
     <section id="contact-cta" className="bg-ink py-20 sm:py-28">
@@ -28,9 +30,11 @@ export function CTASection({
           {body}
         </p>
         <div className="mt-9 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Button href={bookHref} variant="inverse" size="lg" trackId="final_cta_book_hiring_call">
-            {PRIMARY_CTA_LABEL}
-          </Button>
+          {showBookButton ? (
+            <Button href={bookHref} variant="inverse" size="lg" trackId="final_cta_book_hiring_call">
+              {PRIMARY_CTA_LABEL}
+            </Button>
+          ) : null}
           <Button href={`mailto:${CONTACT_EMAIL}`} variant="inverse-outline" size="lg" trackId="final_cta_email">
             Email the Team
           </Button>

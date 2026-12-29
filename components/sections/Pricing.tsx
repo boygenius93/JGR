@@ -1,9 +1,7 @@
-import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { PricingCard } from "@/components/PricingCard";
-import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { FRACTIONAL_PLANS } from "@/lib/services-data";
 
 export function Pricing() {
@@ -24,13 +22,10 @@ export function Pricing() {
             ))}
           </Stagger>
 
-          <div className="mt-8 max-w-2xl space-y-4 text-sm leading-relaxed text-stone-500">
+          <div className="mt-8 max-w-2xl text-sm leading-relaxed text-stone-500">
             <p>
               You pay for the recruiting work itself, scoped up front. Final scope depends on hiring volume, role complexity, seniority and the level of recruiting support required. Let&rsquo;s talk about what you&rsquo;re building.
             </p>
-            <Button href="/book?help=search" trackId="partnerships_book_hiring_call">
-              {PRIMARY_CTA_LABEL}
-            </Button>
           </div>
         </Container>
       </section>
