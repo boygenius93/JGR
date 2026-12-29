@@ -26,7 +26,9 @@ export function Footer() {
     {
       title: "Resources",
       links: [
+        { label: "All Resources", href: "/resources" },
         { label: "How We Work", href: "/resources/recruiting-partnership" },
+        { label: "How to Audit Your Recruiting Process", href: "/resources/how-to-audit-your-recruiting-process" },
         { label: "First Sales Hire Worksheet", href: "/resources/first-sales-hire" },
         { label: "When to Hire a Fractional Recruiter", href: "/resources/when-to-hire-a-fractional-recruiter" },
         { label: "The Hiring Brief", href: BRIEF_PATH },
