@@ -34,9 +34,12 @@ export function captureInquirySource(): Attribution {
     const bare = (s: string) => s.replace(/^www\./i, "").toLowerCase();
     if (bare(host) !== bare(location.hostname)) referrerHost = bare(host);
   } catch { /* Direct arrival or unavailable referrer. */ }
+  const internalInlineCta = params.get("utm_medium") === "inline_cta";
   const current = cleanInquirySource({
     landingPage: location.pathname, referrerHost,
-    source: params.get("utm_source"), medium: params.get("utm_medium"), campaign: params.get("utm_campaign"),
+    source: internalInlineCta ? undefined : params.get("utm_source"),
+    medium: internalInlineCta ? undefined : params.get("utm_medium"),
+    campaign: internalInlineCta ? undefined : params.get("utm_campaign"),
   });
   try {
     const existing = JSON.parse(window.sessionStorage.getItem(STORAGE_KEY) || "null");
