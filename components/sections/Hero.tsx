@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
+import { HiringBriefQuietLine } from "@/components/HiringBriefQuietLine";
 import { Tagline } from "@/components/Tagline";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 
@@ -35,6 +36,7 @@ export function Hero() {
             See the three ways to work with us
           </Button>
         </div>
+        <HiringBriefQuietLine content="homepage_hero" className="hero-in hero-d4 mt-4" />
       </Container>
     </section>
   );

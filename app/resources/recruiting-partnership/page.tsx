@@ -3,6 +3,7 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefGuideCta } from "@/components/HiringBriefGuideCta";
 import { buildPageMetadata } from "@/lib/metadata";
 
 const howWeWorkMetadata = buildPageMetadata({
@@ -189,6 +190,7 @@ export default function HowWeWorkPage() {
         </Container>
       </section>
       </Reveal>
+      <HiringBriefGuideCta content="guide_recruiting-partnership" />
     </>
   );
 }

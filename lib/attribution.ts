@@ -30,6 +30,14 @@ export function utmsFromSearch(search: string): UtmParams {
   return utms;
 }
 
+/**
+ * Internal Hiring Brief CTAs tag the hub URL with utm_medium=inline_cta.
+ * Those tags measure the newsletter click. They are not a booking campaign.
+ */
+export function isInternalInlineCtaUtms(utms: UtmParams): boolean {
+  return utms.utm_medium === "inline_cta";
+}
+
 function sanitizeUtmRecord(input: unknown): UtmParams {
   if (!input || typeof input !== "object") return {};
   const record = input as Record<string, unknown>;
@@ -56,18 +64,19 @@ export function readStoredUtms(): UtmParams {
 export function effectiveUtms(search?: string): UtmParams {
   const query = search ?? (typeof window === "undefined" ? "" : window.location.search);
   const current = utmsFromSearch(query);
-  if (hasUtmParams(current)) return current;
+  if (hasUtmParams(current) && !isInternalInlineCtaUtms(current)) return current;
   return readStoredUtms();
 }
 
 /**
  * If this URL has any utm_* tag, replace the session set with just those tags.
  * Pages without tags leave the stored set in place.
+ * Internal inline_cta tags never replace a stored booking campaign.
  */
 export function captureUtmsFromLocation(search?: string): UtmParams {
   const query = search ?? (typeof window === "undefined" ? "" : window.location.search);
   const current = utmsFromSearch(query);
-  if (!hasUtmParams(current)) return readStoredUtms();
+  if (!hasUtmParams(current) || isInternalInlineCtaUtms(current)) return readStoredUtms();
   try {
     if (typeof window !== "undefined") {
       window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(current));
