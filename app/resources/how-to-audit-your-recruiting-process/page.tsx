@@ -3,6 +3,7 @@ import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefGuideCta } from "@/components/HiringBriefGuideCta";
 import { buildPageMetadata } from "@/lib/metadata";
 import { PRIMARY_CTA_HREF, PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { CANONICAL_ORIGIN } from "@/lib/breadcrumbs";
@@ -180,6 +181,7 @@ export default function RecruitingProcessAuditGuide() {
           </Reveal>
         </div>
       </Container>
+      <HiringBriefGuideCta content="guide_how-to-audit-your-recruiting-process" />
     </article>
   );
 }

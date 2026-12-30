@@ -1,4 +1,3 @@
-import { Button } from "@/components/Button";
 import { cn } from "@/lib/utils";
 
 export function PricingCard({
@@ -10,9 +9,6 @@ export function PricingCard({
   engagement,
   featured = false,
   badge,
-  ctaLabel,
-  ctaHref,
-  trackId,
 }: {
   name: string;
   positioning?: string;
@@ -22,9 +18,6 @@ export function PricingCard({
   engagement?: string;
   featured?: boolean;
   badge?: string;
-  ctaLabel: string;
-  ctaHref: string;
-  trackId?: string;
 }) {
   return (
     <div
@@ -83,15 +76,6 @@ export function PricingCard({
           </li>
         ))}
       </ul>
-
-      <Button
-        href={ctaHref}
-        variant={featured ? "inverse" : "primary"}
-        className="mt-6 w-full"
-        trackId={trackId}
-      >
-        {ctaLabel}
-      </Button>
     </div>
   );
 }

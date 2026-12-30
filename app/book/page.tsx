@@ -4,6 +4,7 @@ import { Container } from "@/components/Container";
 import { BOOKING_URL, SITE_URL } from "@/lib/constants";
 import { campaignTags } from "@/lib/campaign-tags";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefQuietLine } from "@/components/HiringBriefQuietLine";
 import { buildPageMetadata } from "@/lib/metadata";
 import { getTalentIntakeConfig } from "@/lib/talent-network";
 
@@ -102,8 +103,11 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
             src={calendar.href}
             title="Choose a time with Derek Johnson on Calendly"
             loading="lazy"
-            className="block h-[775px] w-full rounded-b-2xl border-0"
+            className="block h-[775px] w-full border-0"
           />
+          <div className="rounded-b-2xl border-t border-stone-200 px-4 py-4 sm:px-6">
+            <HiringBriefQuietLine content="book" />
+          </div>
         </section>
 
         <div className="hero-in hero-d4 self-start lg:col-start-1 lg:row-start-2">

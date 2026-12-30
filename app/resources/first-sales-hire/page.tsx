@@ -4,6 +4,7 @@ import { Container } from "@/components/Container";
 import { campaignTags } from "@/lib/campaign-tags";
 import { Reveal, Stagger } from "@/components/Reveal";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
+import { HiringBriefGuideCta } from "@/components/HiringBriefGuideCta";
 import { buildPageMetadata } from "@/lib/metadata";
 
 const firstSalesMetadata = buildPageMetadata({
@@ -120,6 +121,7 @@ export default async function FirstSalesHirePage({ searchParams }: { searchParam
         </Container>
       </section>
       </Reveal>
+      <HiringBriefGuideCta content="guide_first-sales-hire" />
     </>
   );
 }

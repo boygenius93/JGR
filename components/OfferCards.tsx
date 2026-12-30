@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { Reveal, Stagger } from "@/components/Reveal";
 
@@ -9,7 +8,6 @@ const OFFERS = [
     meta: "Fixed fee, one role, 2 weeks",
     who: "Teams that need candidates for one role and can run interviews and offers themselves.",
     what: "We calibrate the candidate profile, map the market, reach out to candidates and present a calibrated slate, with a note on why each person is worth interviewing. Your team takes it from interviews through offer. If you want the first phone screens included, live recruiter screening can be added.",
-    bookHref: "/book?help=sourcing",
     secondary: { label: "See the Sourcing Sprint", href: "/talent-projects#sourcing-sprint" },
   },
   {
@@ -17,7 +15,6 @@ const OFFERS = [
     meta: "90-day initial commitment",
     who: "Teams with one or more priority searches that need someone to own recruiting. Foundational covers one or two priority searches. Growth covers several searches across teams.",
     what: "We run the agreed searches with your hiring managers, from role intake and sourcing through screening and interview coordination. Weekly updates land in your ATS, with a live sync when calibration or a hiring decision needs a conversation. Growth also adds ongoing role calibration, talent-market mapping and hiring planning.",
-    bookHref: "/book?help=search",
     secondary: { label: "Compare Foundational and Growth", href: "/fractional-recruiting#partnerships" },
   },
   {
@@ -25,7 +22,6 @@ const OFFERS = [
     meta: "A fixed-scope talent project",
     who: "Teams that know hiring is slow but aren't sure why.",
     what: "We review your current process, funnel, interviews and ATS to find what's slowing hiring down. You get a practical 30/60/90-day plan to fix it.",
-    bookHref: "/book?help=operations",
     secondary: { label: "See all talent projects", href: "/talent-projects" },
   },
 ] as const;
@@ -51,9 +47,6 @@ export function OfferCards({
               <p className="mt-4 text-sm font-semibold text-ink">What you get</p>
               <p className="mt-1.5 flex-1 text-sm leading-relaxed text-stone-600">{offer.what}</p>
               <div className="mt-6 flex flex-col items-start gap-3">
-                <Button href={offer.bookHref} className="w-full sm:w-auto" trackId={`offer_${offer.bookHref}`}>
-                  Book a Hiring Call
-                </Button>
                 <Link href={offer.secondary.href} className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                   {offer.secondary.label}
                 </Link>

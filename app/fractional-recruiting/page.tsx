@@ -1,12 +1,10 @@
 import Link from "next/link";
-import { Button } from "@/components/Button";
 import { Container } from "@/components/Container";
 import { CTASection } from "@/components/CTASection";
 import { FractionalRecruiting } from "@/components/sections/FractionalRecruiting";
 import { WhyFractional } from "@/components/sections/WhyFractional";
 import { Pricing } from "@/components/sections/Pricing";
 import { Reveal, Stagger } from "@/components/Reveal";
-import { PRIMARY_CTA_LABEL } from "@/lib/constants";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { HiringBriefInlineCta } from "@/components/HiringBriefInlineCta";
 import { buildPageMetadata } from "@/lib/metadata";
@@ -41,9 +39,6 @@ export default function FractionalRecruitingPage() {
               <p className="mt-2 text-sm leading-relaxed text-stone-700">
                 If you only need a shortlist, choose a Sourcing Sprint. We show why each candidate is worth interviewing, and your team keeps interviews and offers.
               </p>
-              <Button href="/book?help=sourcing" className="mt-4" trackId="fractional_one_role_book">
-                {PRIMARY_CTA_LABEL}
-              </Button>
             </article>
             <article className="card-tint rounded-lg border border-stone-200 bg-ivory p-6">
               <h3 className="text-lg">Ongoing fractional support</h3>
