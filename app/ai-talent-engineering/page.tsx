@@ -556,9 +556,13 @@ export default function AiTalentEngineeringPage() {
                   </li>
                 ))}
               </ul>
-              <Button href={BOOK_HREF} variant="inverse" size="lg" className={`${bookBtn} w-full`} trackId="ai_talent_audit_book">
+              <Link
+                href={BOOK_HREF}
+                className="inline-flex min-h-11 items-center text-sm font-semibold text-ivory underline underline-offset-4 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ivory"
+                data-track="ai_talent_audit_book"
+              >
                 Book an AI Hiring Audit
-              </Button>
+              </Link>
             </article>
 
             <article className="flex flex-col rounded-[18px] border border-stone-200 bg-white px-[26px] py-7">
@@ -587,9 +591,6 @@ export default function AiTalentEngineeringPage() {
                   </li>
                 ))}
               </ul>
-              <Button href={BOOK_HREF} variant="secondary" size="lg" className={`${bookBtn} w-full bg-white`} trackId="ai_talent_build_book">
-                Discuss a Build
-              </Button>
             </article>
 
             <article className="flex flex-col rounded-[18px] border border-stone-200 bg-white px-[26px] py-7">
@@ -618,9 +619,6 @@ export default function AiTalentEngineeringPage() {
                   </li>
                 ))}
               </ul>
-              <Button href={BOOK_HREF} variant="secondary" size="lg" className={`${bookBtn} w-full bg-white`} trackId="ai_talent_care_book">
-                Ask about Automation Care
-              </Button>
             </article>
           </div>
 

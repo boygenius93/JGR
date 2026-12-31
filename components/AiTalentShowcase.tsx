@@ -104,9 +104,6 @@ export function AiTalentShowcase() {
       >
         A walkthrough of the workflows JGR Talent runs on our own searches. Shown with fictitious Acme Robotics sample data.
       </p>
-      <p className="mt-1 px-1 text-center text-[12px] leading-normal text-stone-600 max-md:px-2">
-        Captions are burned into the video.
-      </p>
     </div>
   );
 }
