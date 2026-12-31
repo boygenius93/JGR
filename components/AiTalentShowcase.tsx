@@ -82,7 +82,7 @@ export function AiTalentShowcase() {
             </button>
           )}
         </div>
-        <div className="mt-3 grid grid-cols-1 gap-2 md:mt-3.5 md:grid-cols-3 md:gap-2.5" aria-label="Video chapters">
+        <div className="mt-3 grid grid-cols-1 gap-2 md:mt-3.5 md:grid-cols-3 md:gap-2.5" role="group" aria-label="Video chapters">
           {CHAPTERS.map((chapter) => (
             <button
               key={chapter.label}

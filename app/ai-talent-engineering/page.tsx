@@ -480,7 +480,7 @@ export default function AiTalentEngineeringPage() {
                 Download sample Search Brief (PDF)
               </a>
             </div>
-            <div className="rounded-[14px] bg-white px-[22px] py-5 text-ink shadow-[0_18px_40px_rgba(0,0,0,0.28)]" aria-label="Sample Search Brief contents preview">
+            <div className="rounded-[14px] bg-white px-[22px] py-5 text-ink shadow-[0_18px_40px_rgba(0,0,0,0.28)]" role="group" aria-label="Sample Search Brief contents preview">
               <div className="mb-3 flex items-center justify-between border-b-2 border-ink pb-2.5">
                 <strong className="text-sm font-extrabold">Acme Robotics | Search Brief</strong>
                 <span className="whitespace-nowrap rounded-full bg-accent-soft px-[9px] py-[3px] text-[11px] font-extrabold tracking-[0.03em] text-accent">
