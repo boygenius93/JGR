@@ -20,6 +20,7 @@ export function Footer() {
         { label: "Healthcare & Healthtech", href: "/fractional-recruiting/healthcare" },
         { label: "Fractional Recruiting", href: "/fractional-recruiting" },
         { label: "Talent Projects", href: "/talent-projects" },
+        { label: "AI Talent Engineering", href: "/ai-talent-engineering" },
         { label: "Who We Help", href: "/who-we-help" },
       ],
     },

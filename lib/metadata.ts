@@ -45,22 +45,33 @@ function shareImageForPath(path: string) {
   return DEFAULT_SHARE_IMAGE;
 }
 
+const AI_TALENT_SHARE_IMAGE = {
+  url: "/og/ai-talent-engineering.png",
+  width: OG_IMAGE_WIDTH,
+  height: OG_IMAGE_HEIGHT,
+  alt: "JGR Talent AI Talent Engineering walkthrough, shown with fictitious Acme Robotics sample data.",
+} as const;
+
 export function buildPageMetadata({
   title,
   description,
   path,
   type = "website",
   exactTitle = false,
+  image,
 }: {
   title: string;
   description: string;
   path: string;
   type?: "website" | "article";
   exactTitle?: boolean;
+  image?: { url: string; width: number; height: number; alt: string };
 }): Metadata {
   const url = path === "/" ? SITE_URL : `${SITE_URL}${path}`;
   const fullTitle = exactTitle ? title : `${title} | ${SITE_NAME}`;
-  const image = shareImageForPath(path);
+  const shareImage =
+    image ??
+    (path === "/ai-talent-engineering" ? AI_TALENT_SHARE_IMAGE : shareImageForPath(path));
   return {
     title: exactTitle ? { absolute: title } : title,
     description,
@@ -71,13 +82,13 @@ export function buildPageMetadata({
       siteName: SITE_NAME,
       title: fullTitle,
       description,
-      images: [image],
+      images: [shareImage],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: [image.url],
+      images: [shareImage.url],
     },
   };
 }
