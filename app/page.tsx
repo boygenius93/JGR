@@ -45,7 +45,7 @@ export default function HomePage() {
       <Testimonials />
       <CTASection
         heading="Tell us about the hire that matters most right now."
-        body="Bring one role or one hiring problem. In 30 minutes, you’ll talk with Derek or Simone about what your team keeps, what we could run alongside you, and whether outside help makes sense at all."
+        body="Bring one role or one hiring problem. In 30 minutes, we’ll talk through what your team keeps, what we could run alongside you, and whether outside help makes sense at all."
       />
     </>
   );

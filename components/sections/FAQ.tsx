@@ -82,7 +82,7 @@ const FAQS: FAQItem[] = [
   {
     question: "What happens on the call?",
     answer:
-      "On the call, you'll talk with Derek or Simone about one role or bottleneck. We'll ask what the hire needs to own and where the search is stuck, and tell you honestly whether outside help makes sense. If it's a fit, we'll send a written scope and fee after the call.",
+      "On the call, you'll talk with the JGR Talent team about one role or bottleneck. We'll ask what the hire needs to own and where the search is stuck, and tell you honestly whether outside help makes sense. If it's a fit, we'll send a written scope and fee after the call.",
   },
   {
     question: "I'm looking for a job. How do I get on your radar?",

@@ -706,7 +706,7 @@ export default function AiTalentEngineeringPage() {
             Which part of hiring takes up too much of your week?
           </h2>
           <p className="mx-auto mb-7 max-w-[580px] text-[17px] leading-[1.6] text-[#C7C5BE]">
-            Spend 30 minutes with Derek or Simone. We will walk through how your team hires today and tell you straight whether an AI Hiring Audit or a Build makes sense.
+            Spend 30 minutes with the JGR Talent team. We will walk through how your team hires today and tell you straight whether an AI Hiring Audit or a Build makes sense.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Button href={BOOK_HREF} size="lg" className={bookBtn} trackId="ai_talent_final_book">
