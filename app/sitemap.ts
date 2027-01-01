@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/constants";
-import { BRIEF_PATH } from "@/lib/hiring-brief";
+import { BRIEF_PATH, HIRING_BRIEF_ISSUES } from "@/lib/hiring-brief";
 
 const PUBLIC_ROUTES = [
   "/",
@@ -23,6 +23,7 @@ const PUBLIC_ROUTES = [
   "/resources/when-to-hire-a-fractional-recruiter",
   "/resources/how-to-audit-your-recruiting-process",
   BRIEF_PATH,
+  ...HIRING_BRIEF_ISSUES.map((issue) => issue.path),
   "/privacy",
 ];
 
@@ -49,7 +50,8 @@ const LAST_MODIFIED: Record<string, string> = {
   "/resources/first-sales-hire": "2026-12-16",
   "/resources/when-to-hire-a-fractional-recruiter": "2026-12-20",
   "/resources/how-to-audit-your-recruiting-process": "2026-12-29",
-  [BRIEF_PATH]: "2026-12-16",
+  [BRIEF_PATH]: "2027-01-20",
+  ...Object.fromEntries(HIRING_BRIEF_ISSUES.map((issue) => [issue.path, issue.publishedDate])),
   "/privacy": "2026-12-28",
 };
 
