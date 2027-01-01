@@ -89,13 +89,13 @@ export function AnnouncementBar() {
       aria-label="Announcement"
       className="relative z-[60] bg-accent font-sans text-white"
     >
-      <div className="relative mx-auto flex max-w-content items-center justify-center px-11 py-2 sm:px-14 sm:py-2.5">
-        <p className="text-center text-[13px] leading-snug text-white sm:text-sm">
-          {ANNOUNCEMENT_COPY}{" "}
+      <div className="relative mx-auto flex min-h-11 max-w-content items-center justify-center px-11 py-2 sm:px-14">
+        <p className="flex flex-wrap items-baseline justify-center gap-x-1.5 text-center text-[13px] leading-snug text-white sm:text-sm">
+          <span>{ANNOUNCEMENT_COPY}</span>
           <Link
             href={ANNOUNCEMENT_CTA_HREF}
             data-track="new_year_banner_cta"
-            className="font-semibold text-white underline underline-offset-2 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            className="whitespace-nowrap font-semibold text-white underline underline-offset-2 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             onClick={trackCtaClick}
           >
             {ANNOUNCEMENT_CTA_LABEL}
