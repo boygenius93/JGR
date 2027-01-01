@@ -10,7 +10,7 @@ import { NAV_LINKS, PRIMARY_CTA_HREF, WHO_WE_HELP_LINKS } from "@/lib/constants"
 import { cn } from "@/lib/utils";
 
 const desktopLink =
-  "inline-flex min-h-11 min-w-11 items-center px-2 -mx-2 text-sm font-medium text-stone-600 transition-colors hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent";
+  "inline-flex min-h-11 min-w-11 items-center whitespace-nowrap px-2 -mx-2 text-sm font-medium text-stone-600 transition-colors hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent";
 const activeLink = "text-accent";
 const menuLink =
   "flex min-h-11 items-center rounded-md px-3 text-base font-medium text-ink hover:bg-stone-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent";
@@ -131,7 +131,7 @@ export function Navbar() {
       <Container className="flex h-[72px] items-center justify-between gap-3">
         <Logo />
 
-        <nav className="hidden items-center gap-9 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-7 2xl:gap-9" aria-label="Primary">
           {NAV_LINKS.map((link) =>
             "children" in link ? (
               <div
@@ -219,7 +219,7 @@ export function Navbar() {
 
         <div className="hidden lg:block">
           {showBuyerCta ? (
-            <Button href={PRIMARY_CTA_HREF} size="md" trackId="nav_book_hiring_call">
+            <Button href={PRIMARY_CTA_HREF} size="md" className="whitespace-nowrap" trackId="nav_book_hiring_call">
               Book a Hiring Call
             </Button>
           ) : (

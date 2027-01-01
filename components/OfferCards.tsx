@@ -23,6 +23,7 @@ const OFFERS = [
     who: "Teams that know hiring is slow but aren't sure why.",
     what: "We review your current process, funnel, interviews and ATS to find what's slowing hiring down. You get a practical 30/60/90-day plan to fix it.",
     secondary: { label: "See all talent projects", href: "/talent-projects" },
+    footnote: true,
   },
 ] as const;
 
@@ -50,6 +51,18 @@ export function OfferCards({
                 <Link href={offer.secondary.href} className="inline-flex min-h-11 min-w-11 items-center text-sm font-semibold text-accent underline underline-offset-4 hover:text-accent-dim">
                   {offer.secondary.label}
                 </Link>
+                {"footnote" in offer && offer.footnote ? (
+                  <p className="text-sm leading-relaxed text-stone-600">
+                    Want the automation side too?{" "}
+                    <Link
+                      href="/ai-talent-engineering"
+                      className="font-semibold text-accent underline underline-offset-4 hover:text-accent-dim"
+                    >
+                      See the AI Hiring Audit
+                    </Link>
+                    .
+                  </p>
+                ) : null}
               </div>
             </article>
           ))}
