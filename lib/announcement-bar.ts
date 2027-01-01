@@ -6,9 +6,8 @@ export const ANNOUNCEMENT_EXPIRES_AT = "2027-01-31T23:59:59-05:00";
 export const ANNOUNCEMENT_COPY =
   "New year, same open role? Start 2027 with a Sourcing Sprint or AI Hiring Audit.";
 export const ANNOUNCEMENT_CTA_LABEL = "See how it works";
-/** No site page explains both offers, so the CTA goes to the booking page. */
-export const ANNOUNCEMENT_CTA_HREF = "/book";
-export const ANNOUNCEMENT_HIDE_ON_PATH = "/book";
+export const ANNOUNCEMENT_CTA_HREF = "/2027";
+export const ANNOUNCEMENT_HIDE_ON_PATH = "/2027";
 
 export function announcementExpiresAtMs(): number {
   return Date.parse(ANNOUNCEMENT_EXPIRES_AT);

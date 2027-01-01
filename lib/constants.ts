@@ -41,6 +41,7 @@ export const WHO_WE_HELP_LINKS = [
 export const NAV_LINKS = [
   { label: "Fractional Recruiting", href: "/fractional-recruiting", trackId: "nav_fractional_recruiting" },
   { label: "Talent Projects", href: "/talent-projects", trackId: "nav_talent_projects" },
+  { label: "AI Talent Engineering", href: "/ai-talent-engineering", trackId: "nav_ai_talent_engineering" },
   { label: "Who We Help", trackId: "nav_who_we_help", children: WHO_WE_HELP_LINKS },
   { label: "About", href: "/about", trackId: "nav_about" },
   { label: "FAQ", href: "/faq", trackId: "nav_faq" },
