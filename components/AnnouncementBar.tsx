@@ -63,7 +63,7 @@ function trackCtaClick() {
 
 export function AnnouncementBar() {
   const pathname = usePathname() || "/";
-  const hideOnBook = pathname === "/book" || pathname === "/book/";
+  const hideOnCampaign = pathname === "/2027" || pathname === "/2027/";
   const suppressed =
     useSyncExternalStore(
       subscribeAnnouncement,
@@ -72,15 +72,15 @@ export function AnnouncementBar() {
     ) === "1";
 
   useEffect(() => {
-    setAnnouncementHidden(hideOnBook || suppressed);
-  }, [hideOnBook, suppressed]);
+    setAnnouncementHidden(hideOnCampaign || suppressed);
+  }, [hideOnCampaign, suppressed]);
 
   function dismiss() {
     persistAnnouncementDismissed();
     window.dispatchEvent(new Event(DISMISS_EVENT));
   }
 
-  if (hideOnBook || suppressed) return null;
+  if (hideOnCampaign || suppressed) return null;
 
   return (
     <div
