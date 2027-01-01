@@ -87,15 +87,15 @@ export function AnnouncementBar() {
       id="jgr-announcement-bar"
       role="region"
       aria-label="Announcement"
-      className="relative z-[60] bg-accent font-sans text-white"
+      className="relative z-[60] overflow-visible bg-ink font-sans text-white"
     >
-      <div className="relative mx-auto flex min-h-11 max-w-content items-center justify-center px-11 py-2 sm:px-14">
+      <div className="relative mx-auto flex min-h-11 max-w-content items-center justify-center overflow-visible px-11 py-2 sm:px-14">
         <p className="flex flex-wrap items-baseline justify-center gap-x-1.5 text-center text-[13px] leading-snug text-white sm:text-sm">
           <span>{ANNOUNCEMENT_COPY}</span>
           <Link
             href={ANNOUNCEMENT_CTA_HREF}
             data-track="new_year_banner_cta"
-            className="whitespace-nowrap font-semibold text-white underline underline-offset-2 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            className="whitespace-nowrap font-semibold text-accent-soft underline underline-offset-2 hover:text-white hover:decoration-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-soft"
             onClick={trackCtaClick}
           >
             {ANNOUNCEMENT_CTA_LABEL}
@@ -104,7 +104,7 @@ export function AnnouncementBar() {
         <button
           type="button"
           aria-label="Dismiss announcement"
-          className="absolute right-1.5 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-md text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white sm:right-2"
+          className="absolute right-1.5 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-md text-white hover:bg-white/10 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-accent-soft sm:right-2"
           onClick={dismiss}
         >
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
