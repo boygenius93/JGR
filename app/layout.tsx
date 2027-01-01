@@ -7,9 +7,11 @@ import { ApolloRouteTracker } from "@/components/ApolloRouteTracker";
 import { AttributionTracker } from "@/components/AttributionTracker";
 import { ConsentTrackers } from "@/components/ConsentTrackers";
 import { PrivacyConsent } from "@/components/PrivacyConsent";
+import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ScrollProgress } from "@/components/ScrollProgress";
+import { ANNOUNCEMENT_BOOT_SCRIPT } from "@/lib/announcement-bar";
 import { SITE_NAME, SITE_URL, DESCRIPTION } from "@/lib/constants";
 import { ORGANIZATION_JSON_LD } from "@/lib/organization-json";
 import { DEFAULT_SHARE_IMAGE } from "@/lib/metadata";
@@ -85,15 +87,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={plusJakarta.variable}>
+    <html lang="en" className={plusJakarta.variable} suppressHydrationWarning>
       <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: ORGANIZATION_JSON_LD }}
         />
+        <script dangerouslySetInnerHTML={{ __html: ANNOUNCEMENT_BOOT_SCRIPT }} />
         <a href="#main-content" className="sr-only-focusable">
           Skip to main content
         </a>
+        <AnnouncementBar />
         <Navbar />
         <ScrollProgress />
         <main id="main-content">{children}</main>

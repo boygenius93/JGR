@@ -67,6 +67,14 @@
   .sr-only-focusable {
     @apply sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-[4.75rem] focus:z-[60] focus:rounded-md focus:bg-ink focus:px-4 focus:py-2 focus:text-sm focus:text-ivory;
   }
+
+  html:not([data-jgr-banner-hidden]) .sr-only-focusable:focus {
+    top: 8.75rem;
+  }
+
+  html[data-jgr-banner-hidden] #jgr-announcement-bar {
+    display: none;
+  }
 }
 
 /*
