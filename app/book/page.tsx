@@ -11,7 +11,7 @@ import { getTalentIntakeConfig } from "@/lib/talent-network";
 export const metadata = buildPageMetadata({
   title: "Book a Hiring Call",
   description:
-    "Book a 30-minute call with Derek or Simone at JGR Talent to talk through a hiring priority and where JGR Talent could help.",
+    "Book a 30-minute call with the JGR Talent team to talk through a hiring priority and where we could help.",
   path: "/book",
 });
 
@@ -85,7 +85,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
             {copy.detail}
           </p>
           <p className="hero-in hero-d3 mt-4 max-w-md text-base leading-relaxed text-stone-600">
-            You&rsquo;ll talk with Derek or Simone. We&rsquo;ll tell you honestly if outside help makes sense. If it does, you&rsquo;ll get a written scope and fee after the call.
+            You&rsquo;ll talk with our team. We&rsquo;ll tell you honestly if outside help makes sense. If it does, you&rsquo;ll get a written scope and fee after the call.
           </p>
         </header>
 
@@ -101,7 +101,7 @@ export default async function BookPage({ searchParams }: { searchParams: Promise
           </div>
           <iframe
             src={calendar.href}
-            title="Choose a time with Derek Johnson on Calendly"
+            title="Choose a time with the JGR Talent team on Calendly"
             loading="lazy"
             className="block h-[775px] w-full border-0"
           />

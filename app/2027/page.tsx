@@ -108,7 +108,7 @@ export default function NewYearCampaignPage() {
             Not sure which one fits?
           </h2>
           <p className="mx-auto mt-3 max-w-xl text-base leading-relaxed text-stone-600">
-            Bring the role or the bottleneck to a 30-minute call with Derek or Simone.
+            Bring the role or the bottleneck to a 30-minute call with the JGR Talent team.
           </p>
           <div className="mt-5 flex justify-center">
             <Button href={BOOK_HREF} size="lg" trackId="new_year_2027_book_hiring_call">

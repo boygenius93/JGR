@@ -5,7 +5,7 @@ import { buildPageMetadata } from "@/lib/metadata";
 export const metadata = buildPageMetadata({
   title: "Contact JGR Talent | Tell Us About the Hire",
   description:
-    "Tell JGR Talent about one priority role or a hiring bottleneck. Send a note or book a 30-minute hiring call with Derek or Simone.",
+    "Tell JGR Talent about one priority role or a hiring bottleneck. Send a note or book a 30-minute hiring call with our team.",
   path: "/contact",
   exactTitle: true,
 });
