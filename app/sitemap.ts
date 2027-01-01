@@ -37,7 +37,7 @@ const LAST_MODIFIED: Record<string, string> = {
   "/talent-projects": "2026-12-29",
   "/talent-projects/sourcing-sprint": "2026-12-20",
   "/talent-projects/recruiting-audit": "2026-12-29",
-  "/ai-talent-engineering": "2026-12-31",
+  "/ai-talent-engineering": "2027-01-01",
   "/resources": "2026-12-29",
   "/who-we-help": "2026-12-18",
   "/about": "2026-12-18",

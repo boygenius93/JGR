@@ -30,9 +30,9 @@ const FAQS = [
       "Read-only access to your ATS and recruiting calendars, two or three recent job descriptions and scorecards, and two 30-minute conversations with the people closest to hiring.",
   },
   {
-    question: "Will AI ever send an email to a candidate or client automatically?",
+    question: "Will AI ever send an email to a candidate, hiring manager, or founder automatically?",
     answer:
-      "No. By default, every candidate update and stakeholder recap lands as a draft in your inbox. A human reviews and clicks send every time.",
+      "No. By default, every candidate update and pipeline recap lands as a draft in your inbox. A human reviews and clicks send every time.",
   },
   {
     question: "Do we need to replace our ATS?",
@@ -84,6 +84,17 @@ const PAGE_JSON_LD = {
         acceptedAnswer: { "@type": "Answer", text: item.answer },
       })),
     },
+    {
+      "@type": "VideoObject",
+      "@id": `${PAGE_URL}#video`,
+      name: "AI Talent Engineering walkthrough",
+      description:
+        "A walkthrough of the workflows JGR Talent runs on our own searches. Shown with fictitious Acme Robotics sample data.",
+      thumbnailUrl: `${CANONICAL_ORIGIN}/media/ai-talent-engineering/ai-talent-engineering-poster-v3.png`,
+      contentUrl: `${CANONICAL_ORIGIN}/media/ai-talent-engineering/ai-talent-engineering-showcase-v3.mp4`,
+      duration: "PT1M10S",
+      uploadDate: "2027-01-01",
+    },
   ],
 };
 
@@ -133,7 +144,7 @@ export default function AiTalentEngineeringPage() {
             </div>
             <div>
               <p className="mb-6 text-[17px] leading-[1.62] text-ink-soft">
-                JGR Talent built three AI workflows to run our own searches: kickoff briefs, candidate check-ins, and Friday client recaps. Now we build them inside your ATS and Google Workspace. You own every workflow, and your team approves every message.
+                JGR Talent built three AI workflows to run our own searches: kickoff briefs, candidate check-ins, and Friday pipeline recaps. Now we build them inside your ATS and Google Workspace. You own every workflow, and your team approves every message.
               </p>
               <div className="flex flex-wrap items-center gap-3">
                 <Button href={BOOK_HREF} size="lg" className={bookBtn} trackId="ai_talent_hero_book">
@@ -361,9 +372,9 @@ export default function AiTalentEngineeringPage() {
                         Hi Sam, good news. You&apos;re moving on to the Hiring Manager Interview for the Senior Product Marketing Manager role. I&apos;ll reach out shortly to set up times.
                       </p>
                       <p className="text-[12.5px] text-stone-600">
-                        <strong className="text-ink">Derek Johnson</strong>
+                        <strong className="text-ink">Alex Kim</strong>
                         <br />
-                        Co-Founder &amp; CEO, JGR Talent
+                        Talent Lead, Acme Robotics
                       </p>
                     </div>
                   </div>
@@ -383,10 +394,10 @@ export default function AiTalentEngineeringPage() {
                   Workflow 03
                 </span>
                 <h3 className="mb-3.5 text-[clamp(24px,2.6vw,30px)] font-extrabold leading-[1.18] tracking-[-0.02em]">
-                  Friday Client Update
+                  Friday Pipeline Recap
                 </h3>
                 <p className="mb-[18px] text-[15.5px] leading-[1.62] text-ink-soft">
-                  Every Friday at 2 PM ET, the workflow pulls active pipeline counts, weekly candidate volume, and shortlist milestone status for each client with open roles, then saves a clean update draft in Gmail addressed to the right contact by name.
+                  Every Friday at 2 PM ET, the workflow pulls active pipeline counts and weekly candidate volume for each open role&apos;s hiring manager. It saves a clean recap draft in Gmail that your recruiter or talent lead can send to the hiring manager and founders.
                 </p>
                 <ul className="flex flex-col gap-2.5">
                   <li className="flex items-start gap-2.5 text-[14.5px] leading-normal text-ink-soft">
@@ -395,7 +406,7 @@ export default function AiTalentEngineeringPage() {
                   </li>
                   <li className="flex items-start gap-2.5 text-[14.5px] leading-normal text-ink-soft">
                     <span className="mt-[7px] h-[7px] w-[7px] shrink-0 rounded-full bg-accent" aria-hidden="true" />
-                    Tracks weekly candidate additions alongside milestone progress (such as Day 9 of 21, on track).
+                    Shows how many new candidates joined each open role that week.
                   </li>
                   <li className="flex items-start gap-2.5 text-[14.5px] leading-normal text-ink-soft">
                     <span className="mt-[7px] h-[7px] w-[7px] shrink-0 rounded-full bg-accent" aria-hidden="true" />
@@ -405,7 +416,7 @@ export default function AiTalentEngineeringPage() {
               </div>
               <div className="overflow-hidden rounded-[18px] border border-stone-200 bg-white shadow-[0_16px_40px_rgba(21,22,26,0.06)]">
                 <div className="flex items-center justify-between gap-2.5 border-b border-stone-200 bg-[#F4F1EA] px-4 py-[11px] text-[12.5px] font-bold text-ink-soft">
-                  <span>Weekly Stakeholder Recap (Fridays, 2 PM ET)</span>
+                  <span>Friday Pipeline Recap (2 PM ET)</span>
                   <span className="whitespace-nowrap rounded-full bg-[#E6F6EC] px-[9px] py-[3px] text-[11px] font-extrabold tracking-[0.03em] text-[#166534]">
                     DRAFT ONLY
                   </span>
@@ -431,7 +442,7 @@ export default function AiTalentEngineeringPage() {
                         <strong className="mr-1 text-ink">To:</strong>maya@acmerobotics.example
                       </div>
                       <div>
-                        <strong className="mr-1 text-ink">Subject:</strong>Weekly update: Acme Robotics roles
+                        <strong className="mr-1 text-ink">Subject:</strong>Weekly pipeline recap: Senior Product Marketing Manager
                       </div>
                     </div>
                     <div className="px-3.5 py-[13px] text-[13.5px] leading-[1.55] text-ink">
@@ -446,8 +457,6 @@ export default function AiTalentEngineeringPage() {
                         Pipeline: Qualified: 4, Hiring Manager Interview: 2, Onsite Interview: 1
                         <br />
                         New candidates this week: 3
-                        <br />
-                        Day-21 Shortlist Guarantee: Day 9 of 21, on track
                       </div>
                       <p>Happy to jump on a quick call if you want to talk through any of this.</p>
                     </div>

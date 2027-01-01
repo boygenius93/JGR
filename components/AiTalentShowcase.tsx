@@ -5,13 +5,13 @@ import { useRef, useState } from "react";
 const CHAPTERS = [
   { label: "01. Kickoff to Search Brief", timeLabel: "0:11", seconds: 11.133 },
   { label: "02. No Candidate Left Hanging", timeLabel: "0:26", seconds: 26 },
-  { label: "03. Friday Client Update", timeLabel: "0:42", seconds: 42.8 },
+  { label: "03. Friday Pipeline Recap", timeLabel: "0:42", seconds: 42.8 },
 ] as const;
 
-const POSTER_WEBP = "/media/ai-talent-engineering/ai-talent-engineering-poster.webp";
-const POSTER_PNG = "/media/ai-talent-engineering/ai-talent-engineering-poster.png";
-const VIDEO_1080 = "/media/ai-talent-engineering/ai-talent-engineering-showcase.mp4";
-const VIDEO_720 = "/media/ai-talent-engineering/ai-talent-engineering-showcase-720.mp4";
+const POSTER_WEBP = "/media/ai-talent-engineering/ai-talent-engineering-poster-v3.webp";
+const POSTER_PNG = "/media/ai-talent-engineering/ai-talent-engineering-poster-v3.png";
+const VIDEO_1080 = "/media/ai-talent-engineering/ai-talent-engineering-showcase-v3.mp4";
+const VIDEO_720 = "/media/ai-talent-engineering/ai-talent-engineering-showcase-720-v3.mp4";
 
 export function AiTalentShowcase() {
   const videoRef = useRef<HTMLVideoElement>(null);
