@@ -46,10 +46,10 @@ function shareImageForPath(path: string) {
 }
 
 const AI_TALENT_SHARE_IMAGE = {
-  url: "/og/ai-talent-engineering.png",
+  url: "/og/ai-talent-engineering-v2.png",
   width: OG_IMAGE_WIDTH,
   height: OG_IMAGE_HEIGHT,
-  alt: "JGR Talent AI Talent Engineering walkthrough, shown with fictitious Acme Robotics sample data.",
+  alt: "JGR Talent. AI Talent Engineering. Stop losing your week to hiring admin.",
 } as const;
 
 export function buildPageMetadata({
@@ -88,7 +88,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: [shareImage.url],
+      images: [shareImage],
     },
   };
 }
