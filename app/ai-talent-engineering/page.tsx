@@ -93,7 +93,7 @@ const PAGE_JSON_LD = {
       thumbnailUrl: `${CANONICAL_ORIGIN}/media/ai-talent-engineering/ai-talent-engineering-poster-v3.png`,
       contentUrl: `${CANONICAL_ORIGIN}/media/ai-talent-engineering/ai-talent-engineering-showcase-v3.mp4`,
       duration: "PT1M10S",
-      uploadDate: "2027-01-01",
+      uploadDate: "2026-12-31T20:10:00-05:00",
     },
   ],
 };
